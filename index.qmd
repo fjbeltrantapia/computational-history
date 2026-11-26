@@ -2,11 +2,11 @@
 
 ::: {.callout-note appearance="simple"}
 
-Spring 2026 -- Tuesdays -- 10:15-13:00 -- Room D7 (2 first weeks) / D153 (after)
+Spring 2027 -- Wednesdays -- 09:15-12:00 -- Room L505 (in [Akrinn](https://maps.app.goo.gl/neGSMmi15nzrfNyr5), Kalvskinnet)
 
 :::
 
-Instructor: [Francisco J. Beltrán Tapia](https://fjbeltrantapia.github.io)
+Instructors: [Francisco J. Beltrán Tapia](https://fjbeltrantapia.github.io) / [Elise Barring Berggren](https://www.ntnu.edu/employees/elise.b.berggren)
 
 \vspace{1em}
 
@@ -46,9 +46,9 @@ No previous background in computing or statistics is required. For more informat
 ::: {.callout-note}
 ### Course schedule 
 
-The course involves 8 sessions. Tentative dates: 
+The course involves 10 sessions. Tentative dates: 
 
-Jan 13, 20 and 27; Feb 3 and 24; March 3, 17 and 24.
+Jan 13, 20 and 27; Feb 3, 10 and 17; March 3, 17 and 31; April 7.
 
 There will be an extra optional session in April/May to present the final project, solidify concepts, ask questions, etc.
 

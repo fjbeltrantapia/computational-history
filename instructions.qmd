@@ -4,9 +4,9 @@ title: "Instructions"
 
 Below are the instructions to prepare the course in advance: 
 
-**1. Install R and RStudio**. **R** is a (free) statistical software and **RStudio** is an integrated interface that makes working with R easier. Bear in mind that you have to download and install both softwares: R and RStudio. The version you install depends on whether you are using Windows or Mac. Here is a [link](https://posit.co/download/rstudio-desktop/) to access them.
+**1. Install R and RStudio**. **R** is a (free) statistical software and **RStudio** is an integrated interface that makes working with R easier. Bear in mind that you have to download and install both programmes. Here are the links to download them: [R](https://cloud.r-project.org) and [RStudio](https://posit.co/download/rstudio-desktop). The version you install depends on whether you are using Windows or Mac.
 
-**2. Create a dedicated folder to this session in your computer.** Name it `quants`. 
+**2. Create a dedicated folder to this course in your computer.** Name it `quants` or `hist2025` or as you wish. 
 
 **3. Download the following materials** (available in Canvas). Store these files in separate folders (named `data` and `scripts`, respectively) within the folder `quants`:
 
@@ -26,4 +26,4 @@ Below are the instructions to prepare the course in advance:
 
 \vspace{1em}
 
-Do not hesitate to contact me if you have any question!
+Do not hesitate to contact us if you have any question!

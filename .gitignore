@@ -11,3 +11,4 @@ data/census-1910/
 r-scripts/
 **/*.quarto_ipynb
 .positai
+blogposts/2026/cross-verified-database.csv
