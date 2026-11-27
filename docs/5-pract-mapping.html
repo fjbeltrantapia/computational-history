@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.36">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -39,7 +39,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-9740d911b7302bde6b258944d591d507.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -571,11 +571,12 @@ kommuner_gis |> filter(is.na(married))
 
 ```
 Simple feature collection with 0 features and 5 fields
+Geometry type: MULTIPOLYGON
 Bounding box:  xmin: NA ymin: NA xmax: NA ymax: NA
 CRS:           NA
 # A tibble: 0 × 6
 # ℹ 6 variables: KNR <chr>, FNR <chr>, KOMMNR <int>, KNAVN <chr>,
-#   geometry <GEOMETRY>, married <dbl>
+#   geometry <MULTIPOLYGON>, married <dbl>
 ```
 
 
@@ -666,21 +667,21 @@ news |> glimpse()
 ```
 Rows: 21,223
 Columns: 19
-$ dhlabid       <named list> 202944381, 201594645, 203153802, 202242376, 20205…
-$ urn           <named list> "URN:NBN:no-nb_digavis_aftenposten_null_null_1910…
-$ title         <named list> "aftenposten", "sognstidend", "nordenfjeldsktiden…
+$ dhlabid       <named list> 203303002, 203153758, 202609839, 203199009, 20150…
+$ urn           <named list> "URN:NBN:no-nb_digavis_buskerudsamtstidendedramme…
+$ title         <named list> "buskerudsamtstidendedrammen", "nordenfjeldsktide…
 $ authors       <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
-$ oaiid         <named list> "", "", "", "", "", "", "", "", "", "", "", "oai:…
-$ sesamid       <named list> "", "", "", "", "", "", "", "", "", "", "", "39ce…
+$ oaiid         <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ sesamid       <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
 $ isbn10        <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
-$ city          <named list> "Oslo", "Sogndal", "Levanger", "Halden", "Porsgru…
-$ timestamp     <named list> 19100417, 19101216, 19100926, 19100820, 19100118,…
+$ city          <named list> "", "Levanger", "", "Stavanger", "Sandefjord", "K…
+$ timestamp     <named list> 19100720, 19100615, 19101209, 19101110, 19100124,…
 $ year          <named list> 1910, 1910, 1910, 1910, 1910, 1910, 1910, 1910, 1…
 $ publisher     <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
-$ langs         <named list> "", "", "", "", "", "", "", "", "", "", "", "Nors…
+$ langs         <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
 $ subjects      <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
 $ ddc           <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
-$ genres        <named list> "", "", "", "", "", "", "", "", "", "", "", "news…
+$ genres        <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
 $ literaryform  <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
 $ doctype       <named list> "digavis", "digavis", "digavis", "digavis", "diga…
 $ ocr_creator   <named list> "nb", "nb", "nb", "nb", "nb", "nb", "nb", "nb", "…
@@ -712,18 +713,18 @@ news
 
 ```
 # A tibble: 21,223 × 4
-     dhlabid title                  year city       
-       <int> <chr>                 <int> <chr>      
- 1 202944381 aftenposten            1910 "Oslo"     
- 2 201594645 sognstidend            1910 "Sogndal"  
- 3 203153802 nordenfjeldsktidende   1910 "Levanger" 
- 4 202242376 fredrikshaldstilskuer  1910 "Halden"   
- 5 202059880 breviksposten          1910 "Porsgrunn"
- 6 203628909 oerebladet             1910 ""         
- 7 203199025 stavangeraftenblad     1910 "Stavanger"
- 8 203153809 nordenfjeldsktidende   1910 "Levanger" 
- 9 203547832 oerebladet             1910 ""         
-10 200642924 gjengangeren           1910 "Horten"   
+     dhlabid title                        year city        
+       <int> <chr>                       <int> <chr>       
+ 1 203303002 buskerudsamtstidendedrammen  1910 ""          
+ 2 203153758 nordenfjeldsktidende         1910 "Levanger"  
+ 3 202609839 nordtroenderen               1910 ""          
+ 4 203199009 stavangeraftenblad           1910 "Stavanger" 
+ 5 201505836 sandefjordsblad              1910 "Sandefjord"
+ 6 202410628 hordalandfolkeblad           1910 "Kvam"      
+ 7 201992915 arbeidet                     1910 "Bergen"    
+ 8 201035814 morgenbladet                 1910 "Oslo"      
+ 9 201035874 morgenbladet                 1910 "Oslo"      
+10 200602315 fremover                     1910 "Narvik"    
 # ℹ 21,213 more rows
 ```
 
@@ -911,19 +912,9 @@ This looks quite ok but we need a reference, so the reader can better situate th
 ```{.r .cell-code}
 # install.packages("geobounds")
 library(geobounds)
-norway <- gb_get_adm0("Norway",
-                      simplified = TRUE) 
+norway <- gb_get_adm0(country = "Norway", simplified = TRUE)
 st_crs(norway)==st_crs(news_city_geo)
 ```
-
-::: {.cell-output .cell-output-stdout}
-
-```
-[1] TRUE
-```
-
-
-:::
 :::
 
 
@@ -941,10 +932,6 @@ tm_shape(norway) + tm_borders(lwd = 0.2) +
              size.scale = tm_scale_continuous(
                ticks = c(50, 250, 1000, 2000, 3000, 4000)))
 ```
-
-::: {.cell-output-display}
-![](5-pract-mapping_files/figure-html/unnamed-chunk-27-1.png){width=672}
-:::
 :::
 
 

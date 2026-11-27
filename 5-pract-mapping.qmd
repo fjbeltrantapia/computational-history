@@ -284,16 +284,17 @@ news_city_geo |>
 This looks quite ok but we need a reference, so the reader can better situate these locations to the Norwegian context. We could use the Norwegian municipalities or get one from the package `geobounds`. We do the latter, so you can learn how to obtain any country (or several) in the world. The function `gb_get_adm0()` returns the national boundaries of the defined country.^[Other functions, such as gb_get_adm1() or gb_get_adm2(), up to 5, provide lower level administrative boundaries (regions, districts, municipalities, etc. depending on the country).] We include the argument `simplified = TRUE`: we sacrifice some precision in how the boundaries are draws, so the file is smaller and therefore easier to handle (this is advisable for Norway given all the fjords). Lastly, we also make sure they are in the same CRS.^[Otherwise, use `st_transform()` to change one of them based on the other.]
 
 ```{r}
+#| eval: false # needs to be corrected
 # install.packages("geobounds")
 library(geobounds)
-norway <- gb_get_adm0("Norway",
-                      simplified = TRUE) 
+norway <- gb_get_adm0(country = "Norway", simplified = TRUE)
 st_crs(norway)==st_crs(news_city_geo)
 ```
 
 We can now replicate the map adding the Norwegian boundaries. It is sometimes advisable to have polygons as the first layer and the points as the second one. Feel free also to play with the aesthetics of the map until you find one that satisfies you.
 
 ```{r}
+#| eval: false
 tm_shape(norway) + tm_borders(lwd = 0.2) +
   tm_shape(news_city_geo) +
   tm_bubbles(fill = "red", fill_alpha = 0.5,

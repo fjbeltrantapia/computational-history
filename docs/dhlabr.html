@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.36">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -74,7 +74,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-9740d911b7302bde6b258944d591d507.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -200,7 +200,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#retrieving-the-corpus-metadata" id="toc-retrieving-the-corpus-metadata" class="nav-link active" data-scroll-target="#retrieving-the-corpus-metadata">Retrieving the corpus metadata</a></li>
+  <li><a href="#getting-familiar-with-dhlabr" id="toc-getting-familiar-with-dhlabr" class="nav-link active" data-scroll-target="#getting-familiar-with-dhlabr">Getting familiar with dhlabR</a></li>
+  <li><a href="#retrieving-the-corpus-metadata" id="toc-retrieving-the-corpus-metadata" class="nav-link" data-scroll-target="#retrieving-the-corpus-metadata">Retrieving the corpus metadata</a></li>
   <li><a href="#term-frequencies-per-document" id="toc-term-frequencies-per-document" class="nav-link" data-scroll-target="#term-frequencies-per-document">Term frequencies per document</a></li>
   <li><a href="#collocation" id="toc-collocation" class="nav-link" data-scroll-target="#collocation">Collocation</a></li>
   <li><a href="#keywords-in-context" id="toc-keywords-in-context" class="nav-link" data-scroll-target="#keywords-in-context">Keywords in context</a></li>
@@ -229,18 +230,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>The <a href="https://www.nb.no/search">National Biblioteket</a> has million of digitised resources (books, manuscripts, newspapers, letters, etc.). As well as hosting an online <a href="https://www.nb.no/ngram/#1_1_1__1_1_3_1810%2C2022_2_2_2_12_2">norsk n-gram</a> for quering the corpus, the <a href="https://www.nb.no/dh-lab/digital-tekstanalyse/">DH-LAB</a> is also creating its own tools for accessing and analysing their collections, including <a href="https://github.com/NationalLibraryOfNorway/dhlabR">dhlabR</a> an R package to directly interact with the corpus. It is still in development but some features work and allows accessing its massive corpus: you can have a look on their <a href="https://www.nb.no/search?mediatype=brev-og-manuskripter">collections</a></p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/nb.png" style="width:100.0%;height:100.0%" class="figure-img"></p>
-<figcaption>National Biblioteket digital collection.</figcaption>
-</figure>
-</div>
+<p>Norway has been fortunate to have the financial muscle and the political will to adopt a massive digitization of its historical record. In 2006, the Norwegian <a href="https://www.nb.no/search">National Library</a> started digitising its entire collection. This programme has resulted in million of digitised resources (books, manuscripts, newspapers, letters, etc.). this programme has been combined with efforts at making this wealth of material as accessible as possible. The <em>Nasjonalbibliotek</em> website, for instance, is wonderful and makes browsing the catalogue and looking up for particular records extremely easy, even pleasant as illustrated in the image below. Feel free to have a look at some of the available <a href="https://www.nb.no/search?mediatype=brev-og-manuskripter">collections</a></p>
+<p><img src="images/nb.png" class="quarto-figure quarto-figure-center" style="width:100.0%;height:100.0%" alt="National Biblioteket digital collection."> Likewise, as well as hosting an online <a href="https://www.nb.no/ngram/#1_1_1__1_1_3_1810%2C2022_2_2_2_12_2">norsk n-gram</a> for quering the corpus, the team at <a href="https://www.nb.no/dh-lab/digital-tekstanalyse/">DH-LAB</a> is also creating its own tools for exporing and analysing their collections, including <a href="https://github.com/NationalLibraryOfNorway/dhlabR">dhlabR</a> an R package to directly interact with the corpus. Although it is still in development, this post we will explore some of its features so we can access and explore its massive corpus using computational tools.</p>
+<section id="getting-familiar-with-dhlabr" class="level1 page-columns page-full">
+<h1>Getting familiar with dhlabR</h1>
 <p>The package <code>dhlabR</code> interacts with the API of National Biblioteket. Although it does not allow to download full texts, you can query the collection, get the necessary metadata (including text IDs) and extracting text-derived outputs such as token frequencies or the text around keywords.</p>
-<p>Using this package usually entail two steps:</p>
+<p>Using this R package usually entail two steps:</p>
 <ol type="1">
 <li><p>Retrieve corpus metadata based on quering the corpus using given parameters such as author, title, year, language, type of document (e.g.&nbsp;book, newspaper, etc.), among others. This query is sent to the DH-LAB API and returns a table of matching documents, including document ID and associated metadata.</p></li>
-<li><p>Request derived text data: term frequencies, concordances, collocations, etc. Instead of extracting full texts directly, you obtain representations (term frequencies, terms around keywords, etc.) tied to those document IDs, usually as a data frame or list that you can use in R for analysis and visualisation.</p></li>
+<li><p>Request derived text data: term frequencies, concordances, collocations, etc. Instead of extracting full texts directly, you obtain representations (term frequencies, terms around keywords, etc.) tied to those document IDs, usually as a data frame or a list that you can use in R for analysis and visualisation.</p></li>
 </ol>
 <p>Here I provide a basic overview of some of these functions.</p>
 <p>First, you need to install and load the package <code>dhlabR</code>. Given that it is a beta version, it is not available via the usual channel but with the following commands (de-activated in my case). Make sure to also install <code>devtools</code> and <code>pak</code> if you haven’t used these packages before.</p>
@@ -257,9 +255,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 <p>Once the package is loaded, you get access to different functions, such as <code>get_document_corpus()</code>, <code>get_document_frequencies()</code>, <code>get_concordance()</code>, or <code>get_collocations()</code>, among others. Let’s go through them separately.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
-<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;The number of documents analysed here may be slightly different than what you get if you replicate the same commands if the <em>National Biblioteket</em> has modified the underlying corpus since I conducted this exercise (March 23, 2026).</p></div></div><section id="retrieving-the-corpus-metadata" class="level1 page-columns page-full">
+<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;The number of documents analysed here may be slightly different than what you get if you replicate the same commands if the <em>National Biblioteket</em> has modified the underlying corpus since I conducted this exercise (March 23, 2026).</p></div></div></section>
+<section id="retrieving-the-corpus-metadata" class="level1 page-columns page-full">
 <h1>Retrieving the corpus metadata</h1>
-<p><code>get_document_corpus()</code> queries the corpus available at NB and retrieve the associated metadata. This query is defined by particular parameters such as author, title, year, language, type of document (e.g.&nbsp;book, newspaper, journal, letter, etc.), among others. The following, for instance, extracts the metadata associated to texts stored as “digibok”, written by “Ibsen” between the years “1880” and “1890” (the argument <code>to_year</code> retrieves up to the define year, without including it). The argument <code>limit</code> sets the maximum number of items that can be retrieved. Here we are getting 37 rows, so setting it to “50” is fitting, so you do not miss any (careful because the default value is 10). This function returns a data frame, so I use <code>glimpse()</code> to have a sense of how the data looks like (you can also just type the name of the object).</p>
+<p><code>get_document_corpus()</code> queries the corpus available at NB and retrieve the associated metadata. This query is defined by particular parameters such as author, title, year, language, type of document (e.g.&nbsp;book, newspaper, journal, letter, etc.), among others. The following, for instance, extracts the metadata associated to texts stored as “digibok”, written by “Ibsen” between the years 1880 and 1890 (note that the argument <code>to_year</code> retrieves up to the defined year, without including it). The argument <code>limit</code> sets the maximum number of items that can be retrieved. Here we are getting 37 rows, so setting it to “50” is fitting, so you do not miss any (careful because the default value is 10). By default, <code>limit</code> is set to 10, so you need to explicitly set a larger number if you want to retrieve all the documents meeting your query. This function returns a data frame, so I use <code>glimpse()</code> to have a sense of how the data looks like (you can also just type the name of the object). As mentioned above, none of these fields contain the text itself associated with these documents (more on this later).</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
@@ -273,28 +272,28 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell-output cell-output-stdout">
 <pre><code>Rows: 43
 Columns: 19
-$ dhlabid       &lt;named list&gt; 100619301, 100619506, 100176330, 100614233, 10065…
-$ urn           &lt;named list&gt; "URN:NBN:no-nb_digibok_2010032312002", "URN:NBN:n…
-$ title         &lt;named list&gt; "Nora ( Et dukkehjem ) : näytelmä kolmessa näytök…
+$ dhlabid       &lt;named list&gt; 100156699, 100173538, 100121428, 100622339, 10065…
+$ urn           &lt;named list&gt; "URN:NBN:no-nb_digibok_2013073124012", "URN:NBN:n…
+$ title         &lt;named list&gt; "Rosmersholm : skuespil i fire akter", "Vildanden…
 $ authors       &lt;named list&gt; "Ibsen , Henrik", "Ibsen , Henrik", "Ibsen , Henr…
-$ oaiid         &lt;named list&gt; "oai:nb.bibsys.no:990013618054702202", "oai:nb.bi…
-$ sesamid       &lt;named list&gt; "db394604766948763d02de0d79ff41d4", "4bd20c7a2986…
+$ oaiid         &lt;named list&gt; "oai:nb.bibsys.no:998221073094702202", "oai:nb.bi…
+$ sesamid       &lt;named list&gt; "48dfd8aca000073ca41028cb335f1ef4", "5c451659623b…
 $ isbn10        &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
-$ city          &lt;named list&gt; "Helsingissä", "Chicago", "København", "København…
-$ timestamp     &lt;named list&gt; 18800101, 18900101, 18840101, 18830101, 1880, 188…
-$ year          &lt;named list&gt; 1880, 1890, 1884, 1883, 1880, 1886, 1884, 1883, 1…
-$ publisher     &lt;named list&gt; "K.E. Holmin", "Markhus &amp; Kalheim", "Gyldendalske…
-$ langs         &lt;named list&gt; "fin / nob", "nob", "nob", "nob", "nob / swe / fr…
-$ subjects      &lt;named list&gt; "", "", "", "skjønnlitteratur/voksen", "Arbeiderk…
+$ city          &lt;named list&gt; "København", "København", "København", "København…
+$ timestamp     &lt;named list&gt; 18860101, 18840101, 18840101, 18860101, 1880, 188…
+$ year          &lt;named list&gt; 1886, 1884, 1884, 1886, 1880, 1889, 1880, 1883, 1…
+$ publisher     &lt;named list&gt; "Gyldendalske Boghandels Forl.", "Gyldendalske Bo…
+$ langs         &lt;named list&gt; "nob", "nob", "nob", "nob", "nob / swe / fre", "n…
+$ subjects      &lt;named list&gt; "", "", "", "", "Arbeiderklassen / Union / Dyr / …
 $ ddc           &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
-$ genres        &lt;named list&gt; "", "", "", "", "poetry / tekst", "", "", "", "fi…
-$ literaryform  &lt;named list&gt; "Uklassifisert", "Uklassifisert", "Uklassifisert"…
+$ genres        &lt;named list&gt; "drama", "drama", "", "drama", "poetry / tekst", …
+$ literaryform  &lt;named list&gt; "Skjønnlitteratur", "Skjønnlitteratur", "Uklassif…
 $ doctype       &lt;named list&gt; "digibok", "digibok", "digibok", "digibok", "digi…
-$ ocr_creator   &lt;named list&gt; "dhlab", "dhlab", "nb", "dhlab", "", "dhlab", "dh…
-$ ocr_timestamp &lt;named list&gt; 20221201, 20221201, 20060101, 20221201, "", 20221…</code></pre>
+$ ocr_creator   &lt;named list&gt; "nb", "nb", "nb", "dhlab", "", "dhlab", "nb", "dh…
+$ ocr_timestamp &lt;named list&gt; 20060101, 20060101, 20060101, 20221201, "", 20221…</code></pre>
 </div>
 </div>
-<p>Notice that, instead of as characters or numerical values, the columns are formated as list-columns. This is because the API returns nested JSON, which the package converts into lists inside a tibble. Retrieving these values requires converting them. You can, for instance, transform them using <code>map_chr()</code> or <code>map_int()</code> depending on whether the underlying values are strings or numerical.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p>Notice that, instead of as characters or numerical values, the columns are formated as list-columns. This is because the API returns nested JSON, which the package converts into lists inside a tibble. Retrieving these values requires converting them. You can, for instance, transform them using <code>map_chr()</code> or <code>map_int()</code> depending on whether the underlying values are strings or numerical.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> As shown below, the fields <em>dhlabid</em> and <em>title</em> are now expressed as integers (<int>) or a sequence of string characters (<chr>).</chr></int></p>
 <div class="no-row-height column-margin column-container"><div id="fn2"><p><sup>2</sup>&nbsp;If the list contains more than one value for each row (locations or publishers, for instance), you can use <code>unnest()</code>. You can use <code>lengths()</code> to check if that is the case.</p></div></div><div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
@@ -306,28 +305,28 @@ $ ocr_timestamp &lt;named list&gt; 20221201, 20221201, 20060101, 20221201, "", 2
 <div class="cell-output cell-output-stdout">
 <pre><code>Rows: 43
 Columns: 19
-$ dhlabid       &lt;int&gt; 100619301, 100619506, 100176330, 100614233, 100654413, 1…
-$ urn           &lt;named list&gt; "URN:NBN:no-nb_digibok_2010032312002", "URN:NBN:n…
-$ title         &lt;chr&gt; "Nora ( Et dukkehjem ) : näytelmä kolmessa näytöksessä",…
+$ dhlabid       &lt;int&gt; 100156699, 100173538, 100121428, 100622339, 100654413, 1…
+$ urn           &lt;named list&gt; "URN:NBN:no-nb_digibok_2013073124012", "URN:NBN:n…
+$ title         &lt;chr&gt; "Rosmersholm : skuespil i fire akter", "Vildanden : skue…
 $ authors       &lt;named list&gt; "Ibsen , Henrik", "Ibsen , Henrik", "Ibsen , Henr…
-$ oaiid         &lt;named list&gt; "oai:nb.bibsys.no:990013618054702202", "oai:nb.bi…
-$ sesamid       &lt;named list&gt; "db394604766948763d02de0d79ff41d4", "4bd20c7a2986…
+$ oaiid         &lt;named list&gt; "oai:nb.bibsys.no:998221073094702202", "oai:nb.bi…
+$ sesamid       &lt;named list&gt; "48dfd8aca000073ca41028cb335f1ef4", "5c451659623b…
 $ isbn10        &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
-$ city          &lt;named list&gt; "Helsingissä", "Chicago", "København", "København…
-$ timestamp     &lt;named list&gt; 18800101, 18900101, 18840101, 18830101, 1880, 188…
-$ year          &lt;named list&gt; 1880, 1890, 1884, 1883, 1880, 1886, 1884, 1883, 1…
-$ publisher     &lt;named list&gt; "K.E. Holmin", "Markhus &amp; Kalheim", "Gyldendalske…
-$ langs         &lt;named list&gt; "fin / nob", "nob", "nob", "nob", "nob / swe / fr…
-$ subjects      &lt;named list&gt; "", "", "", "skjønnlitteratur/voksen", "Arbeiderk…
+$ city          &lt;named list&gt; "København", "København", "København", "København…
+$ timestamp     &lt;named list&gt; 18860101, 18840101, 18840101, 18860101, 1880, 188…
+$ year          &lt;named list&gt; 1886, 1884, 1884, 1886, 1880, 1889, 1880, 1883, 1…
+$ publisher     &lt;named list&gt; "Gyldendalske Boghandels Forl.", "Gyldendalske Bo…
+$ langs         &lt;named list&gt; "nob", "nob", "nob", "nob", "nob / swe / fre", "n…
+$ subjects      &lt;named list&gt; "", "", "", "", "Arbeiderklassen / Union / Dyr / …
 $ ddc           &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
-$ genres        &lt;named list&gt; "", "", "", "", "poetry / tekst", "", "", "", "fi…
-$ literaryform  &lt;named list&gt; "Uklassifisert", "Uklassifisert", "Uklassifisert"…
+$ genres        &lt;named list&gt; "drama", "drama", "", "drama", "poetry / tekst", …
+$ literaryform  &lt;named list&gt; "Skjønnlitteratur", "Skjønnlitteratur", "Uklassif…
 $ doctype       &lt;named list&gt; "digibok", "digibok", "digibok", "digibok", "digi…
-$ ocr_creator   &lt;named list&gt; "dhlab", "dhlab", "nb", "dhlab", "", "dhlab", "dh…
-$ ocr_timestamp &lt;named list&gt; 20221201, 20221201, 20060101, 20221201, "", 20221…</code></pre>
+$ ocr_creator   &lt;named list&gt; "nb", "nb", "nb", "dhlab", "", "dhlab", "nb", "dh…
+$ ocr_timestamp &lt;named list&gt; 20060101, 20060101, 20060101, 20221201, "", 20221…</code></pre>
 </div>
 </div>
-<p>You can use the metadata, the information associated with each document, to better define your corpus of interest or your subsequent analysis.</p>
+<p>You can obviously make use of the information associated with each document, the metadata codified in the remaining fields, in different ways. You can for instance have a sense of the different <em>genres</em> included in this corpus. You might perhaps be interested in a particular genre or want to perform your analysis separately for each genre.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
@@ -343,45 +342,45 @@ $ ocr_timestamp &lt;named list&gt; 20221201, 20221201, 20060101, 20221201, "", 2
 4 poetry / tekst  1</code></pre>
 </div>
 </div>
-<p>The example above retrieves a corpus of books (“digbok”: novels, monographs, plays, etc.), but defining the argument <code>doctype</code> differently allows accessing other materials, such as newspapers (“digavis”), journals and periodicals (“digitidsskrift”), letters and manuscripts (“digimanus”) or images (“digifoto”). The example below retrieves 10 newspapers published in 1905. Note that I am setting <code>lang = NULL</code> to avoid the defaul language (“nob”; bokmål, the official Norwegian language), which may make less sense in historical documents. The metadata contains potentially interesting information such as “title”, place of publication (“city”) or date of publication (“year” or “timestamp”).</p>
+<p>The example above retrieves a corpus of books (“digbok”: novels, monographs, plays, etc.), but defining the argument <code>doctype</code> differently allows accessing other materials, such as newspapers (“digavis”), journals and periodicals (“digitidsskrift”), letters and manuscripts (“digimanus”) or images (“digifoto”). The example below retrieves 20 newspapers published in 1905. Note that I am setting <code>lang = NULL</code> to avoid the default language (“nob”; bokmål, the official Norwegian language), which may make less sense in historical documents. The metadata contains potentially interesting information such as “title”, place of publication (“city”) or date of publication (“year” or “timestamp”).</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>newspapers <span class="ot">&lt;-</span> <span class="fu">get_document_corpus</span>(</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">doctype =</span> <span class="st">"digavis"</span>, </span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">from_year =</span> <span class="dv">1905</span>, <span class="at">to_year =</span> <span class="dv">1906</span>,</span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">lang =</span> <span class="cn">NULL</span>,</span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">limit =</span> <span class="dv">10</span>)</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">from_year =</span> <span class="dv">1904</span>, <span class="at">to_year =</span> <span class="dv">1906</span>,</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">lang =</span> <span class="cn">NULL</span>, </span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">limit =</span> <span class="dv">20</span>)</span>
 <span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>newspapers <span class="sc">|&gt;</span> <span class="fu">glimpse</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>Rows: 10
+<pre><code>Rows: 20
 Columns: 19
-$ dhlabid       &lt;named list&gt; 201795998, 200215777, 202039053, 203304234, 20127…
-$ urn           &lt;named list&gt; "URN:NBN:no-nb_digavis_trondhjemsadresseavis_null…
-$ title         &lt;named list&gt; "trondhjemsadresseavis", "bergenstidende", "berge…
-$ authors       &lt;named list&gt; "", "", "", "", "", "", "", "", "", ""
-$ oaiid         &lt;named list&gt; "", "", "", "", "", "", "", "", "", ""
-$ sesamid       &lt;named list&gt; "", "", "", "", "", "", "", "", "", ""
-$ isbn10        &lt;named list&gt; "", "", "", "", "", "", "", "", "", ""
-$ city          &lt;named list&gt; "Trondheim", "Bergen", "", "Drammen", "Oslo", "",…
-$ timestamp     &lt;named list&gt; 19051009, 19051219, 19050306, 19050810, 19050729,…
-$ year          &lt;named list&gt; 1905, 1905, 1905, 1905, 1905, 1905, 1905, 1905, 1…
-$ publisher     &lt;named list&gt; "", "", "", "", "", "", "", "", "", ""
-$ langs         &lt;named list&gt; "", "", "", "", "", "", "", "", "", ""
-$ subjects      &lt;named list&gt; "", "", "", "", "", "", "", "", "", ""
-$ ddc           &lt;named list&gt; "", "", "", "", "", "", "", "", "", ""
-$ genres        &lt;named list&gt; "", "", "", "", "", "", "", "", "", ""
-$ literaryform  &lt;named list&gt; "", "", "", "", "", "", "", "", "", ""
+$ dhlabid       &lt;named list&gt; 201990987, 200215760, 204301885, 202494717, 20179…
+$ urn           &lt;named list&gt; "URN:NBN:no-nb_digavis_arbeidet_null_null_1904040…
+$ title         &lt;named list&gt; "arbeidet", "bergenstidende", "oerebladet", "lind…
+$ authors       &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ oaiid         &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ sesamid       &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ isbn10        &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ city          &lt;named list&gt; "Bergen", "Bergen", "", "Mandal", "Trondheim", "H…
+$ timestamp     &lt;named list&gt; 19040408, 19051209, 19040506, 19050227, 19040123,…
+$ year          &lt;named list&gt; 1904, 1905, 1904, 1905, 1904, 1904, 1905, 1904, 1…
+$ publisher     &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ langs         &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ subjects      &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ ddc           &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ genres        &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ literaryform  &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
 $ doctype       &lt;named list&gt; "digavis", "digavis", "digavis", "digavis", "diga…
-$ ocr_creator   &lt;named list&gt; "nb", "nb", "nb", "nb", "nb", "nb", "nb", "nb", "…
-$ ocr_timestamp &lt;named list&gt; 20060101, 20060101, 20060101, 20060101, 20060101,…</code></pre>
+$ ocr_creator   &lt;named list&gt; "nb", "nb", "", "nb", "nb", "nb", "nb", "nb", "nb…
+$ ocr_timestamp &lt;named list&gt; 20060101, 20060101, "", 20060101, 20060101, 20060…</code></pre>
 </div>
 </div>
 </section>
 <section id="term-frequencies-per-document" class="level1 page-columns page-full">
 <h1>Term frequencies per document</h1>
-<p>The function <code>get_document_frequencies()</code> search within the respective NB collections and computes <em>ngram</em> counts of the documents that are specified, an information that is contained in the corpus metadata retrieved in the previous step. The results can be plotted using regular R functions.</p>
+<p>Searching for the occurrence of particular terms within the corpus is a popular strategy when exploring textual information. The function <code>get_document_frequencies()</code> search within the respective NB collections and computes <em>ngram</em> counts of the documents that are specified, an information that is contained in the corpus metadata retrieved in the previous step. The results can be analysed and plotted using regular R functions.</p>
 <p>Let’s start from afresh and define the corpus we want to explore. Imagine that we want to track the relative importance of the terms “dame” and “kvinne” to refer to women during the first half of the 20<sup>th</sup> century. We will focus on books, the literary realm. We first extract the metadata behind the digitised collection. As mentioned earlier, it is important to define a limit that is larger than the collection itself, so we don’t miss any text (this is basically done by trial and error). The resulting dataframe, containing information on 58,228 documents, is stored as an object named <code>books</code>. <!--It turns out that 6 documents were duplicated (`count(dhlabid) |> filter(n>1)`), so using the function `distinct(dhlabid, .keep_all = TRUE)` removes them by only keeping the first occurrence of each duplicated row, so we end up with 58,222 documents.--></p>
 <div class="cell">
 <details class="code-fold">
@@ -391,17 +390,40 @@ $ ocr_timestamp &lt;named list&gt; 20060101, 20060101, 20060101, 20060101, 20060
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">from_year =</span> <span class="dv">1900</span>, <span class="at">to_year =</span> <span class="dv">1951</span>,</span>
 <span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">lang =</span> <span class="cn">NULL</span>,</span>
 <span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">limit =</span> <span class="dv">100000</span>) </span>
-<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a><span class="co"># |&gt; distinct(dhlabid, .keep_all = TRUE)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>books <span class="sc">|&gt;</span> <span class="fu">glimpse</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
+<div class="cell-output cell-output-stdout">
+<pre><code>Rows: 58,222
+Columns: 19
+$ dhlabid       &lt;named list&gt; 100280168, 100342605, 100030510, 100670467, 10061…
+$ urn           &lt;named list&gt; "URN:NBN:no-nb_digibok_2016011907542", "URN:NBN:n…
+$ title         &lt;named list&gt; "Kongeriget Norge gjennem 1000 aar", "Heidersskri…
+$ authors       &lt;named list&gt; "Raabe , Jens / Bloch , A.", "Hægstad , Marius", …
+$ oaiid         &lt;named list&gt; "oai:nb.bibsys.no:999703008834702202", "oai:nb.bi…
+$ sesamid       &lt;named list&gt; "98fcb08846a270b4ac5df3f92a0a6e0c", "e355b28745b4…
+$ isbn10        &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ city          &lt;named list&gt; "", "Oslo", "Oslo", "Kristiania", "", "Oslo", "Os…
+$ timestamp     &lt;named list&gt; 19060101, 19250101, 19400101, 19070101, 1922, 195…
+$ year          &lt;named list&gt; 1906, 1925, 1940, 1907, 1922, 1950, 1947, 1908, 1…
+$ publisher     &lt;named list&gt; "Narvesens kioskkompagni", "Norli", "Cappelen", "…
+$ langs         &lt;named list&gt; "nob", "nno", "nob", "und", "nob", "nob", "nob", …
+$ subjects      &lt;named list&gt; "", "Norsk språk / Festskrifter / språkvitenskap …
+$ ddc           &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ genres        &lt;named list&gt; "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ literaryform  &lt;named list&gt; "Uklassifisert", "Uklassifisert", "Uklassifisert"…
+$ doctype       &lt;named list&gt; "digibok", "digibok", "digibok", "digibok", "digi…
+$ ocr_creator   &lt;named list&gt; "nb", "nb", "nb", "nb", "nb", "nb", "nb", "nb", "…
+$ ocr_timestamp &lt;named list&gt; 20060101, 20060101, 20060101, 20250325, 20060101,…</code></pre>
 </div>
-<p>We now use <code>get_document_frequencies()</code> to retrieve word counts of the terms we are interested in. The computation itself takes place in the NB server and we get the results. What this function is doing is to search for a list of particular <code>words</code> in the documents from the corpus we are studying, identified by their <code>pids</code>, which are stored in the object <code>corpus</code> and field <em>urn</em>. The function distinguish between lower- and upper-case letter, so make sure to expand the number of keywords accordingly if you think that finding upper-case characters is important. For comparison, it is important to include a term that is common enough to appear in all documents (e.g.&nbsp;“og” or “er”). Otherwise, you get only information on the documents providing hits.</p>
+</div>
+<p>We now use <code>get_document_frequencies()</code> to retrieve word counts of the terms we are interested in. The computation itself takes place in the NB server, where the texts themselves are located, and we get the results. What this function is doing is to search for a list of particular <code>words</code> in the documents from the corpus we are studying, identified by their <code>pids</code>, which are stored in the object <code>corpus</code> and field <em>urn</em>. The function distinguish between lower- and upper-case letter, so make sure to expand the number of keywords accordingly if you think that finding upper-case characters is important. For comparison, it is important to include a term that is common enough to appear in almost all documents (e.g.&nbsp;“og” or “er”). Otherwise, you get only information on the documents providing hits.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>wom_freq <span class="ot">&lt;-</span> <span class="fu">get_document_frequencies</span>(</span>
-<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">pids =</span> books<span class="sc">$</span>urn,</span>
-<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">words =</span> <span class="fu">c</span>(<span class="st">"dame"</span>, <span class="st">"damer"</span>, <span class="st">"kvinne"</span>, <span class="st">"kvinner"</span>, <span class="st">"og"</span>, <span class="st">"er"</span>))</span>
-<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="fu">glimpse</span>(wom_freq)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>women_freq <span class="ot">&lt;-</span> <span class="fu">get_document_frequencies</span>(</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">pids =</span> books<span class="sc">$</span>urn,</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">words =</span> <span class="fu">c</span>(<span class="st">"dame"</span>, <span class="st">"damer"</span>, <span class="st">"kvinne"</span>, <span class="st">"kvinner"</span>, <span class="st">"og"</span>, <span class="st">"er"</span>))</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a><span class="fu">glimpse</span>(women_freq)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>Rows: 163,909
@@ -412,21 +434,21 @@ $ V3 &lt;list&gt; 2, 1, 1, 1, 1, 3, 19, 1, 1, 2, 1, 15, 1, 9, 3, 3, 9, 8, 15, 22
 $ V4 &lt;list&gt; 138288, 109973, 130050, 45193, 23226, 118260, 85964, 53291, 51249,…</code></pre>
 </div>
 </div>
-<p>The command above returns a data frame with 163909 rows. Notice that the API returns four unnamed columns referring to the document identifier, the term(s) we were looking for, the frequency those terms appear in that particular document and the total word count in that document. Also, as before, these fields are structured as lists. It is therefore a good idea to tidy this data frame up.</p>
+<p>The command above returns a data frame with 163909 rows. Notice that the API returns four unnamed columns referring to the document identifier (<em>V1</em>), the term(s) we were looking for (<em>V2</em>), the frequency those terms appear in that particular document (<em>V3</em>) and the total word count in that document (<em>V4</em>). Also, as before, these fields are structured as lists. It is therefore a good idea to tidy the data frame up a bit.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>wom_freq <span class="ot">&lt;-</span> wom_freq <span class="sc">|&gt;</span></span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">rename</span>(<span class="at">dhlabid =</span> V1,</span>
-<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>         <span class="at">word =</span> V2,</span>
-<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>         <span class="at">count =</span> V3,</span>
-<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">doc_length =</span> V4) <span class="sc">|&gt;</span></span>
-<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
-<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">dhlabid =</span> <span class="fu">map_int</span>(dhlabid, <span class="dv">1</span>),</span>
-<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">word =</span> <span class="fu">map_chr</span>(word, <span class="dv">1</span>),</span>
-<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>         <span class="at">count =</span> <span class="fu">map_int</span>(count, <span class="dv">1</span>),</span>
-<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>         <span class="at">doc_length =</span> <span class="fu">map_int</span>(doc_length, <span class="dv">1</span>))</span>
-<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>wom_freq</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>women_freq <span class="ot">&lt;-</span> women_freq <span class="sc">|&gt;</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">rename</span>(<span class="at">dhlabid =</span> V1,</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>         <span class="at">word =</span> V2,</span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>         <span class="at">count =</span> V3,</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">doc_length =</span> V4) <span class="sc">|&gt;</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">dhlabid =</span> <span class="fu">map_int</span>(dhlabid, <span class="dv">1</span>),</span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">word =</span> <span class="fu">map_chr</span>(word, <span class="dv">1</span>),</span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>         <span class="at">count =</span> <span class="fu">map_int</span>(count, <span class="dv">1</span>),</span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>         <span class="at">doc_length =</span> <span class="fu">map_int</span>(doc_length, <span class="dv">1</span>))</span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>women_freq</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 163,909 × 4
@@ -445,13 +467,13 @@ $ V4 &lt;list&gt; 138288, 109973, 130050, 45193, 23226, 118260, 85964, 53291, 51
 # ℹ 163,899 more rows</code></pre>
 </div>
 </div>
-<p>The resulting object now contains the information we were looking for and structured in a familiar way. Note that this object only contains the counts themselves. However, we have the document ids (<em>dhlabid</em>), so we could retrieve the metadata that was stored in the first object we retrieve (stored as <em>books</em> here), so we can make use of features such as “year” and “city” of publication, “author,”genres”, etc.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> We therefore prepare merge both objects together, the one with the metadata and the one with the term frequencies.</p>
-<div class="no-row-height column-margin column-container"><div id="fn3"><p><sup>3</sup>&nbsp;There are more fields but here we just focus on some of them.</p></div></div><p>It is important to realise that the data frame above is unbalanced because each row refers to a document where the particular term is mentioned at least once (but if it is not mentioned, there is no row). Counting the number of rows for each term makes this very clear. Recall that our corpus has 58,228 documents. The table below indicates the number of documents in which those terms are mentioned. The terms “er” and “og” show up in almost all of them (53,327 and 52,781, respectively) and we can perhaps safely argue that, if those terms do not show up, the document itself is probably unimportant or not very representative, so not having info on them (e.g.&nbsp;<em>doc_lenght</em>) is not going to affect our results.</p>
+<p>The resulting object now contains the information we were looking for and structured in a familiar way. Note that this object only contains the counts themselves. However, we have the document ids (<em>dhlabid</em>), so we could retrieve the metadata that was stored in the first object we retrieve (stored as <em>books</em> here), so we can make use of features such as “year” and “city” of publication, “author,”genres”, etc.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> We can therefore merge both objects together, the one with the metadata and the one with the term frequencies.</p>
+<div class="no-row-height column-margin column-container"><div id="fn3"><p><sup>3</sup>&nbsp;There are more fields but here we just focus on some of them.</p></div></div><p>However, it is important to realise that the data frame above is unbalanced because each row refers to a document where the particular term is mentioned at least once (no row is created if if the particular term is not mentioned). Counting the number of rows for each term makes this very clear. Recall that our corpus has 58,228 documents. The table below indicates the number of documents in which those terms are mentioned. The terms “er” and “og” show up in almost all of them (53,327 and 52,781, respectively) and we can perhaps safely argue that, if those terms do not show up, the document itself is probably unimportant or not very representative, so not having info on them (e.g.&nbsp;<em>doc_lenght</em>) is not going to affect our results.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>wom_freq <span class="sc">|&gt;</span></span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(word)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>women_freq <span class="sc">|&gt;</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(word)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 6 × 2
@@ -465,12 +487,12 @@ $ V4 &lt;list&gt; 138288, 109973, 130050, 45193, 23226, 118260, 85964, 53291, 51
 6 og      52781</code></pre>
 </div>
 </div>
-<p>In fact, however, the problem is less severe because there are documents which do not mention “og” but “er” (or the other terms) and vice versa, so the total number of documents is slightly higher (53,877; but not the full universe we started with). A potential solution is going back and add more terms to the search but we may not succeed in hitting all documents because a few of them might be very small documents anyway.</p>
+<p>In fact, the problem is less severe because there are documents which do not mention “og” but do mention “er” (or the other terms) and vice versa, so the total number of documents with at least one occurrence is slightly higher (53,877; but not the full universe we started with). A potential solution is going back and add more terms to the search but we may not succeed in hitting all documents because a few of them might be very short documents anyway.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>wom_freq <span class="sc">|&gt;</span></span>
-<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(dhlabid)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>women_freq <span class="sc">|&gt;</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(dhlabid)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 53,877 × 2
@@ -489,14 +511,14 @@ $ V4 &lt;list&gt; 138288, 109973, 130050, 45193, 23226, 118260, 85964, 53291, 51
 # ℹ 53,867 more rows</code></pre>
 </div>
 </div>
-<p>More important is the unbalanced nature of the data frame above. Take into account, for instance, that if our search has found 3 instances of “og” in 1 document but none of the other terms, the data frame only contains one row for that document: the one indicating that <em>word</em> “og” has a <em>count</em> of 3 (and <em>doc_lenght</em> of “whatever”). We want though that the data frame contained 6 rows for each document, one for each <em>word</em> we are looking for, indicating a <em>count</em> of 0 when that is the case. The way to deal with is to use <code>complete()</code>, a commands that adds the rows with the categories that are missing (in our case, the terms that are not mentioned in the documents. The function <code>complete()</code> requires indicating the identifying field and the full set of categories present in the other field.</p>
+<p>More important is the unbalanced nature of the data frame above. Take into account, for instance, that if our search has found 3 instances of “og” in 1 document but none of the other terms, the data frame only contains one row for that document: the one indicating that <em>word</em> “og” has a <em>count</em> of 3 (and <em>doc_lenght</em> of “whatever”). We want though to have a “complete” data frame containing 6 rows for each document, one for each <em>word</em> we are looking for, indicating a <em>count</em> of 0 when that is the case. The way to deal with is to use <code>complete()</code>, a commands that adds the rows with the categories that are missing (in our case, the terms that are not mentioned in the documents). The function <code>complete()</code> requires indicating the identifying field and the full set of categories present in the other field.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>wom_freq <span class="ot">&lt;-</span> wom_freq <span class="sc">|&gt;</span></span>
-<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">complete</span>(dhlabid, </span>
-<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>           <span class="at">word =</span> <span class="fu">c</span>(<span class="st">"dame"</span>, <span class="st">"damer"</span>, <span class="st">"kvinne"</span>, <span class="st">"kvinner"</span>, <span class="st">"og"</span>, <span class="st">"er"</span>))</span>
-<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>wom_freq</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>women_freq <span class="ot">&lt;-</span> women_freq <span class="sc">|&gt;</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">complete</span>(dhlabid, </span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>           <span class="at">word =</span> <span class="fu">c</span>(<span class="st">"dame"</span>, <span class="st">"damer"</span>, <span class="st">"kvinne"</span>, <span class="st">"kvinner"</span>, <span class="st">"og"</span>, <span class="st">"er"</span>))</span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>women_freq</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 323,262 × 4
@@ -515,16 +537,16 @@ $ V4 &lt;list&gt; 138288, 109973, 130050, 45193, 23226, 118260, 85964, 53291, 51
 # ℹ 323,252 more rows</code></pre>
 </div>
 </div>
-<p>The result is a data frame with 323,262 rows, which is the number of individual documents with at least 1 hit (53,877) times 6, the number of terms we searched for). We just need to fill in the gaps (NAs) with the adequate information, so we know not only the positive hits but also those with no hits (and the associated <em>doc_lenght</em>).</p>
+<p>The result is a data frame with 323,262 rows, which is the number of individual documents with at least 1 hit (53,877) times 6, the number of terms we searched for. Note for instance the 6 first rows above that refer to the document “100000002”. This document is 42,104 words long and the terms “dame”, “damer”, “er” and “og” are mentioned 10, 1, 447 and 1,349 times, respectively. The terms “kvinne” og “kvinner” are not mentioned, so they did not have a row. The function <code>complete()</code> added that row and assigned the value <em>NA</em>. We just need to fill in the gaps (NAs) with the adequate information, so we know not only the positive hits but also those with no hits, as well as the associated length of that document (<em>doc_lenght</em>).</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>wom_freq <span class="ot">&lt;-</span> wom_freq <span class="sc">|&gt;</span></span>
-<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">count =</span> <span class="fu">if_else</span>(<span class="fu">is.na</span>(count), <span class="dv">0</span>, count)) <span class="sc">|&gt;</span></span>
-<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(dhlabid) <span class="sc">|&gt;</span></span>
-<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">doc_length =</span> <span class="fu">mean</span>(doc_length, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>()</span>
-<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a>wom_freq</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>women_freq <span class="ot">&lt;-</span> women_freq <span class="sc">|&gt;</span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">count =</span> <span class="fu">if_else</span>(<span class="fu">is.na</span>(count), <span class="dv">0</span>, count)) <span class="sc">|&gt;</span></span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(dhlabid) <span class="sc">|&gt;</span></span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">doc_length =</span> <span class="fu">mean</span>(doc_length, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>()</span>
+<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>women_freq</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 323,262 × 4
@@ -547,31 +569,31 @@ $ V4 &lt;list&gt; 138288, 109973, 130050, 45193, 23226, 118260, 85964, 53291, 51
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>books_freq <span class="ot">&lt;-</span> books <span class="sc">|&gt;</span></span>
-<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
-<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(dhlabid, year, city, authors, genres) <span class="sc">|&gt;</span></span>
-<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">dhlabid =</span> <span class="fu">map_int</span>(dhlabid, <span class="dv">1</span>),</span>
-<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">year =</span> <span class="fu">map_int</span>(year, <span class="dv">1</span>),</span>
-<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>         <span class="at">city =</span> <span class="fu">map_chr</span>(city, <span class="dv">1</span>),</span>
-<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>         <span class="at">authors =</span> <span class="fu">map_chr</span>(authors, <span class="dv">1</span>),</span>
-<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">genres =</span> <span class="fu">map_chr</span>(genres, <span class="dv">1</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">full_join</span>(wom_freq, <span class="at">by =</span> <span class="st">"dhlabid"</span>)</span>
-<span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a>books_freq </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>books_freq <span class="ot">&lt;-</span> books <span class="sc">|&gt;</span></span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(dhlabid, year, city, authors, genres) <span class="sc">|&gt;</span></span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">dhlabid =</span> <span class="fu">map_int</span>(dhlabid, <span class="dv">1</span>),</span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">year =</span> <span class="fu">map_int</span>(year, <span class="dv">1</span>),</span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>         <span class="at">city =</span> <span class="fu">map_chr</span>(city, <span class="dv">1</span>),</span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a>         <span class="at">authors =</span> <span class="fu">map_chr</span>(authors, <span class="dv">1</span>),</span>
+<span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">genres =</span> <span class="fu">map_chr</span>(genres, <span class="dv">1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb24-9"><a href="#cb24-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">full_join</span>(women_freq, <span class="at">by =</span> <span class="st">"dhlabid"</span>)</span>
+<span id="cb24-10"><a href="#cb24-10" aria-hidden="true" tabindex="-1"></a>books_freq </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 327,607 × 8
-     dhlabid  year city   authors            genres word    count doc_length
-       &lt;int&gt; &lt;int&gt; &lt;chr&gt;  &lt;chr&gt;              &lt;chr&gt;  &lt;chr&gt;   &lt;dbl&gt;      &lt;dbl&gt;
- 1 100042252  1950 "Oslo" Juvkam , Lizzie    ""     dame       15     111144
- 2 100042252  1950 "Oslo" Juvkam , Lizzie    ""     damer       9     111144
- 3 100042252  1950 "Oslo" Juvkam , Lizzie    ""     er       2573     111144
- 4 100042252  1950 "Oslo" Juvkam , Lizzie    ""     kvinne     31     111144
- 5 100042252  1950 "Oslo" Juvkam , Lizzie    ""     kvinner     6     111144
- 6 100042252  1950 "Oslo" Juvkam , Lizzie    ""     og       3275     111144
- 7 100571583  1932 ""     L ' Orange , H. P. ""     dame        0      26598
- 8 100571583  1932 ""     L ' Orange , H. P. ""     damer       0      26598
- 9 100571583  1932 ""     L ' Orange , H. P. ""     er        340      26598
-10 100571583  1932 ""     L ' Orange , H. P. ""     kvinne      0      26598
+     dhlabid  year city   authors                  genres word  count doc_length
+       &lt;int&gt; &lt;int&gt; &lt;chr&gt;  &lt;chr&gt;                    &lt;chr&gt;  &lt;chr&gt; &lt;dbl&gt;      &lt;dbl&gt;
+ 1 100280168  1906 ""     Raabe , Jens / Bloch , … ""     dame      0      18405
+ 2 100280168  1906 ""     Raabe , Jens / Bloch , … ""     damer     0      18405
+ 3 100280168  1906 ""     Raabe , Jens / Bloch , … ""     er      110      18405
+ 4 100280168  1906 ""     Raabe , Jens / Bloch , … ""     kvin…     0      18405
+ 5 100280168  1906 ""     Raabe , Jens / Bloch , … ""     kvin…     0      18405
+ 6 100280168  1906 ""     Raabe , Jens / Bloch , … ""     og      629      18405
+ 7 100342605  1925 "Oslo" Hægstad , Marius         ""     dame      1      84767
+ 8 100342605  1925 "Oslo" Hægstad , Marius         ""     damer     0      84767
+ 9 100342605  1925 "Oslo" Hægstad , Marius         ""     er     1173      84767
+10 100342605  1925 "Oslo" Hægstad , Marius         ""     kvin…     2      84767
 # ℹ 327,597 more rows</code></pre>
 </div>
 </div>
@@ -580,21 +602,21 @@ $ V4 &lt;list&gt; 138288, 109973, 130050, 45193, 23226, 118260, 85964, 53291, 51
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>books_freq <span class="sc">|&gt;</span></span>
-<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(word)) <span class="sc">|&gt;</span></span>
-<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(word<span class="sc">!=</span><span class="st">"og"</span> <span class="sc">&amp;</span> word<span class="sc">!=</span><span class="st">"er"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">word =</span> <span class="fu">if_else</span>(word<span class="sc">==</span><span class="st">"kvinner"</span>, <span class="st">"kvinne"</span>, word),</span>
-<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">word =</span> <span class="fu">if_else</span>(word<span class="sc">==</span><span class="st">"damer"</span>, <span class="st">"dame"</span>, word)) <span class="sc">|&gt;</span></span>
-<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(dhlabid, year, word) <span class="sc">|&gt;</span></span>
-<span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">count =</span> <span class="fu">sum</span>(count, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a>            <span class="at">doc_length =</span> <span class="fu">mean</span>(doc_length, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb25-9"><a href="#cb25-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>() <span class="sc">|&gt;</span></span>
-<span id="cb25-10"><a href="#cb25-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">rel_freq =</span> <span class="dv">1000</span><span class="sc">*</span>count<span class="sc">/</span>doc_length) <span class="sc">|&gt;</span></span>
-<span id="cb25-11"><a href="#cb25-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(year, word) <span class="sc">|&gt;</span></span>
-<span id="cb25-12"><a href="#cb25-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">rel_freq =</span> <span class="fu">weighted.mean</span>(rel_freq, </span>
-<span id="cb25-13"><a href="#cb25-13" aria-hidden="true" tabindex="-1"></a>                                     doc_length, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb25-14"><a href="#cb25-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> year, <span class="at">y =</span> rel_freq, <span class="at">col =</span> word)) <span class="sc">+</span> </span>
-<span id="cb25-15"><a href="#cb25-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span> <span class="fu">geom_line</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>books_freq <span class="sc">|&gt;</span></span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(word)) <span class="sc">|&gt;</span></span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(word<span class="sc">!=</span><span class="st">"og"</span> <span class="sc">&amp;</span> word<span class="sc">!=</span><span class="st">"er"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">word =</span> <span class="fu">if_else</span>(word<span class="sc">==</span><span class="st">"kvinner"</span>, <span class="st">"kvinne"</span>, word),</span>
+<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">word =</span> <span class="fu">if_else</span>(word<span class="sc">==</span><span class="st">"damer"</span>, <span class="st">"dame"</span>, word)) <span class="sc">|&gt;</span></span>
+<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(dhlabid, year, word) <span class="sc">|&gt;</span></span>
+<span id="cb26-7"><a href="#cb26-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">count =</span> <span class="fu">sum</span>(count, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb26-8"><a href="#cb26-8" aria-hidden="true" tabindex="-1"></a>            <span class="at">doc_length =</span> <span class="fu">mean</span>(doc_length, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb26-9"><a href="#cb26-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>() <span class="sc">|&gt;</span></span>
+<span id="cb26-10"><a href="#cb26-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">rel_freq =</span> <span class="dv">1000</span><span class="sc">*</span>count<span class="sc">/</span>doc_length) <span class="sc">|&gt;</span></span>
+<span id="cb26-11"><a href="#cb26-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(year, word) <span class="sc">|&gt;</span></span>
+<span id="cb26-12"><a href="#cb26-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">rel_freq =</span> <span class="fu">weighted.mean</span>(rel_freq, </span>
+<span id="cb26-13"><a href="#cb26-13" aria-hidden="true" tabindex="-1"></a>                                     doc_length, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb26-14"><a href="#cb26-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> year, <span class="at">y =</span> rel_freq, <span class="at">col =</span> word)) <span class="sc">+</span> </span>
+<span id="cb26-15"><a href="#cb26-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span> <span class="fu">geom_line</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
 <div>
@@ -604,113 +626,113 @@ $ V4 &lt;list&gt; 138288, 109973, 130050, 45193, 23226, 118260, 85964, 53291, 51
 </div>
 </div>
 </div>
-<p>This analysis could be refined in many different ways. We could for instance explore what is behind these trends by distinguishing by genre or dropping the shortest or the longest texts to check whether the results are drive by a particular type of text. There could also be regional differences or by authorship, among other potential hypotheses. It is possible that the trends do not reflect real changes in language use but in the composition of the corpus. In general, always be careful with the composition of the sample in large-scale collections. Imagine that a bunch of specific records (e.g.&nbsp;periodicals, children lit, etc.), published between 1927 and 1940, make up for a significant fraction of the digitised texts present in the collection for that period. The use of “dame/r” and “kvinne/r” in those records would be driving the results but they might not be representative of the phenomenon we are studying.</p>
+<p>This analysis could be refined in many different ways. We could for instance explore what is behind these trends by distinguishing by genre or dropping the shortest or the longest texts to check whether the results are driven by a particular type of text. There could also be regional differences or by authorship, among other potential hypotheses. It is possible that the trends do not reflect real changes in language use but in the composition of the corpus. In general, always be careful with the composition of the sample in large-scale collections. Imagine that a bunch of specific records (e.g.&nbsp;periodicals, children lit, etc.), published between 1927 and 1940, make up for a significant fraction of the digitised texts present in the collection for that period. The use of “dame/r” and “kvinne/r” in those records would potentially be driving the results but they might not be representative of the phenomenon we are studying.</p>
 </section>
 <section id="collocation" class="level1 page-columns page-full">
 <h1>Collocation</h1>
-<p>As well as getting term frequencies, the package <code>dhlabR</code> allows extracting the terms occurring next to the word we are interested in. The function <code>get_collocations()</code> works the same way as the one computing term frequencies. It requires providing a vector containing the unique identifiers of the texts in the corpus we are analysing (<code>pid</code>)), the target word (<code>word</code>) and the number of words <code>before</code> and <code>after</code> the target word to include as context (the default in 10 in both).</p>
+<p>As well as getting term frequencies, the package <code>dhlabR</code> allows extracting the terms occurring next to the word we are interested in. The function <code>get_collocations()</code> works the same way as the one computing term frequencies. It requires providing a vector containing the unique identifiers of the texts in the corpus we are analysing (<code>pid</code>), the target word (<code>word</code>) and the number of words <code>before</code> and <code>after</code> the target word to include as context (the default is 10 in both).</p>
 <p>To limit computational requirements, let’s use a more limited corpus: the books published in the 1930s (a corpus with 10,698 items).</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>books <span class="ot">&lt;-</span> <span class="fu">get_document_corpus</span>(</span>
-<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">doctype =</span> <span class="st">"digibok"</span>, </span>
-<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">from_year =</span> <span class="dv">1930</span>, <span class="at">to_year =</span> <span class="dv">1939</span>,</span>
-<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">lang =</span> <span class="cn">NULL</span>,</span>
-<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">limit =</span> <span class="dv">15000</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>books <span class="ot">&lt;-</span> <span class="fu">get_document_corpus</span>(</span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">doctype =</span> <span class="st">"digibok"</span>, </span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">from_year =</span> <span class="dv">1930</span>, <span class="at">to_year =</span> <span class="dv">1939</span>,</span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">lang =</span> <span class="cn">NULL</span>,</span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">limit =</span> <span class="dv">15000</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <p>We now make the query for obtaining the words occurring next to “dame” within a window of 5 words (before and after). We can only query one term at a time but it is easy to append different data frames after if we wished so. The argument <code>sample_size</code> indicates the number of samples we are retrieving from the API (default is 5000). Instead of analyzing all occurrences of the word in the corpus, the function can analyze a random sample of them to reduce computations. Setting a higher number gets you closer to the full corpus but slows down the computations.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>collocations <span class="ot">&lt;-</span> <span class="fu">get_collocations</span>(</span>
-<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">pids =</span> books<span class="sc">$</span>urn,</span>
-<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">word =</span> <span class="st">"dame"</span>,</span>
-<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">before =</span> <span class="dv">5</span>,</span>
-<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">after =</span> <span class="dv">5</span>,</span>
-<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">sample_size =</span> <span class="dv">10000</span>)</span>
-<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a>collocations <span class="sc">|&gt;</span> </span>
-<span id="cb27-8"><a href="#cb27-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">head</span>(<span class="at">n =</span> <span class="dv">10</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>collocations <span class="ot">&lt;-</span> <span class="fu">get_collocations</span>(</span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">pids =</span> books<span class="sc">$</span>urn,</span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">word =</span> <span class="st">"dame"</span>,</span>
+<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">before =</span> <span class="dv">5</span>,</span>
+<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">after =</span> <span class="dv">5</span>,</span>
+<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">sample_size =</span> <span class="dv">10000</span>)</span>
+<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a>collocations <span class="sc">|&gt;</span> </span>
+<span id="cb28-8"><a href="#cb28-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">head</span>(<span class="at">n =</span> <span class="dv">10</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>                counts dist bdist
-misakte              3    1   0.2
-übønnhørlige         3    1   0.2
-Rodriguez            2    1  0.25
-fam                  2    1  0.25
-skjønnhetsbehov      2    1  0.25
-skidne               2    1  0.25
-livem                2    1  0.25
-vrai                 2    1  0.25
-Dentsche             2    1  0.25
-Norwegerin           2    1  0.25</code></pre>
+<pre><code>             counts dist bdist
+ell               8    2   0.2
+übønnhørlige      3    1   0.2
+misakte           3    1   0.2
+Ørjan             2    1  0.25
+telephone         2    1  0.25
+Taitai            2    1  0.25
+livem             2    1  0.25
+canton            2    1  0.25
+envie             2    1  0.25
+etablert          2    1  0.25</code></pre>
 </div>
 </div>
 <p>This function returns a data frame with three columns: <em>counts</em>, <em>dist</em> and <em>bdist</em>, as well as a list with the terms that are stored as row names (not as a column). <em>counts</em> is the number of times a particular term shows up within the specified window around the target word. <em>dist</em> and <em>bdist</em> are weighted distance score to identify how far from the target word (the latter is a bidirectional distance score). As before, the resulting data frame needs to be tuned before use (a bit involved to be sure because the resulting data frame may sometimes empty fields). For simplicity, let’s also drop the weighting fields: <!--Strange that dist and bdist get very high values: "dist" ranges from 1 to over 10000. How is this possible if I set the window to be 5 before and 5 after? CHECK WITH THE AUTHORS?? --></p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>collocations <span class="ot">&lt;-</span> collocations <span class="sc">|&gt;</span>  </span>
-<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">rownames_to_column</span>(<span class="st">"term"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
-<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">counts =</span> <span class="fu">map_int</span>(counts, <span class="sc">~</span> <span class="cf">if</span> (<span class="fu">length</span>(.x) <span class="sc">==</span> <span class="dv">0</span>) <span class="cn">NA_integer_</span> </span>
-<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a>                          <span class="cf">else</span> <span class="fu">as.integer</span>(.x[[<span class="dv">1</span>]])),</span>
-<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a>         <span class="at">dist   =</span> <span class="fu">map_dbl</span>(dist,   <span class="sc">~</span> <span class="cf">if</span> (<span class="fu">length</span>(.x) <span class="sc">==</span> <span class="dv">0</span>) <span class="cn">NA_real_</span> </span>
-<span id="cb29-7"><a href="#cb29-7" aria-hidden="true" tabindex="-1"></a>                          <span class="cf">else</span> <span class="fu">as.numeric</span>(.x[[<span class="dv">1</span>]])),</span>
-<span id="cb29-8"><a href="#cb29-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">bdist  =</span> <span class="fu">map_dbl</span>(bdist,  <span class="sc">~</span> <span class="cf">if</span> (<span class="fu">length</span>(.x) <span class="sc">==</span> <span class="dv">0</span>) <span class="cn">NA_real_</span> </span>
-<span id="cb29-9"><a href="#cb29-9" aria-hidden="true" tabindex="-1"></a>                          <span class="cf">else</span> <span class="fu">as.numeric</span>(.x[[<span class="dv">1</span>]]))) <span class="sc">|&gt;</span></span>
-<span id="cb29-10"><a href="#cb29-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(term, counts)</span>
-<span id="cb29-11"><a href="#cb29-11" aria-hidden="true" tabindex="-1"></a>collocations </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>collocations <span class="ot">&lt;-</span> collocations <span class="sc">|&gt;</span>  </span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">rownames_to_column</span>(<span class="st">"term"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">counts =</span> <span class="fu">map_int</span>(counts, <span class="sc">~</span> <span class="cf">if</span> (<span class="fu">length</span>(.x) <span class="sc">==</span> <span class="dv">0</span>) <span class="cn">NA_integer_</span> </span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>                          <span class="cf">else</span> <span class="fu">as.integer</span>(.x[[<span class="dv">1</span>]])),</span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a>         <span class="at">dist   =</span> <span class="fu">map_dbl</span>(dist,   <span class="sc">~</span> <span class="cf">if</span> (<span class="fu">length</span>(.x) <span class="sc">==</span> <span class="dv">0</span>) <span class="cn">NA_real_</span> </span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a>                          <span class="cf">else</span> <span class="fu">as.numeric</span>(.x[[<span class="dv">1</span>]])),</span>
+<span id="cb30-8"><a href="#cb30-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">bdist  =</span> <span class="fu">map_dbl</span>(bdist,  <span class="sc">~</span> <span class="cf">if</span> (<span class="fu">length</span>(.x) <span class="sc">==</span> <span class="dv">0</span>) <span class="cn">NA_real_</span> </span>
+<span id="cb30-9"><a href="#cb30-9" aria-hidden="true" tabindex="-1"></a>                          <span class="cf">else</span> <span class="fu">as.numeric</span>(.x[[<span class="dv">1</span>]]))) <span class="sc">|&gt;</span></span>
+<span id="cb30-10"><a href="#cb30-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(term, counts)</span>
+<span id="cb30-11"><a href="#cb30-11" aria-hidden="true" tabindex="-1"></a>collocations </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code># A tibble: 20,740 × 2
-   term            counts
-   &lt;chr&gt;            &lt;int&gt;
- 1 misakte              3
- 2 übønnhørlige         3
- 3 Rodriguez            2
- 4 fam                  2
- 5 skjønnhetsbehov      2
- 6 skidne               2
- 7 livem                2
- 8 vrai                 2
- 9 Dentsche             2
-10 Norwegerin           2
-# ℹ 20,730 more rows</code></pre>
+<pre><code># A tibble: 20,706 × 2
+   term         counts
+   &lt;chr&gt;         &lt;int&gt;
+ 1 ell               8
+ 2 übønnhørlige      3
+ 3 misakte           3
+ 4 Ørjan             2
+ 5 telephone         2
+ 6 Taitai            2
+ 7 livem             2
+ 8 canton            2
+ 9 envie             2
+10 etablert          2
+# ℹ 20,696 more rows</code></pre>
 </div>
 </div>
 <p>The most common terms next to “dame” are stop words (and punctuation symbols), as expected.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>collocations <span class="sc">|&gt;</span></span>
-<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(counts))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a>collocations <span class="sc">|&gt;</span></span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(counts))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code># A tibble: 20,740 × 2
+<pre><code># A tibble: 20,706 × 2
    term  counts
    &lt;chr&gt;  &lt;int&gt;
- 1 en     12189
- 2 ,      10992
- 3 .       9421
- 4 og      4640
- 5 som     4129
- 6 med     3039
- 7 var     2853
- 8 i       2811
- 9 den     2583
-10 er      2032
-# ℹ 20,730 more rows</code></pre>
+ 1 en     12019
+ 2 ,      10780
+ 3 .       9308
+ 4 og      4599
+ 5 som     4103
+ 6 med     3009
+ 7 var     2857
+ 8 i       2819
+ 9 den     2614
+10 er      1995
+# ℹ 20,696 more rows</code></pre>
 </div>
 </div>
-<p>We need to get rid of them. Extract Norwegian stop words. The function <code>get_stopwords()</code> from the <code>tidytext</code> package pulls stop words from different languages. Here we choose <code>"no"</code>.</p>
+<p>We need to get rid of them. One way of doing this is by having a dictionary of Norwegian stop words that we could rely on. The function <code>get_stopwords()</code> from the <code>tidytext</code> package pulls stop words from different languages. Here we choose <code>"no"</code>.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidytext)</span>
-<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a>norsk_stop <span class="ot">&lt;-</span> <span class="fu">get_stopwords</span>(<span class="at">language =</span> <span class="st">"no"</span>)</span>
-<span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a>norsk_stop</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb34"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidytext)</span>
+<span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a>norsk_stop <span class="ot">&lt;-</span> <span class="fu">get_stopwords</span>(<span class="at">language =</span> <span class="st">"no"</span>)</span>
+<span id="cb34-3"><a href="#cb34-3" aria-hidden="true" tabindex="-1"></a>norsk_stop</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 176 × 2
@@ -729,124 +751,124 @@ Norwegerin           2    1  0.25</code></pre>
 # ℹ 166 more rows</code></pre>
 </div>
 </div>
-<p>We then remove then from the previous object using <code>anti_join()</code> and present the most common terms occurring next to “dame”.</p>
+<p>The resulting data frame contains 176 Norwegian stopwords, such as “og”, “i”, “jeg”, “det”, etc. We can then remove them from the previous object using <code>anti_join()</code> and present the most common terms occurring next to “dame”.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>collocations <span class="sc">|&gt;</span></span>
-<span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">anti_join</span>(norsk_stop, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">"term"</span> <span class="ot">=</span> <span class="st">"word"</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb35-3"><a href="#cb35-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(counts))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>collocations <span class="sc">|&gt;</span></span>
+<span id="cb36-2"><a href="#cb36-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">anti_join</span>(norsk_stop, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">"term"</span> <span class="ot">=</span> <span class="st">"word"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb36-3"><a href="#cb36-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(counts))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code># A tibble: 20,592 × 2
+<pre><code># A tibble: 20,559 × 2
    term  counts
    &lt;chr&gt;  &lt;int&gt;
- 1 ,      10992
- 2 .       9421
- 3 ung     1953
- 4 »       1638
- 5 «       1491
- 6 En      1400
- 7 —       1372
- 8 unge    1198
- 9 sig      961
-10 ?        846
-# ℹ 20,582 more rows</code></pre>
+ 1 ,      10780
+ 2 .       9308
+ 3 ung     1945
+ 4 »       1679
+ 5 «       1514
+ 6 En      1396
+ 7 —       1362
+ 8 unge    1227
+ 9 sig      941
+10 ?        832
+# ℹ 20,549 more rows</code></pre>
 </div>
 </div>
-<p>There are still some issues here. The most apparent is all those punctuation symbols but we can also see that upper- and lower-case letters might prevent identifying terms that are otherwise equal<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> Although invisible, there might also be blanks at the beginning or at the end of a string that also count as characters and complicate identifying the same terms. The code below therefore removes potential blank spaces, converts all characters into lower-case and filters out rows containing symbols instead of letters using a regular expression that allows one or more of the specified characters between the start and the end of a string. Notice also that we are removing the stop words last because that list is all in lower-case characters, so doing it before transforming <em>term</em> into lower-case would miss many stop words whose first character appears capitalised.</p>
-<div class="no-row-height column-margin column-container"><div id="fn4"><p><sup>4</sup>&nbsp;Unless that we think that knowing that the term is at the beginning of a sentence is useful. Similarly, punctuation marks can also be informative. It all depends on what is our research question and which features of the corpus may help us better answer it.</p></div></div><div class="cell">
+<p>There are still some issues here. The most apparent is all those punctuation symbols but we can also see that upper- and lower-case letters might prevent identifying terms that are otherwise equal.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> Although invisible, there might also be blanks at the beginning or at the end of a string that also count as characters and complicate identifying the same terms. The code below therefore removes potential blank spaces, converts all characters into lower-case and filters out rows containing symbols instead of letters using a regular expression that allows one or more of the specified characters between the start and the end of a string. Notice also that we are removing the stop words last because that list is all in lower-case characters, so doing it before transforming <em>term</em> into lower-case would miss many stop words whose first character appears capitalised.</p>
+<div class="no-row-height column-margin column-container"><div id="fn4"><p><sup>4</sup>&nbsp;Unless we want to distinguish those terms that are located at the beginning of a sentence is useful. Similarly, punctuation marks can also be informative. It all depends on what is our research question and which features of the corpus may help us better answer it.</p></div></div><div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>collocations <span class="sc">|&gt;</span></span>
-<span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">term =</span> <span class="fu">str_trim</span>(term),</span>
-<span id="cb37-3"><a href="#cb37-3" aria-hidden="true" tabindex="-1"></a>         <span class="at">term =</span> <span class="fu">str_to_lower</span>(term)) <span class="sc">|&gt;</span></span>
-<span id="cb37-4"><a href="#cb37-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="fu">str_detect</span>(term, <span class="st">"^[A-Za-zæøåÆØÅ]+$"</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb37-5"><a href="#cb37-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">anti_join</span>(norsk_stop, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">"term"</span> <span class="ot">=</span> <span class="st">"word"</span>)) <span class="sc">|&gt;</span>  </span>
-<span id="cb37-6"><a href="#cb37-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(counts))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>collocations <span class="sc">|&gt;</span></span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">term =</span> <span class="fu">str_trim</span>(term),</span>
+<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a>         <span class="at">term =</span> <span class="fu">str_to_lower</span>(term)) <span class="sc">|&gt;</span></span>
+<span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="fu">str_detect</span>(term, <span class="st">"^[A-Za-zæøåÆØÅ]+$"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">anti_join</span>(norsk_stop, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">"term"</span> <span class="ot">=</span> <span class="st">"word"</span>)) <span class="sc">|&gt;</span>  </span>
+<span id="cb38-6"><a href="#cb38-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(counts))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code># A tibble: 19,133 × 2
+<pre><code># A tibble: 19,107 × 2
    term   counts
    &lt;chr&gt;   &lt;int&gt;
- 1 ung      1953
- 2 unge     1198
- 3 sig       961
+ 1 ung      1945
+ 2 unge     1227
+ 3 sig       941
  4 gammel    718
- 5 gamle     661
- 6 sa        647
- 7 mig       450
- 8 liten     412
- 9 ham       377
-10 eldre     366
-# ℹ 19,123 more rows</code></pre>
+ 5 gamle     681
+ 6 sa        649
+ 7 mig       460
+ 8 liten     402
+ 9 ham       367
+10 eldre     357
+# ℹ 19,097 more rows</code></pre>
 </div>
 </div>
-<p>The results look much better and are very telling about the context in which the term dame is mentioned in this corpus.</p>
+<p>The results look much better and are very telling about the context in which the term dame is mentioned in this corpus. It seems that having a sense of women’s ages was very important in those books published in 1930.</p>
 </section>
-<section id="keywords-in-context" class="level1">
+<section id="keywords-in-context" class="level1 page-columns page-full">
 <h1>Keywords in context</h1>
 <p>As well as counting the terms appearing next to the word we are interested in, we may want to have a look at the overall context in which those words appear. The function <code>get_concordance()</code> does the job for you. It works as the previous functions: it requires providing the text identifiers (<em>pid</em>), indicating the term (or terms) we are interested in (<em>words</em>) and specifying the <em>window</em>, the number of characters before and after the matching word that will be retrieved (default is 20). The optional argument <em>limit</em> indicates the maximum number of results to be returned (default is 5000). You will want all but here, which it is just an illustration, we set it to 20.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb39"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a>conc <span class="ot">&lt;-</span> <span class="fu">get_concordance</span>(</span>
-<span id="cb39-2"><a href="#cb39-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">pid =</span> books<span class="sc">$</span>urn,</span>
-<span id="cb39-3"><a href="#cb39-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">words =</span> <span class="st">"dame"</span>,</span>
-<span id="cb39-4"><a href="#cb39-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">window =</span> <span class="dv">30</span>,</span>
-<span id="cb39-5"><a href="#cb39-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">limit =</span> <span class="dv">20</span>) </span>
-<span id="cb39-6"><a href="#cb39-6" aria-hidden="true" tabindex="-1"></a>conc <span class="sc">|&gt;</span> <span class="fu">glimpse</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>conc <span class="ot">&lt;-</span> <span class="fu">get_concordance</span>(</span>
+<span id="cb40-2"><a href="#cb40-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">pid =</span> books<span class="sc">$</span>urn,</span>
+<span id="cb40-3"><a href="#cb40-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">words =</span> <span class="st">"dame"</span>,</span>
+<span id="cb40-4"><a href="#cb40-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">window =</span> <span class="dv">30</span>,</span>
+<span id="cb40-5"><a href="#cb40-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">limit =</span> <span class="dv">20</span>) </span>
+<span id="cb40-6"><a href="#cb40-6" aria-hidden="true" tabindex="-1"></a>conc <span class="sc">|&gt;</span> <span class="fu">glimpse</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>Rows: 20
 Columns: 3
-$ docid &lt;named list&gt; 100228576, 100266573, 100228971, 100365359, 100608312, 10…
-$ urn   &lt;named list&gt; "URN:NBN:no-nb_digibok_2014091908049", "URN:NBN:no-nb_dig…
-$ conc  &lt;named list&gt; "Nu kom det en &lt;b&gt;dame&lt;/b&gt; og satte sig på stolen rett fo…</code></pre>
+$ docid &lt;named list&gt; 100373458, 100375088, 100512661, 100439919, 100065692, 10…
+$ urn   &lt;named list&gt; "URN:NBN:no-nb_digibok_2018031348020", "URN:NBN:no-nb_dig…
+$ conc  &lt;named list&gt; "... Denne unget &lt;b&gt;dame&lt;/b&gt; burde ha hatt et barn , sa h…</code></pre>
 </div>
 </div>
 <p>The function returns a data frame with two columns that identify the individual texts containing the target term and a column named <em>conc</em> with the text surrounding that keyword. As before, it needs a bit of tuning, so we have it in a more familiar format. You could now work on this data frame the same way you work with any other object we have been looking into.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Show code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>conc <span class="sc">|&gt;</span></span>
-<span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
-<span id="cb41-3"><a href="#cb41-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">docid =</span> <span class="fu">map_int</span>(docid, <span class="dv">1</span>),</span>
-<span id="cb41-4"><a href="#cb41-4" aria-hidden="true" tabindex="-1"></a>         <span class="at">urn   =</span> <span class="fu">map_chr</span>(urn, <span class="dv">1</span>),</span>
-<span id="cb41-5"><a href="#cb41-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">conc  =</span> <span class="fu">map_chr</span>(conc, <span class="dv">1</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb41-6"><a href="#cb41-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(docid, conc)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb42"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>conc <span class="sc">|&gt;</span></span>
+<span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
+<span id="cb42-3"><a href="#cb42-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">docid =</span> <span class="fu">map_int</span>(docid, <span class="dv">1</span>),</span>
+<span id="cb42-4"><a href="#cb42-4" aria-hidden="true" tabindex="-1"></a>         <span class="at">urn   =</span> <span class="fu">map_chr</span>(urn, <span class="dv">1</span>),</span>
+<span id="cb42-5"><a href="#cb42-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">conc  =</span> <span class="fu">map_chr</span>(conc, <span class="dv">1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb42-6"><a href="#cb42-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(docid, conc)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 20 × 2
        docid conc                                                               
        &lt;int&gt; &lt;chr&gt;                                                              
- 1 100228576 "Nu kom det en &lt;b&gt;dame&lt;/b&gt; og satte sig på stolen rett foran Cæsar…
- 2 100266573 "... Men det er et spørsmål om ikke denne edle følelse blev noe bl…
- 3 100228971 "Ja ja . Pen &lt;b&gt;dame&lt;/b&gt; forresten . Men hun vår nå en jåle , da .…
- 4 100365359 "... Chaufføren trodde De var full , eller at en &lt;b&gt;dame&lt;/b&gt; hadde…
- 5 100608312 "... to den natten for å få fatt i skoene til en stor &lt;b&gt;dame&lt;/b&gt; …
- 6 100257063 "... de Police , Fouché , for en av hans elskerinner , en &lt;b&gt;dame&lt;…
- 7 100330049 "... Og vi fikk øie på en kraftig middelaldrende &lt;b&gt;dame&lt;/b&gt; . Men…
- 8 100288455 "Norsk &lt;b&gt;dame&lt;/b&gt; alm an akk . Oslo , Halvorsen &amp; Larsen Siste ut…
- 9 100135818 "... Var det for en Handelsmand ! Se nu Pauline , hvorledes var hu…
-10 100204228 "... I almindelighet tror jeg en mann bør holde for sig seiv hvad …
-11 100548873 "... Hun har også vært en energisk &lt;b&gt;dame&lt;/b&gt; som drev den store …
-12 100289438 "... En eldre &lt;b&gt;dame&lt;/b&gt; , neppe nervøs , faller og brekker armen…
-13 100579573 "... Gaden — hvor vi saae Vinduerne , med en forfærdelig Skjælden …
-14 100169605 "... å trekke både konge og ess i en farve hvor denne har dåmen , …
-15 100210255 "... Jeg så en slik nydelig ung &lt;b&gt;dame&lt;/b&gt; gå hit for en stund si…
-16 100078233 "— De er en fortryllende ung &lt;b&gt;dame&lt;/b&gt; . Henrykt over å møte Dem…
-17 100046915 "... Den lille vennekrets visste allerede beskjed om hvem Genia va…
-18 100512670 "Georges øvede øine opdaget en &lt;b&gt;dame&lt;/b&gt; med grå pelskåpe ved ku…
-19 100078233 "gamle &lt;b&gt;dame&lt;/b&gt; som nu nærmer sig de nitti , bor altså i Newcas…
-20 100309582 "... grand støtt når jeg så ham gjøre øine til hver eneste pen &lt;b&gt;…</code></pre>
+ 1 100373458 "... Denne unget &lt;b&gt;dame&lt;/b&gt; burde ha hatt et barn , sa han til si…
+ 2 100375088 "... seks ryttere som kom i smått trav like efter — det var Mason …
+ 3 100512661 "... Al legger merke til en høi &lt;b&gt;dame&lt;/b&gt; i femtiårsalderen som …
+ 4 100439919 "... , Johannes , Oslo 186. Fabrikker ved Akerselven . Kull 175 18…
+ 5 100065692 "... På den andre siden sitter mamma som en fin ung &lt;b&gt;dame&lt;/b&gt; , …
+ 6 100343900 "\" And the good &lt;b&gt;dame&lt;/b&gt; , thank Heaven , is somewhat blind , …
+ 7 100069342 "... Sønnen hadde sittet og soupert sammen med en ung &lt;b&gt;dame&lt;/b&gt; …
+ 8 100310574 "— Sandelig er De en modig &lt;b&gt;dame&lt;/b&gt; , sa han og så på Benedikte…
+ 9 100570518 "... Pater Benediet , der straks var klar over den gunstige Lejlig…
+10 100072755 "Den sortklædde &lt;b&gt;dame&lt;/b&gt; i bilen står igjen for hennes indre . …
+11 100094871 "... gamle &lt;b&gt;dame&lt;/b&gt; ved å gi henne en usvikelig overbevisning o…
+12 100313421 "... æresborger ; - &lt;b&gt;dame&lt;/b&gt; , / . hoffdame ; - erklarung , / .…
+13 100047686 "... For nogen uker siden , da jeg nød den lykke å sitte ved siden…
+14 100297524 "Dette blev også meget treffende uttrykt av en ung &lt;b&gt;dame&lt;/b&gt; en …
+15 100007695 "... Ombord treffer han en ung norsk &lt;b&gt;dame&lt;/b&gt; , Camilla Barner …
+16 100295217 "... . » « Vil De søke omtalte &lt;b&gt;dame&lt;/b&gt; på Cap Ferrat ? » Maigr…
+17 100350085 "... Hun er en henrivende ung &lt;b&gt;dame&lt;/b&gt; , de bor i etasjen over …
+18 100190144 "gang er det med en &lt;b&gt;dame&lt;/b&gt; av det høiere selskapsliv i Oslo .…
+19 100220481 "Hjelp ! Hjelp mig ! . . . Har De sett en &lt;b&gt;dame&lt;/b&gt; gå forbi her…
+20 100228576 "... Den ene var en eldre sydamerikansk &lt;b&gt;dame&lt;/b&gt; med hvitt hår …</code></pre>
 </div>
 </div>
 <hr>
-<p>We finish here. The package <code>dhlabR</code> is still under development and scarcely documented. There are also other functions we have not explored such as <code>get_dispersion()</code>. If you are interested, you can find more details <a href="https://github.com/NationalLibraryOfNorway/dhlabR/tree/main/R">here</a>.</p>
+<p>I am going to leave it here.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> I hope that this offers a hint of the promises (and perils) of accessing the collection hosted by the Norwegian National Library. It is now your turn to find interesting stories behind this wealth of information.</p>
 
 
-</section>
+<div class="no-row-height column-margin column-container"><div id="fn5"><p><sup>5</sup>&nbsp;The package <code>dhlabR</code> is still under development and scarcely documented. There are also other functions we have not explored such as <code>get_dispersion()</code>. If you are interested, you can find more details <a href="https://github.com/NationalLibraryOfNorway/dhlabR/tree/main/R">here</a>.</p></div></div></section>
 
 
 </main> <!-- /main -->
