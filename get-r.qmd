@@ -78,11 +78,11 @@ Starting a R script.
 
 As well as the appropriate software (R and RStudio), this session uses two historical data sets to illustrate the concepts and methods covered here (you should have downloaded them). In order to start exploring this information, we first need to import the data into the R environment. 
 
-As an illustration, let's focus on the **Paisley dataset**, one of the historical sources we will be exploring here. The raw data is stored as an excel spreadsheet named "paisley-data.xlsx" in the folder "data". The command `readxl()` imports this excel file into the R environment. Although `readxl` is contained in the tidyverse package, you still need to open it explicitly using `library()`.
+As an illustration, let's focus on the **Paisley dataset**, one of the historical sources we will be exploring here. The raw data is stored as an excel spreadsheet named "paisley-data-raw.xlsx" in the folder "data". The command `readxl()` imports this excel file into the R environment. Although `readxl` is contained in the tidyverse package, you still need to open it explicitly using `library()`.
 
 ```{r}
 library(readxl)
-data <- read_excel("data/paisley-data.xlsx")
+data <- read_excel("data/paisley-data-raw.xlsx")
 ```
 
 Notice that we are instructing R to find the file that is located in a particular folder. We are using a *relative path* that stems from where your project is saved in (if the data is in the same working directory, you don't need the path, just the file name).^[This will work assuming the working directory is set to the appropriate folder (see previous step above). Although we strongly advice not to use menus, finding the appropriate path to your files is not always straightforward, so we make an exception here.] Notice also the symbol `<-` (called *assignment operator*). It serves to create a (temporary) *object*, named `data` containing the Paisley data, which is now in the "environment" we are working with. The name of the object is up to you, we call it "data" but it could be anything else with certain restrictions (i.e. not starting with a number). One neat R feature is that you can load many *objects* simultaneously (with different pieces of information each) and treat them separately depending on your needs (we will see that we can "create" those objects ourselves as results of our analyses).

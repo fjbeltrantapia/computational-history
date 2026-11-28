@@ -1,0 +1,1001 @@
+casen,no,month,year,forename,surname,sex,age,born,countryb,reside,feet,inches,weight,occup,employed,literacy,marks,offence,sentence,source,occup_adj,lit_adj,lit_rank,marks_adj,age_class,weight_kg,height
+1,17,january,1841,AGNES,M'INTYRE,female,24,paisley,scotland,colinslee,5,5,NA,prostitute,unemployed,read a little,fancy marks right arm,breach of peace,10 days,HH21 32/1,prostitute,read,read a little,mark,"(19,50]",NA,165.1
+2,45,january,1841,CATHERINE,CARLIN OR WILSON,female,30,irvine,scotland,paisley,4,5,NA,shewing,employed,illiterate,no mark,linen yarn,not proven,HH21 32/1,shewing,illiterate,illiterate,none,"(19,50]",NA,134.62
+3,68,january,1841,JEAN,WRIGHT,female,17,paisley,scotland,paisley,5,1,NA,prostitute,unemployed,read a little,no mark,silver watch,NA,HH21 32/1,prostitute,read,read a little,none,"(14,19]",NA,154.94
+4,91,february,1841,MARGRET,M'HAFFERTY,female,18,glasgow,scotland,paisley,5,11.5,NA,prostitute,unemployed,read tolerably,no mark,15/- stirling,NA,HH21 32/1,prostitute,read,read tolerably,none,"(14,19]",NA,181.61
+5,93,february,1841,JANET,M'LEAN,female,25,cathcart,scotland,strabungo,5,6,NA,servant,employed,read a little,no mark,pair ofblankets,14 days,HH21 32/1,servant,read,read a little,none,"(19,50]",NA,167.64000000000001
+6,263,april,1841,ELIZA,DUNCAN,female,34,belfast,ireland,paisley,5,8,NA,prostitute,unemployed,read a little,lame of left foot,silver watch,6 months,HH21 32/1,prostitute,read,read a little,other,"(19,50]",NA,172.72
+7,280,april,1841,ANN,RYLEY,female,45,sligo,ireland,glasgow,5,5,NA,hawking,unemployed,illiterate,one of left handfingers crooked,vagrancy,10 days,HH21 32/1,hawking,illiterate,illiterate,other,"(19,50]",NA,165.1
+8,299,april,1841,MARGRET,M'LEOD,female,40,greenock,scotland,greenock,5,0.5,NA,hawking,employed,read & write tolerably,brown spot on right eye,two tartan plaids,7 years transportation,HH21 32/1,hawking,write,read & write tolerably,other,"(19,50]",NA,153.67000000000002
+9,300,april,1841,MARY,MILLAR OR LINTON,female,19,greenock,scotland,greenock,5,1.25,NA,mill girl,unemployed,read a little,no mark,three mens shirts and a petticoat,7 years transportation,HH21 32/1,mill girl,read,read a little,none,"(14,19]",NA,155.57500000000002
+10,310,april,1841,JEAN,M'KINLAY OR POLLOCK,female,29,glasgow,scotland,pollockshaws,5,3.5,NA,hawking,employed,read a little,no mark,to be detained as a witness,NA,HH21 32/1,hawking,read,read a little,none,"(19,50]",NA,161.29000000000002
+11,343,may,1841,AGNES,CURRIE OR LACHLAN,female,35,islay,scotland,paisley,4,11.5,NA,hawking,employed,read a little,no mark,quantity of matle,20 days,HH21 32/1,hawking,read,read a little,none,"(19,50]",NA,151.13
+12,382,june,1841,ELLIZA,MUNN,female,18,johnston,scotland,johnston,5,0,NA,shewing shawls,unemployed,read a little,no mark,half stone oat meal half lb butter quarter lb sugar and half lb ta,20 days,HH21 32/1,shewing shawls,read,read a little,none,"(14,19]",NA,152.4
+13,425,june,1841,SARAH,BLACK OR M'PHERSON,female,36,glasgow,scotland,kelvindock,4,11.25,NA,millgirl,unemployed,read a little,no mark,uttering base coin,15 months,HH21 32/1,millgirl,read,read a little,none,"(19,50]",NA,150.495
+57,3,january,1841,THOMAS,ROBERTSON,male,19,paisley,scotland,high st,5,9,NA,weaver,employed,read tolerably,no mark,trespassing in the pursuit of game,NA,HH21 32/1,weaver,read,read tolerably,none,"(14,19]",NA,175.26
+58,19,january,1841,JOHN,MONTGOMERY,male,24,somerset,england,barracks,5,7.25,NA,soldier,employed,read & write well,mary marked left arm,desertion,NA,HH21 32/1,soldier,write,read & write well,mark,"(19,50]",NA,170.815
+59,52,january,1841,JAMES,DUDGEON,male,28,ireland,ireland,johnston,5,8.5,NA,shoemaking,employed,read & write tolerably,lame of right leg,lead & copper of a pump,NA,HH21 32/1,shoemaking,write,read & write tolerably,other,"(19,50]",NA,173.99
+60,61,january,1841,THOMAS,ORR,male,16,thornliebank,scotland,pollockshaws,5,1,NA,twisting,unemployed,read & write a little,no mark,rape,NA,HH21 32/1,twisting,read,read & write a little,none,"(14,19]",NA,154.94
+61,110,february,1841,JAMES,SWEENY,male,21,ireland,ireland,paisley,5,6.75,NA,labourer,unemployed,read & write well,no mark,assault & theft,14 days,HH21 32/1,labourer,write,read & write well,none,"(19,50]",NA,169.54500000000002
+62,146,february,1841,WILLIAM,FERRIER,male,33,paisley,scotland,paisley,5,6,NA,carting,unemployed,read & write tolerably,no mark,breach of turnpick act,14 days,HH21 32/1,carting,write,read & write tolerably,none,"(19,50]",NA,167.64000000000001
+63,167,march,1841,JAMES,STEVENSON,male,18,glasgow,scotland,glasgow,5,8,NA,hawking,unemployed,read a little,no mark,vagrancy,NA,HH21 32/1,hawking,read,read a little,none,"(14,19]",NA,172.72
+64,174,march,1841,GEORGE,CROZIER,male,30,ireland,ireland,new castle,5,5.5,NA,labourer,unemployed,illiterate,no mark,breech of the peace,15 days,HH21 32/1,labourer,illiterate,illiterate,none,"(19,50]",NA,166.37
+65,183,march,1841,HUGH,M'KENDERICK,male,27,ireland,ireland,paisley,5,11,NA,shoemaking,employed,illiterate,no mark,coat vest trowsers & blue bonnet,not proven,HH21 32/1,shoemaking,illiterate,illiterate,none,"(19,50]",NA,180.34
+66,213,march,1841,JOHN,BLAIR,male,18,bishopton,scotland,bishopton,5,1,NA,labourer,employed,read & write a little,no mark,corn qunatity not known,NA,HH21 32/1,labourer,read,read & write a little,none,"(14,19]",NA,154.94
+67,219,march,1841,DAVID,ADAM,male,17,paisley,scotland,paisley,5,3,NA,labourer,employed,read a little,no mark,cotton shirt with linen breast & wrist bands,60 days,HH21 32/1,labourer,read,read a little,none,"(14,19]",NA,160.02
+68,221,march,1841,JAMES,MALLON,male,26,ireland,ireland,paisley,5,6.25,NA,soldier,employed,read & write a little,no mark,breach of articles of war,30 days,HH21 32/1,soldier,read,read & write a little,none,"(19,50]",NA,168.275
+69,240,march,1841,THOMAS,M'CAFFERY,male,28,enniskillen,ireland,paisley,5,9.5,NA,labourer,employed,read a little,scar under right eye,assault,NA,HH21 32/1,labourer,read,read a little,scar,"(19,50]",NA,176.53
+70,250,april,1841,JAMES,WYLIE,male,18,lochwinnoch,scotland,lochwinnoch,5,7,NA,labourer,employed,read & write tolerably,no mark,assault,28 days,HH21 32/1,labourer,write,read & write tolerably,none,"(14,19]",NA,170.18
+71,262,april,1841,JOHN,BAXTER,male,30,houston,scotland,erskine,5,11.25,NA,labourer,employed,read & write tolerably,no mark,breech of the peace,NA,HH21 32/1,labourer,write,read & write tolerably,none,"(19,50]",NA,180.975
+72,266,april,1841,DAVID,SMITH,male,30,paisley,scotland,paisley,5,4,NA,flesher,unemployed,read & write a little,no mark,assault & breach of the peace,30 days,HH21 32/1,flesher,read,read & write a little,none,"(19,50]",NA,162.56
+73,270,april,1841,ARCHIBALD,STEWART,male,44,ireland,ireland,paisley,5,6,NA,labourer,employed,read a little,blindof left eye,pair of boots,30 days,HH21 32/1,labourer,read,read a little,blind,"(19,50]",NA,167.64000000000001
+74,282,april,1841,DAVID,YOUNG,male,22,barrhead,scotland,barrhead,5,6.25,NA,cabinet making,employed,read & write well,no mark,assault,60 days,HH21 32/1,cabinet making,write,read & write well,none,"(19,50]",NA,168.275
+75,330,may,1841,VALENTINE,WAUGH JNR,male,18,london derry,ireland,greenock,5,6,NA,seaman,unemployed,illiterate,no mark,28lbs iron consistingof seven bolts & other articles,10 days,HH21 32/1,seaman,illiterate,illiterate,none,"(14,19]",NA,167.64000000000001
+76,334,may,1841,CHARLES,DOCHERTY,male,26,paisley,scotland,paisley,5,2.25,NA,chimney sweeping,employed,read a little,pockpitted,breech of the peace,20 days,HH21 32/1,chimney sweeping,read,read a little,other,"(19,50]",NA,158.115
+77,340,may,1841,JOHN,M'KINNON,male,39,ayr,scotland,b  of w,5,5,NA,tailoring,employed,read & write tolerably,pockpitted,assault and breach of the peace,NA,HH21 32/1,tailoring,write,read & write tolerably,other,"(19,50]",NA,165.1
+78,344,may,1841,ALEXANDER,BAILLE,male,55,paisley,scotland,paisley,5,10,NA,shopkeeping,unemployed,read & write well,no mark,150 wands,10 days,HH21 32/1,shopkeeping,write,read & write well,none,"(50,Inf]",NA,177.8
+79,363,may,1841,CHARLES,STEVENSON,male,45,ireland,ireland,paisley,5,4.5,NA,broker,employed,read a little,no mark,reset of theft,NA,HH21 32/1,broker,read,read a little,none,"(19,50]",NA,163.83
+80,364,may,1841,MAXWELL,BANKS,male,33,edinburgh,scotland,paisley,5,6.75,NA,soldier,employed,read & write well,pockpitted,breach of the articles of war,14 days,HH21 32/1,soldier,write,read & write well,other,"(19,50]",NA,169.54500000000002
+81,384,june,1841,JAMES,HAND,male,22,glasgow,scotland,paisley,5,8,NA,soldier,employed,read & write tolerably,pockpitted,breach of the articles of war,10 days,HH21 32/1,soldier,write,read & write tolerably,other,"(19,50]",NA,172.72
+82,397,june,1841,WILLIAM,M'DONALD,male,28,edinburgh,scotland,paisley,5,8,NA,soldier,employed,read & write well,no mark,breach of the articles of war,40 days,HH21 32/1,soldier,write,read & write well,none,"(19,50]",NA,172.72
+83,415,june,1841,JOHN,THOMSON SER,male,30,ireland,ireland,paisley,5,5.5,NA,hawking,employed,read & write tolerably,no mark,breach of act 2 wm 4th cap.34,10 years transportation,HH21 32/1,hawking,write,read & write tolerably,none,"(19,50]",NA,166.37
+84,438,july,1841,JAMES,MARTIN,male,14,paisley,scotland,paisley,4,4.5,NA,drawing,unemployed,read a little,no mark,two shirts,30 days,HH21 32/1,drawing,read,read a little,none,"(0,14]",NA,133.35
+14,41,january,1844,JANET,McCULLOCK,female,34,derry,ireland,pollockshaws,4,9.75,NA,dressmaker,employed,cannot write,no mark,theft of a smoothing iron,14 days,HH21 32/1,dressmaker,read,cannot write,none,"(19,50]",NA,146.685
+15,43,january,1844,AGNES,GIBBON,female,15,paisley,scotland,paisley,5,2,NA,vagrant,unemployed,illiterate,cut of forehead,breach of the peace,30 days,HH21 32/1,vagrant,illiterate,illiterate,cut,"(14,19]",NA,157.48000000000002
+16,122,february,1844,MARY,KEITH,female,14,paisley,scotland,paisley,4,10,NA,mill girl,unemployed,illiterate,spot under left eye,theft of plate layers hammer,60 days,HH21 32/1,mill girl,illiterate,illiterate,other,"(0,14]",NA,147.32
+17,133,march,1844,AGNES,CRAIG,female,16,johnston,scotland,johnston,5,2,NA,millgirl,unemployed,cannot write,squinty left eye,theft 2 printed cotton gowns,4 months,HH21 32/1,millgirl,read,cannot write,other,"(14,19]",NA,157.48000000000002
+18,236,may,1844,DIANNA,KELLY,female,16,paisley,scotland,paisley,5,1.5,NA,draw girl,unemployed,read a little,no mark,theft 2 cotton gowns,20 days,HH21 32/1,draw girl,read,read a little,none,"(14,19]",NA,156.21
+19,237,may,1844,MARGARET,JAAP,female,17,paisley,scotland,paisley,5,1,NA,sewer,unemployed,illiterate,burn left side,thef t printed cotton gown,20 days,HH21 32/1,sewer,illiterate,illiterate,burn,"(14,19]",NA,154.94
+20,303,june,1844,HELEN,McCREADY OR YOUNG,female,42,ireland,ireland,pollockshaws,5,4.5,NA,housekeeper,unemployed,illiterate,wart right side nose,"theft , breach trust and embezzlement",liberated,HH21 32/1,housekeeper,illiterate,illiterate,other,"(19,50]",NA,163.83
+21,311,june,1844,BIDDY,MURRAY,female,32,sligo,ireland,barrhead,5,2.75,NA,hawker,employed,illiterate,pock pitted,theft 2 silver butte knives and pair of  tongs,liberated on bail,HH21 32/1,hawker,illiterate,illiterate,other,"(19,50]",NA,159.38500000000002
+22,313,june,1844,ROSE,DONELLY,female,28,glasgow,scotland,greenock,4,10,NA,prostitute,unemployed,illiterate,pockpitted,breach peace,60 days,HH21 32/1,prostitute,illiterate,illiterate,other,"(19,50]",NA,147.32
+23,335,june,1844,MARY ANN,GILLESPIE,female,30,ireland,ireland,barrehad,5,0,NA,bleacher,unemployed,illiterate,no marks,pair of blankets and two bank notes,4 months,HH21 32/1,bleacher,illiterate,illiterate,none,"(19,50]",NA,152.4
+24,350,june,1844,AGNES,MARTIN OR MUNRO,female,40,greenock,scotland,erskine,5,0.5,NA,hawker,employed,illiterate,cut on brow,beef ham,30 days,HH21 32/1,hawker,illiterate,illiterate,cut,"(19,50]",NA,153.67000000000002
+25,351,june,1844,JANET,MITCHELL,female,25,linlithgow,scotland,paisley,5,1.5,NA,prostitute,unemployed,cannot write,pockpitted,theft,40 days,HH21 32/1,prostitute,read,cannot write,other,"(19,50]",NA,156.21
+26,360,june,1844,JEAN,DYKES,female,22,ratheglen,scotland,paisley,5,1.5,NA,house keeper,unemployed,read a little,no mark,assault,30 days,HH21 32/1,house keeper,read,read a little,none,"(19,50]",NA,156.21
+27,370,july,1844,HELEN,DOLLAN,female,30,crosslie,scotland,paisley,5,3,NA,sewer,unemployed,illiterate,no mark,theft moleskin jacket and cotton jacket,9 months,HH21 32/1,sewer,illiterate,illiterate,none,"(19,50]",NA,160.02
+28,447,august,1844,MARY ANNE,MOORE OR ALLISON,female,33,ireland,ireland,paisley,5,2.5,NA,housekeeper,employed,cannot write,mole right cheek,theft 40-50ilb tabacco,liberated on bail,HH21 32/1,housekeeper,read,cannot write,other,"(19,50]",NA,158.75
+29,455,august,1844,ISABELLA,McARTHUR,female,50,highlands,scotland,barrhead,5,5,NA,hawker,employed,illiterate,pockpitted,breach peace,20 days,HH21 32/1,hawker,illiterate,illiterate,other,"(19,50]",NA,165.1
+30,501,september,1844,MARY,McTAGGART GIBB,female,43,prestick,scotland,catrine,5,1,NA,housekeeper,employed,cannot write,none,breach trust and embezzlement,30 days,HH21 32/1,housekeeper,read,cannot write,other,"(19,50]",NA,154.94
+31,505,september,1844,JANET,McKAY,female,24,bridgeton,scotland,johnston,5,5,NA,labourer,unemployed,cannot write,scar left of mouth,theft 2 gowns,1 week,HH21 32/1,labourer,read,cannot write,scar,"(19,50]",NA,165.1
+32,581,october,1844,MARGT,DOUGALL,female,28,port glasgow,scotland,port glasgow,5,1.5,NA,muslin sewer,employed,cannot write,no mark,breach of peace,30 days,HH21 32/1,muslin sewer,read,cannot write,none,"(19,50]",NA,156.21
+33,591,november,1844,MARY,MCDONALD,female,17,manchester,england,paisley,5,1,NA,housekeeper,employed,cannot write,fulleyed,theft two bonnets and a handkerchief,4 months,HH21 32/1,housekeeper,read,cannot write,other,"(14,19]",NA,154.94
+34,640,november,1844,ELIZA,McLACHLAN,female,52,paisley,scotland,paisley,5,1,NA,housekeeper,employed,read & write a little,pockpitted,breach peace,7/6 or 10 days,HH21 32/1,housekeeper,read,read & write a little,other,"(50,Inf]",NA,154.94
+85,38,january,1844,ALEX,DUNCAN,male,22,greenock,scotland,greenock,5,9,NA,rope spinner,employed,illiterate,no mark,theft of 10ilb mollasses and a wooden bucket,40,HH21 32/1,rope spinner,illiterate,illiterate,none,"(19,50]",NA,175.26
+86,56,january,1844,JOHN,LANG,male,39,water of lieth,scotland,new cathcart,5,9.25,NA,quarrier,employed,read & write a little,scar on right cheek,"theft of blankets , 514 dozentearing brushes and 4 copper pans",not proven,HH21 32/1,quarrier,read,read & write a little,scar,"(19,50]",NA,175.895
+87,64,january,1844,DAVID,STEWPORT OR MAcKAY,male,21,edinburgh,scotland,glasgow,5,8,NA,labourer,unemployed,read & write a little,defect right eye,theft four peices of lead,7 months,HH21 32/1,labourer,read,read & write a little,other,"(19,50]",NA,172.72
+88,81,february,1844,RICHARD,PICKER,male,55,irvine,scotland,barrhead,5,6.75,NA,flesher,employed,read a little,wants a number of front teeth,breach of the peace,no sentence bail,HH21 32/1,flesher,read,read a little,other,"(50,Inf]",NA,169.54500000000002
+89,88,february,1844,JAMES,MARTIN,male,24,paisley,scotland,paisley,5,5,NA,baker,unemployed,read & write well,no mark,theft of a hardwood chair,not proven,HH21 32/1,baker,write,read & write well,none,"(19,50]",NA,165.1
+90,128,march,1844,JOHN,NEILLAGE,male,19,argyleshire,scotland,argyleshire,5,5.5,NA,labourer,unemployed,illiterate,no mark,theft pair tousers,60 days,HH21 32/1,labourer,illiterate,illiterate,none,"(14,19]",NA,166.37
+91,132,march,1844,WILLIAM,SHARLOCK,male,22,ireland,ireland,paisley,5,7.5,NA,tailor,employed,read & write well,no mark,desertion 6 th regt of foot,returned to 88th regt,HH21 32/1,tailor,write,read & write well,none,"(19,50]",NA,171.45000000000002
+92,137,march,1844,JAMES,RAESIDE,male,30,upley muir,NA,crosstabs,5,6,NA,farm servant,employed,read & write a little,mark on nose,assault,no sentence recorded/bail,HH21 32/1,farm servant,read,read & write a little,mark,"(19,50]",NA,167.64000000000001
+93,177,april,1844,ROBERT,McGEE,male,28,ireland,ireland,paisley,5,5.5,NA,broker,employed,illiterate,no marks,assault breach or peace,20/ or 10 days,HH21 32/1,broker,illiterate,illiterate,none,"(19,50]",NA,166.37
+94,253,may,1844,ANDREW,KNOX,male,32,paisley,scotland,paisley,5,8.5,NA,weaver,unemployed,read & write a little,left leg cut off,assault,15/ or 10 days,HH21 32/1,weaver,read,read & write a little,cut,"(19,50]",NA,173.99
+95,281,may,1844,ANDREW,KIRKWOOD,male,23,langcraigs,scotland,blackhall,5,11,NA,ploughman,employed,read a little,no mark,assault and theft of �1.5/ and 30 yards of linin,released on bail,HH21 32/1,ploughman,read,read a little,none,"(19,50]",NA,180.34
+96,338,june,1844,JOHN,COLLINS,male,24,ireland,ireland,barrhead,5,6.5,NA,shoemaker,employed,read & write a little,pockpitted,assault,liberated,HH21 32/1,shoemaker,read,read & write a little,other,"(19,50]",NA,168.91
+97,381,july,1844,JOHN,MUNN,male,16,glasgow,scotland,paisley,5,0.5,NA,draw boy,unemployed,read & write a little,no mark,assault,7/6 or 10 days,HH21 32/1,draw boy,read,read & write a little,none,"(14,19]",NA,153.67000000000002
+98,408,july,1844,THOMAS,mcDADE,male,20,derry,ireland,paisley,5,8,NA,labourer,unemployed,illiterate,none,theft and assault,30 days,HH21 32/1,labourer,illiterate,illiterate,other,"(19,50]",NA,172.72
+99,410,july,1844,FRANCIS,GILFILLAN,male,16,belfast,ireland,renfrew,5,5,NA,labourer,unemployed,illiterate,scar on brow,theft quantity of fruit,48 hours,HH21 32/1,labourer,illiterate,illiterate,scar,"(14,19]",NA,165.1
+100,416,july,1844,DAVID,DOCHERTY,male,16,greenock,scotland,greenock,5,6.25,NA,labourer,unemployed,read & write a little,pockpitted,theft,9 months,HH21 32/1,labourer,read,read & write a little,other,"(14,19]",NA,168.275
+101,477,august,1844,PETER,KELLY,male,34,dumfries,scotland,paisley,5,10.5,NA,spirit dealer,unemployed,read & write well,pockpitted,assault and breach of the peace,dismissed,HH21 32/1,spirit dealer,write,read & write well,other,"(19,50]",NA,179.07
+102,487,august,1844,DAVID,SIMPSON,male,25,greenock,scotland,greenock,5,7.75,NA,carpenter,employed,superior education,cut on brow,breach of smuggling act,£100 or 6 months,HH21 32/1,carpenter,write,superior education,cut,"(19,50]",NA,172.085
+103,495,august,1844,JOHN,GREIRSON,male,19,paisley,scotland,paisley,5,5,NA,drawboy,employed,illiterate,no mark,housebreaking and theft 40-50 ilb tabacco,adduced witness,HH21 32/1,drawboy,illiterate,illiterate,none,"(14,19]",NA,165.1
+104,498,september,1844,DAVID,ADAM,male,20,paisley,scotland,paisley,5,7.25,NA,boatman,employed,read a little,large mole right ankle,assault to the effusion of blood,10/-or 20 days,HH21 32/1,boatman,read,read a little,other,"(19,50]",NA,170.815
+105,524,september,1844,JOHN,FERGUSON,male,15,paisley,scotland,paisley,4,9,NA,carter,employed,cannot write,none,reckless and furious driving,on bail,HH21 32/1,carter,read,cannot write,other,"(14,19]",NA,144.78
+106,529,september,1844,JAMES,McFARLANE,male,26,greenock,scotland,greenock,5,7.5,NA,labourer,unemployed,read a little,none,tresspassing in pusuit of game,£2 or 30 days,HH21 32/1,labourer,read,read a little,other,"(19,50]",NA,171.45000000000002
+107,563,october,1844,ALEXANDER,BAKER,male,16,paisley,scotland,paisley,5,5,NA,weaver,employed,read & write a little,no mark,theft 3 loaves of bread,60 days,HH21 32/1,weaver,read,read & write a little,none,"(14,19]",NA,165.1
+108,567,october,1844,JOHN,McCREADY,male,14,strathaven,scotland,renfrew,4,9.5,NA,none,unemployed,read a little,no mark,theft of a foot rule a key several chisels and smiths tools,30 days,HH21 32/1,none,read,read a little,none,"(0,14]",NA,146.05
+109,569,october,1844,JOHN,CALDERWOOD,male,38,dunlop parish,scotland,bridge of weir,5,8.5,NA,shoemaker,employed,read & write tolerably,no mark,assault and deforcement of officers of the law,£3- 30 days,HH21 32/1,shoemaker,write,read & write tolerably,none,"(19,50]",NA,173.99
+110,572,october,1844,WILLIAM,KERR,male,16,paisley,scotland,paisley,5,0,NA,drawboy,employed,read & write a little,no mark,"7 mens shirts, 3 pairs trousers, 3 petticoats - 8 times in gaol be",10 years transportation,HH21 32/1,drawboy,read,read & write a little,none,"(14,19]",NA,152.4
+111,576,october,1844,JAMES,DOCHERTY,male,13,greenock,scotland,greenock,4,8.5,NA,parcel carrier,unemployed,illiterate,mark on brow,theft box cigars,40 days,HH21 32/1,parcel carrier,illiterate,illiterate,mark,"(0,14]",NA,143.51
+112,594,november,1844,JAMES,GOLDIN,male,24,ireland,ireland,neilston,5,4.5,NA,labourer,employed,read & write a little,no mark,riot malicious mischief and breach peace,5 months,HH21 32/1,labourer,read,read & write a little,none,"(19,50]",NA,163.83
+113,606,november,1844,PETER,MELDRUM,male,18,ayr,scotland,greenock,5,5.25,NA,soldier,employed,read & write well,no mark,breach of the smuggling act,£100 or 6 months,HH21 32/1,soldier,write,read & write well,none,"(14,19]",NA,165.735
+114,634,november,1844,LEWIS,MORTON,male,31,barcelona,overseas,greenock,5,10,NA,printer,unemployed,illiterate,"b.a, m.ab. lwft arm",breach peace,30 days,HH21 32/1,printer,illiterate,illiterate,other,"(19,50]",NA,177.8
+115,642,november,1844,EBENEZER,HENDERSON,male,24,tipperary,ireland,paisley barracks,5,7,NA,carpenter(soldier),employed,read & write tolerably,wants piece ffore finger r. hand,brech peace,10/- or 10 days,HH21 32/1,carpenter(soldier),write,read & write tolerably,other,"(19,50]",NA,170.18
+116,644,november,1844,JOHN,MCHATTIE,male,22,paisley,scotland,paisley,5,5,NA,labourer,unemployed,illiterate,nomark,trespassing in pursuit game,£2 or 40 days,HH21 32/1,labourer,illiterate,illiterate,none,"(19,50]",NA,165.1
+117,648,november,1844,HENRY,FULTON,male,45,beith,scotland,beith,5,8.75,NA,weaver,unemployed,illiterate,no mark,public begging,20 days,HH21 32/1,weaver,illiterate,illiterate,none,"(19,50]",NA,174.625
+118,653,november,1844,ALEX,SELLARS,male,36,campbelltown,scotland,glasgow,5,7.5,NA,sailor,employed,read & write a little,blind right eye,assault,15 days,HH21 32/1,sailor,read,read & write a little,blind,"(19,50]",NA,171.45000000000002
+119,658,november,1844,ROBERT,WILLIAMS,male,17,donegal,ireland,carlisle,5,6,NA,soldier,employed,superior education,fancy mark left arm,desertion,released to 26th regt,HH21 32/1,soldier,write,superior education,mark,"(14,19]",NA,167.64000000000001
+120,674,december,1844,JAMES,SMITH,male,22,paisley,scotland,paisley,5,4,NA,weaver,unemployed,read & write a little,no mark,housebreaking,liberated no bail,HH21 32/1,weaver,read,read & write a little,none,"(19,50]",NA,162.56
+121,676,december,1844,JAMES,LAW,male,43,beith,scotland,neilston,5,8.5,NA,labourer,employed,illiterate,no mark,trespassing in pursuit game,2 months,HH21 32/1,labourer,illiterate,illiterate,none,"(19,50]",NA,173.99
+122,703,december,1844,JOHN,McGEE,male,23,paisley,scotland,paisley,5,8,NA,labourer,employed,illiterate,no mark,assault and breach peace,£3 or 60 days,HH21 32/1,labourer,illiterate,illiterate,none,"(19,50]",NA,172.72
+123,715,december,1844,DANIEL,CLARK,male,34,greenock,scotland,greenock,5,6,NA,labourer,unemployed,read & write well,pockpitted,theft blanket,40 days,HH21 32/1,labourer,write,read & write well,other,"(19,50]",NA,167.64000000000001
+35,5,january,1845,ISABELLA,LAIRD,female,25,port glasgow,scotland,greenock,5,1.5,NA,servant,unemployed,read & write tolerably,pockpitted,theft,10 years transportation,HH21 32/1,servant,write,read & write tolerably,other,"(19,50]",NA,156.21
+36,19,february,1845,JANET,MITCHELL,female,26,linlithgow,scotland,paisley,5,1.5,NA,prostitute,unemployed,read a little,pockpitted,breach peace & 5 previous,10/- or 10 days,HH21 32/1,prostitute,read,read a little,other,"(19,50]",NA,156.21
+37,48,march,1845,SARAH,FLINN,female,24,paisley,scotland,paisley,5,1.5,NA,prostitute,unemployed,cannot write,scar on upper lip,assault,8 days or 5/-,HH21 32/1,prostitute,read,cannot write,scar,"(19,50]",NA,156.21
+38,51,april,1845,MARY,HANNAH,female,27,ireland,ireland,glasgow,5,0.25,NA,bonnet maker,employed,read & write a little,no mark,theft 5 bees skeps and a quantity of honey and combs,not proven,HH21 32/1,bonnet maker,read,read & write a little,none,"(19,50]",NA,153.035
+39,66,april,1845,SARAH,DOCHERTY OR M'QUILHAM,female,28,greenock,scotland,greenock,4,11.5,NA,hawking,employed,illiterate,mark under nose,reset of theft,40 days,HH21 32/1,hawking,illiterate,illiterate,mark,"(19,50]",NA,151.13
+40,68,april,1845,ROSE,ROSS OR MUIR,female,33,ireland,ireland,johnston,5,1.5,NA,sewing,employed,illiterate,no mark,housebreaking with intent to steal,40 days,HH21 32/1,sewing,illiterate,illiterate,none,"(19,50]",NA,156.21
+41,79,may,1845,CATHERINE,EMILTON,female,18,greenock,scotland,glasgow,5,1,NA,sewing,unemployed,read & write tolerably,no mark,theft by housebreaking,7 years transportation,HH21 32/1,sewing,write,read & write tolerably,none,"(14,19]",NA,154.94
+42,80,may,1845,JANET,GUNN OR McDAONALD,female,18,stirling,scotland,greenock,5,4.5,NA,power loom weaver,unemployed,read a little,no mark,theft by housebreaking,2 years in perth prison,HH21 32/1,power loom weaver,read,read a little,none,"(14,19]",NA,163.83
+43,87,may,1845,MARGT,GRAHAM OR BEATIE,female,28,dumbarton,scotland,paisley,4,10.5,NA,hawker,employed,read a little,pockpitted,breach peace,10/- or 10 days,HH21 32/1,hawker,read,read a little,other,"(19,50]",NA,148.59
+44,95,june,1845,MARY,ROBERTSON,female,59,kilbarchan,scotland,port glasgow,5,2.5,NA,housekeeper,unemployed,cannot write,blind right eye,theft silver tea spoon & 1 previous,30 days,HH21 32/1,housekeeper,read,cannot write,blind,"(50,Inf]",NA,158.75
+45,105,june,1845,MARGT,M'INTYRE,female,18,greenock,scotland,greenock,5,0.5,NA,hawking,employed,read & write a little,mark on neck,openning lockfast places,3 months,HH21 32/1,hawking,read,read & write a little,mark,"(14,19]",NA,153.67000000000002
+46,113,july,1845,ELIZA,HULL OR MORE,female,34,paisley,scotland,paisley,5,4,NA,hawking,unemployed,read a little,no marks,cotton shirt,30 days,HH21 32/1,hawking,read,read a little,none,"(19,50]",NA,162.56
+47,124,july,1845,JANE,CURRAN,female,45,ireland,ireland,paisley,5,1,NA,winder,unemployed,illiterate,no mark,breach peace,30 days,HH21 32/1,winder,illiterate,illiterate,none,"(19,50]",NA,154.94
+48,139,august,1845,MARY,KILLOCK OR FLEMING,female,28,paisley,scotland,paisley,5,3,NA,housekeeper,employed,read & write tolerably,no mark,theft of a gown a petticoat and 2 shirts,30 days,HH21 32/1,housekeeper,write,read & write tolerably,none,"(19,50]",NA,160.02
+49,150,september,1845,MARY,MURRAY,female,24,pollockshaws,scotland,paisley,5,1.5,NA,prostitute,employed,illiterate,mark on left cheek,theft of one pound stirling in silver money,5 months,HH21 32/1,prostitute,illiterate,illiterate,mark,"(19,50]",NA,156.21
+50,155,september,1845,MARGT,LODGE OR PINKERTON,female,29,ipswich,england,paisley,5,3.5,NA,brothel keeper,unemployed,read tolerably,no marks,breech of the peace,10 days or 15/- paid,HH21 32/1,brothel keeper,read,read tolerably,none,"(19,50]",NA,161.29000000000002
+51,166,october,1845,MARY,FLEMING,female,17,glasgow,scotland,alexandria -glas',4,10.5,NA,sewing,unemployed,read & write well,no mark,housebreaking,10 years transportation,HH21 32/1,sewing,write,read & write well,none,"(14,19]",NA,148.59
+52,168,october,1845,HELEN,HALL OR MELROSE,female,32,port glasgow,scotland,port glasgow,5,4.5,NA,sewing,unemployed,cannot write,mark on neck,assault & breach of peace,60 days,HH21 32/1,sewing,read,cannot write,mark,"(19,50]",NA,163.83
+53,173,october,1845,AGNES,MCDONALD,female,38,islay,scotland,paisley,5,0,NA,sewer,employed,read & write tolerably,no mark,theft pair of trousers & 7 previous,not proven,HH21 32/1,sewer,write,read & write tolerably,none,"(19,50]",NA,152.4
+54,183,october,1845,JANE,McCOLLIGAN,female,25,paisley,scotland,greenock,5,0.5,NA,prostitute,employed,illiterate,no mark,theft & 9 previous,6 months,HH21 32/1,prostitute,illiterate,illiterate,none,"(19,50]",NA,153.67000000000002
+124,7,january,1845,THOMAS,FINDLAY,male,12,renfrew,scotland,renfrew,4,7,NA,none,employed,read a little,no marks,theft by housebreaking,6 months,HH21 32/1,none,read,read a little,none,"(0,14]",NA,139.7
+125,16,january,1845,WALTER,KINCAID,male,12,greenock,scotland,greenock,4,2.25,NA,none,unemployed,illiterate,burn left side,2 gallons of rum and half a gallon of whisky,60 days,HH21 32/1,none,illiterate,illiterate,burn,"(0,14]",NA,127.635
+126,21,january,1845,ALEX,M'LEAN,male,16,pollockshaws,scotland,pollockshaws,5,2.25,NA,sharper,employed,read a little,no marks,298 peices of old brass,NA,HH21 32/1,sharper,read,read a little,none,"(14,19]",NA,158.115
+127,25,january,1845,PETER,McLAREN,male,21,paisley,scotland,paisley,5,4,NA,weaver,unemployed,read a little,small scar left cheek,forgery,6 months,HH21 32/1,weaver,read,read a little,scar,"(19,50]",NA,162.56
+128,33,january,1845,WILLIAM,MITCHELL,male,16,greenock,scotland,johnston,5,5.5,NA,labourer,employed,read & write tolerably,no mark,housebreaking,liberated no bail,HH21 32/1,labourer,write,read & write tolerably,none,"(14,19]",NA,166.37
+129,37,february,1845,JAMES,McKINLAY,male,28,falkirk,scotland,johnston,5,5.5,NA,nail maker,employed,cannot write,mark on left jaw,breach of peace,liberated on bail,HH21 32/1,nail maker,read,cannot write,mark,"(19,50]",NA,166.37
+130,47,february,1845,JAMES,SMITH,male,17,armuch,NA,glasgow,5,5.75,NA,sharper,unemployed,read & write tolerably,no mark,contravention act 2nd william 4th  cap 34th,10 months,HH21 32/1,sharper,write,read & write tolerably,none,"(14,19]",NA,167.005
+131,61,february,1845,THOMAS,MILLER,male,14,paisley,scotland,paisley,4,8,NA,drawing,unemployed,read a little,no mark,theft 2 bottles adn cork screw,60 days & 1 previous,HH21 32/1,drawing,read,read a little,none,"(0,14]",NA,142.24
+132,67,march,1845,DAVID,CUTHBERTSON,male,40,ireland,ireland,barrhead,5,5.5,NA,tailor,employed,read & write well,2 cuts on brow,assault and breach of peace & one previous,60 days or £3 - paid,HH21 32/1,tailor,write,read & write well,cut,"(19,50]",NA,166.37
+133,77,march,1845,THOMAS,A.NICHOLSON,male,54,birmingham,england,glasgow,5,9,NA,coach painter,unemployed,superior education,no mark,assault in a railway carriage,30 days,HH21 32/1,coach painter,write,superior education,none,"(50,Inf]",NA,175.26
+134,119,may,1845,GEORGE,WYHTE,male,20,paisley,scotland,paisley,5,6.5,NA,weaver,employed,read a little,no mark,breach peace & 4 previous,7/6 or 10 days,HH21 32/1,weaver,read,read a little,none,"(19,50]",NA,168.91
+135,127,may,1845,WILLIAM,DESMOND,male,26,ireland,ireland,paisley(ireland),5,8,NA,soldier,employed,read & write a little,no mark,desertion from 87th regt,detained by 92nd regt,HH21 32/1,soldier,read,read & write a little,none,"(19,50]",NA,172.72
+136,153,june,1845,DANIEL,DOUGLAS,male,24,dalry,scotland,dalry,6,0,NA,servant,employed,read & write a little,no mark,breach peace,liberated no bail,HH21 32/1,servant,read,read & write a little,none,"(19,50]",NA,182.88
+137,171,june,1845,ARCHIBLAD,HOUSTON,male,32,kilbarchan,scotland,kilbarchan,5,11,NA,weaver,employed,illiterate,no mark,assault,3 months,HH21 32/1,weaver,illiterate,illiterate,none,"(19,50]",NA,180.34
+138,182,july,1845,DANIEL,WEIR,male,30,paisley,scotland,paisley,5,6.25,NA,vagrant,unemployed,read & write tolerably,both little fingers crooked,breech of the peace,60 days,HH21 32/1,vagrant,write,read & write tolerably,other,"(19,50]",NA,168.275
+139,184,july,1845,THOMAS,M'INTYRE,male,21,ireland,ireland,paisley,5,2.75,NA,nail maker,employed,read tolerably,no marks,breach of trust and embezzlement,40 days,HH21 32/1,nail maker,read,read tolerably,none,"(19,50]",NA,159.38500000000002
+140,189,july,1845,GEORGE,MITCHELL,male,42,ireland,ireland,paisley,5,6,NA,labourer,unemployed,read a little,pockpitted,assault,14 days or £3/3/-,HH21 32/1,labourer,read,read a little,other,"(19,50]",NA,167.64000000000001
+141,193,july,1845,JAMES,M'LEAN,male,22,ireland,ireland,paisley,5,4.25,NA,shoe maker,employed,read & write well,no marks,assault,60 days or £5/5/-,HH21 32/1,shoe maker,write,read & write well,none,"(19,50]",NA,163.195
+142,200,july,1845,JOHN,HAILEY,male,16,glasgow,scotland,greencock,5,4,NA,hawker,employed,illiterate,pockpitted,theft 4 bed amts and 3 petticoats & 1 previous,10 months,HH21 32/1,hawker,illiterate,illiterate,other,"(14,19]",NA,162.56
+143,224,august,1845,JAMES,DONACHIE,male,20,rutherglen,scotland,glasgow,5,6.5,NA,dyer,employed,read & write a little,no mark,theft of quart of gooseberries,liberated no bail,HH21 32/1,dyer,read,read & write a little,none,"(19,50]",NA,168.91
+144,227,august,1845,ROBERT,YOUNG,male,27,bedford,england,at sea (g'nock),5,3,NA,sailor,employed,illiterate,no mark,breach of smuggling act,6 months or £100 - paid,HH21 32/1,sailor,illiterate,illiterate,none,"(19,50]",NA,160.02
+145,233,august,1845,JOHN,SHEILDS,male,38,ireland,ireland,paisley,5,10.25,NA,shoemaker,employed,read & write well,no mark,desertion from 12th royal regt,liberated no bail,HH21 32/1,shoemaker,write,read & write well,none,"(19,50]",NA,178.435
+146,241,august,1845,JOHN,DICK,male,36,paisley,scotland,paisley,5,2.5,NA,boatman,employed,read tolerably,no mark,breach peace & 1 previous,21 days,HH21 32/1,boatman,read,read tolerably,none,"(19,50]",NA,158.75
+147,242,august,1845,NEIL,SWEENIE,male,23,donegal,ireland,paisley,5,7,NA,labourer,employed,read & write a little,n.s. right arm,assault & 1 previous,7 days or 5/-,HH21 32/1,labourer,read,read & write a little,other,"(19,50]",NA,170.18
+148,245,august,1845,WILLIAM,McNAUGHT,male,15,ireland,ireland,barrhead,5,0,NA,painter boy,unemployed,read a little,no mark,theft 4 cotton shirts & a great coat,liberated no bail,HH21 32/1,painter boy,read,read a little,none,"(14,19]",NA,152.4
+149,267,august,1845,JOHN,SMELLIE,male,11,lochwinnoch,scotland,lochwinnoch,4,2.5,NA,millboy,employed,illiterate,no mark,theft of fruit from garden quantity not known,liberated on bail,HH21 32/1,millboy,illiterate,illiterate,none,"(0,14]",NA,128.27
+150,323,october,1845,GEORGE,EASDEN,male,18,barrhead,scotland,port glasgow,5,6.5,NA,weaver,unemployed,read & write a little,no mark,assault,6 days or 10/6,HH21 32/1,weaver,read,read & write a little,none,"(14,19]",NA,168.91
+151,326,october,1845,ROBERT,McKECNHIE,male,45,ayr,scotland,paisley,5,7.5,NA,plasterer,employed,read & write tolerably,no mark,assault & 1 previous,not proven,HH21 32/1,plasterer,write,read & write tolerably,none,"(19,50]",NA,171.45000000000002
+152,338,october,1845,JAMES,WILSON,male,21,donegal,ireland,paisley (i'land),5,7.5,NA,soldier,employed,illiterate,no mark,desertion from 35th regt. of foot,sent to glasgow prison,HH21 32/1,soldier,illiterate,illiterate,none,"(19,50]",NA,171.45000000000002
+153,367,november,1845,ROBERT,McKETCHNIE,male,20,barrhead,scotland,barrhead,5,2,NA,weaver,employed,read a little,no mark,assault & breach peace,14 days or 10/-,HH21 32/1,weaver,read,read a little,none,"(19,50]",NA,157.48000000000002
+154,399,december,1845,WILLIAM,FORSYTH,male,13,west kilbride,scotland,waterford,4,8,NA,printers boy,employed,read a little,no mark,theft of a purse and 12 pounds stirling,liberated no bail,HH21 32/1,printers boy,read,read a little,none,"(0,14]",NA,142.24
+155,401,december,1845,JOHN,KILLOCH,male,20,greenock,scotland,paisley,5,2,NA,weaver,employed,read & write a little,no mark,trespassing in pursuit of game,20 days or 20/- paid,HH21 32/1,weaver,read,read & write a little,none,"(19,50]",NA,157.48000000000002
+156,403,december,1845,THOMAS,POWRIE,male,17,johnston,scotland,paisley,5,5,NA,sweep ?,employed,read a little,no mark,assault on a female & 2 previous,30 days or 40/-,HH21 32/1,sweep ?,read,read a little,none,"(14,19]",NA,165.1
+157,234,december,1845,JAMES,MCGUIRE,male,20,belfast,ireland,greenock,5,3.25,NA,hawker,employed,read & write a little,no mark,theft of glass tumblers,40 days,HH21 32/1,hawker,read,read & write a little,none,"(19,50]",NA,160.655
+158,246,december,1845,DUNCAN,McCORKINDALE,male,16,ireland,ireland,paisley,5,3,NA,drawboy,unemployed,read & write a little,no mark,theft of 2 chains,10 days,HH21 32/1,drawboy,read,read & write a little,none,"(14,19]",NA,160.02
+55,117,january,1846,ELIZABETH,ROGERS,female,27,ireland,ireland,paisley,4,11,NA,labourer,unemployed,illiterate,no mark,exposing a male child,60 days,HH21 32/1,labourer,illiterate,illiterate,none,"(19,50]",NA,149.86
+56,207,june,1846,SARAH,FLINN,female,23,paisley,scotland,paisley,5,0,NA,prostitute,unemployed,read tolerably,no marks,breech of the peace,10 days or 5/-,HH21 32/1,prostitute,read,read tolerably,none,"(19,50]",NA,152.4
+159,262,january,1846,JOHN,WALKER,male,28,quebec,overseas,glasgow  (sheffield),5,2.25,NA,collier,unemployed,read & write tolerably,lame left leg,theft 4 sacks,60 days,HH21 32/1,collier,write,read & write tolerably,other,"(19,50]",NA,158.115
+160,281,january,1846,JAMES,LAPPIN,male,16,glasgow,scotland,paisley,5,3.5,NA,fish seller,employed,illiterate,no marks,"theft 57 feet lead rones, 3 feet lead pipe & 1 previous",liberated no bail,HH21 32/1,fish seller,illiterate,illiterate,none,"(14,19]",NA,161.29000000000002
+161,288,january,1846,WILLIAM,HARRIGAN,male,11,barrhead,scotland,barrhead,4,3,NA,tearer,employed,read a little,no marks,theft,liberated no bail,HH21 32/1,tearer,read,read a little,none,"(0,14]",NA,129.54
+162,292,january,1846,GEORGE,McKINLAY,male,14,port glasgow,scotland,port glasgow,4,7.75,NA,errand boy,employed,read & write a little,no mark,theft 4 loaves,15 days,HH21 32/1,errand boy,read,read & write a little,none,"(0,14]",NA,141.605
+163,298,february,1846,JOHN,TEMPLETON,male,40,wigton shire,scotland,glasgow,5,7.5,NA,tailor,employed,read & write a little,no marks,embezzlement of 2 yards of black cloth,40 days,HH21 32/1,tailor,read,read & write a little,none,"(19,50]",NA,171.45000000000002
+164,303,february,1846,JAMES,EWING,male,46,paisley,scotland,paisley,5,9.75,NA,weaver,employed,read & write well,no marks,2 pieces of timber,60 days,HH21 32/1,weaver,write,read & write well,none,"(19,50]",NA,177.16500000000002
+165,320,february,1846,JAMES,RODDIE,male,50,ireland,ireland,paisley,5,5,NA,labourer,employed,illiterate,no marks,spade and shovel,30 days,HH21 32/1,labourer,illiterate,illiterate,none,"(19,50]",NA,165.1
+166,348,february,1846,THOMAS,McDADE,male,20,derry,ireland,paisley,5,8.75,NA,labourer,unemployed,illiterate,wants a tooth in the upper jaw,theft of a silver watch & 3 previous,30 days,HH21 32/1,labourer,illiterate,illiterate,other,"(19,50]",NA,174.625
+167,372,march,1846,JAMES,DONALD,male,55,new kilpatrick,scotland,paisley,5,6.5,NA,black smith,unemployed,read a little,lame right leg,theft pair moleskin trousers& 1 previous,60 days,HH21 32/1,black smith,read,read a little,other,"(50,Inf]",NA,168.91
+168,394,april,1846,ADAM,STEVEN,male,13,paisley,scotland,paisley,4,7.5,NA,weaver,unemployed,read & write well,no mark,feloniously entering a shop with intent to steal & 4 previous,60 days,HH21 32/1,weaver,write,read & write well,none,"(0,14]",NA,140.97
+169,396,april,1846,PETER,McAUSLAND,male,44,paisley,scotland,paisley,5,8.5,NA,vagrant,unemployed,read & write tolerably,fancy mark on breast,breach of peace & 1 previous,40 days,HH21 32/1,vagrant,write,read & write tolerably,mark,"(19,50]",NA,173.99
+170,410,april,1846,ROBT,WILSON,male,15,paisley,scotland,paisley,5,5.5,NA,weaver,employed,read tolerably,no marks,malicious mischief and breach of the peace,6 days or 2/6 - paid,HH21 32/1,weaver,read,read tolerably,none,"(14,19]",NA,166.37
+171,443,may,1846,JAMES,BRICE,male,20,antrim,ireland,johnstone,5,8,NA,millboy,employed,illiterate,no mark,assault and breach of peace,"21 days or £3,,3,,",HH21 32/1,millboy,illiterate,illiterate,none,"(19,50]",NA,172.72
+172,451,may,1846,JOHN,DEVELIN,male,32,derry,ireland,paisley,5,6.25,NA,weaver,employed,read & write a little,cut on brow,breach trust & embezzlement,40 days,HH21 32/1,weaver,read,read & write a little,cut,"(19,50]",NA,168.275
+173,463,may,1846,DAVID,McMILLAN,male,14,barrhead,scotland,crosslerthurlie,4,7.75,NA,tearer,employed,cannot write,wound on left thumb,theft of a striped gown 7 tartan mantle 7 1 previous,liberated no bail,HH21 32/1,tearer,read,cannot write,other,"(0,14]",NA,141.605
+174,474,may,1846,SAMUEL,LOGAN,male,23,lochwinnoch,scotland,paisley,5,1,NA,carter,employed,read & write a little,no mark,theft 2 iron bats,40 days,HH21 32/1,carter,read,read & write a little,none,"(19,50]",NA,154.94
+175,499,june,1846,WM,RAMAGE,male,26,paisley,scotland,paisley,5,10,NA,labourer,employed,read tolerably,cut on upper lip cut on chin,breach peace,7 days or 7/6,HH21 32/1,labourer,read,read tolerably,cut,"(19,50]",NA,177.8
+176,526,june,1846,WILLIAM,HAMMOND,male,48,ireland,ireland,paisley,5,4.5,NA,labourer,unemployed,read & write a little,cut on top head,assault,90 days,HH21 32/1,labourer,read,read & write a little,cut,"(19,50]",NA,163.83
+177,529,june,1846,DANIEL,GOLAN,male,14,paisley,scotland,johnstone,4,6.5,NA,millboy,unemployed,read & write tolerably,mark on r chhk mark on brow,theft of striped shirt and a white apron,30 days,HH21 32/1,millboy,write,read & write tolerably,mark,"(0,14]",NA,138.43
+178,530,june,1846,WILLIAM,CARLINE,male,10,ayr,scotland,greenock,4,1,NA,nothing,unemployed,illiterate,mark on right chhek,theft of a carpet bag,60 days,HH21 32/1,nothing,illiterate,illiterate,mark,"(0,14]",NA,124.46000000000001
+179,538,june,1846,ROBERT,MCLACHLAN,male,25,greenock,scotland,greenock,5,8,NA,baker,unemployed,illiterate,no mark,assault,50 days,HH21 32/1,baker,illiterate,illiterate,none,"(19,50]",NA,172.72
+180,216,march,1848,NA,NA,female,34,ireland,ireland,paisley,4,11,128,farrier,NA,illiterate,NA,NA,NA,HH21 39/2,farrier,illiterate,illiterate,NA,"(19,50]",58.059776,149.86
+181,469,march,1848,NA,NA,male,22,ireland,ireland,ayrshire,5,11.25,159,labourer,NA,read a little,NA,NA,NA,HH21 39/2,labourer,read,read a little,NA,"(19,50]",72.121128,180.975
+182,225,march,1848,NA,NA,female,25,ireland,ireland,paisley,5,1.5,145,prostitute,NA,illiterate,NA,NA,NA,HH21 39/2,prostitute,illiterate,illiterate,NA,"(19,50]",65.77083999999999,156.21
+183,582,april,1848,NA,NA,male,30,glasgow,scotland,glasgow,5,11.5,167,slater,NA,read well,NA,NA,NA,HH21 39/2,slater,read,read well,NA,"(19,50]",75.749864,181.61
+184,279,may,1848,NA,NA,female,31,ireland,ireland,port glasgow,5,2,117,house keeper,NA,illiterate,NA,NA,NA,HH21 39/2,house keeper,illiterate,illiterate,NA,"(19,50]",53.070264,157.48000000000002
+185,600,may,1848,NA,NA,male,18,ireland,ireland,greenock,5,6,146,painter,NA,read a little,NA,NA,NA,HH21 39/2,painter,read,read a little,NA,"(14,19]",66.224432,167.64000000000001
+186,679,june,1848,NA,NA,male,60,ireland,ireland,greenock,5,6,146,weaver,NA,read a little,NA,NA,NA,HH21 39/2,weaver,read,read a little,NA,"(50,Inf]",66.224432,167.64000000000001
+187,682,june,1848,NA,NA,male,30,ireland,ireland,greenock,5,4,122,hawker,NA,illiterate,NA,NA,NA,HH21 39/2,hawker,illiterate,illiterate,NA,"(19,50]",55.338224,162.56
+188,320,june,1848,NA,NA,female,20,ireland,ireland,johnston,4,11.5,116,bleacher,NA,read a little,NA,NA,NA,HH21 39/2,bleacher,read,read a little,NA,"(19,50]",52.616672,151.13
+189,321,june,1848,NA,NA,female,30,ireland,ireland,paisley,4,10,97,house keeper,NA,illiterate,NA,NA,NA,HH21 39/2,house keeper,illiterate,illiterate,NA,"(19,50]",43.998424,147.32
+190,692,june,1848,NA,NA,male,17,ireland,ireland,paisley,5,1,111,hawker,NA,read a little,NA,NA,NA,HH21 39/2,hawker,read,read a little,NA,"(14,19]",50.348712,154.94
+191,768,august,1848,NA,NA,male,42,paisley,scotland,paisley,5,8,138,weaver,NA,read & write a little,NA,NA,NA,HH21 39/2,weaver,read,read & write a little,NA,"(19,50]",62.595696,172.72
+192,774,august,1848,NA,NA,male,18,glasgow,scotland,paisley,5,6,128,mason,NA,read & write a little,NA,NA,NA,HH21 39/2,mason,read,read & write a little,NA,"(14,19]",58.059776,167.64000000000001
+193,779,august,1848,NA,NA,male,14,ireland,ireland,johnston,4,7,73,mill worker,NA,read a little,NA,NA,NA,HH21 39/2,mill worker,read,read a little,NA,"(0,14]",33.112216,139.7
+194,880,september,1848,NA,NA,male,18,greenock,scotland,greenock,5,8,126,boiler maker,NA,read a little,NA,NA,NA,HH21 39/2,boiler maker,read,read a little,NA,"(14,19]",57.152592,172.72
+195,459,november,1848,NA,NA,female,15,ireland,ireland,kilmarnock,5,0.5,100,bonnet maker,NA,illiterate,NA,NA,NA,HH21 39/2,bonnet maker,illiterate,illiterate,NA,"(14,19]",45.3592,153.67000000000002
+196,954,november,1848,NA,NA,male,44,ireland,ireland,busby,5,1,120,weaver,NA,read & write a little,NA,NA,NA,HH21 39/2,weaver,read,read & write a little,NA,"(19,50]",54.431039999999996,154.94
+197,958,november,1848,NA,NA,male,18,paisley,scotland,paisley,5,7.5,137,labourer,NA,illiterate,NA,NA,NA,HH21 39/2,labourer,illiterate,illiterate,NA,"(14,19]",62.142103999999996,171.45000000000002
+198,502,december,1848,NA,NA,female,15,ireland,ireland,cathcart,4,11.5,93,labourer,NA,illiterate,NA,NA,NA,HH21 39/2,labourer,illiterate,illiterate,NA,"(14,19]",42.184056,151.13
+199,507,december,1848,NA,NA,female,21,paisley,scotland,paisley,4,8,113,prostitute,NA,read a little,NA,NA,NA,HH21 39/2,prostitute,read,read a little,NA,"(19,50]",51.255896,142.24
+200,1151,february,1849,NA,NA,male,40,ireland,ireland,johnston,5,3.5,128,shoemaker,NA,read a little,NA,NA,NA,HH21 39/2,shoemaker,read,read a little,NA,"(19,50]",58.059776,161.29000000000002
+201,1171,february,1849,NA,NA,male,19,greenock,scotland,greenock,5,6.5,149,sailor,NA,read a little,NA,NA,NA,HH21 39/2,sailor,read,read a little,NA,"(14,19]",67.585208,168.91
+202,1179,february,1849,NA,NA,male,25,lochwinnoch,scotland,paisley,5,6,126,labourer,NA,read a little,NA,NA,NA,HH21 39/2,labourer,read,read a little,NA,"(19,50]",57.152592,167.64000000000001
+203,1255,april,1849,NA,NA,male,36,glasgow,scotland,glasgow,5,6,135,baker,NA,read & write a little,NA,NA,NA,HH21 39/2,baker,read,read & write a little,NA,"(19,50]",61.23492,167.64000000000001
+204,1261,april,1849,NA,NA,male,22,glasgow,scotland,glasgow,5,5.5,123,black smith,NA,read & write a little,NA,NA,NA,HH21 39/2,black smith,read,read & write a little,NA,"(19,50]",55.791816,166.37
+205,578,april,1849,NA,NA,female,23,skipnish,scotland,paisley,5,7,147,servant,NA,read & write well,NA,NA,NA,HH21 39/2,servant,write,read & write well,NA,"(19,50]",66.678024,170.18
+206,1274,april,1849,NA,NA,male,25,paisley,scotland,greenock,5,9,152,tailor,NA,read well,NA,NA,NA,HH21 39/2,tailor,read,read well,NA,"(19,50]",68.945984,175.26
+207,1345,june,1849,NA,NA,male,19,barrhead,scotland,paisley,5,4,123,baker,NA,read a little,NA,NA,NA,HH21 39/2,baker,read,read a little,NA,"(14,19]",55.791816,162.56
+208,634,june,1849,NA,NA,female,28,ballantrae,scotland,greenock,5,2,132,house keeper,NA,read & write a little,NA,NA,NA,HH21 39/2,house keeper,read,read & write a little,NA,"(19,50]",59.874144,157.48000000000002
+209,1363,june,1849,NA,NA,male,24,paisley,scotland,paisley,5,7,138,black smith,NA,read & write a little,NA,NA,NA,HH21 39/2,black smith,read,read & write a little,NA,"(19,50]",62.595696,170.18
+210,1434,august,1849,NA,NA,male,30,neilston,scotland,neilston,5,10,161,calico printer,NA,read & write well,NA,NA,NA,HH21 39/2,calico printer,write,read & write well,NA,"(19,50]",73.028312,177.8
+211,1437,august,1849,NA,NA,male,17,pollockshaws,scotland,paisley,5,6,119,miner or weaver,NA,read a little,NA,NA,NA,HH21 39/2,miner or weaver,read,read a little,NA,"(14,19]",53.977448,167.64000000000001
+212,1525,october,1849,NA,NA,male,18,ireland,ireland,greenock,5,2,117,none,NA,read & write a little,NA,NA,NA,HH21 39/2,none,read,read & write a little,NA,"(14,19]",53.070264,157.48000000000002
+213,1526,october,1849,NA,NA,male,58,argyleshire,scotland,greenock,5,6.5,150,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(50,Inf]",68.0388,168.91
+214,1530,october,1849,NA,NA,male,21,campsey,scotland,glasgow,5,10.5,147,bleacher,NA,read a little,NA,NA,NA,HH21 39/2,bleacher,read,read a little,NA,"(19,50]",66.678024,179.07
+215,742,october,1849,NA,NA,female,31,ireland,ireland,paisley,5,0,98,house keeper,NA,illiterate,NA,NA,NA,HH21 39/2,house keeper,illiterate,illiterate,NA,"(19,50]",44.452016,152.4
+216,1626,december,1849,NA,NA,male,21,ireland,ireland,howood,5,8.5,165,bleacher,NA,read & write a little,NA,NA,NA,HH21 39/2,bleacher,read,read & write a little,NA,"(19,50]",74.84268,173.99
+217,781,december,1849,NA,NA,female,18,glasgow,scotland,greenock,5,1,120,prostitute,NA,read a little,NA,NA,NA,HH21 39/2,prostitute,read,read a little,NA,"(14,19]",54.431039999999996,154.94
+218,1640,december,1849,NA,NA,male,25,paisley,scotland,paisley,5,4,130,weaver,NA,read & write well,NA,NA,NA,HH21 39/2,weaver,write,read & write well,NA,"(19,50]",58.96696,162.56
+219,820,february,1850,NA,NA,female,24,paisley,scotland,paisley,5,1,118,mill worker,NA,read a little,NA,NA,NA,HH21 39/2,mill worker,read,read a little,NA,"(19,50]",53.523856,154.94
+220,1809,april,1850,NA,NA,male,31,linlithgow,scotland,thorn hill,5,8,157,shoemaker,NA,read well,NA,NA,NA,HH21 39/2,shoemaker,read,read well,NA,"(19,50]",71.213944,172.72
+221,1818,april,1850,NA,NA,male,35,forfarshire,scotland,barrhead,5,6,147,showman,NA,read & write a little,NA,NA,NA,HH21 39/2,showman,read,read & write a little,NA,"(19,50]",66.678024,167.64000000000001
+222,926,june,1850,NA,NA,female,18,glasgow,scotland,pollockshaws,5,0,127,mill girl,NA,read a little,NA,NA,NA,HH21 39/2,mill girl,read,read a little,NA,"(14,19]",57.606184,152.4
+223,1897,june,1850,NA,NA,male,23,beith,scotland,barrhead,5,10.5,168,farm servant,NA,read & write well,NA,NA,NA,HH21 39/2,farm servant,write,read & write well,NA,"(19,50]",76.203456,179.07
+224,1908,june,1850,NA,NA,male,18,greenock,scotland,glasgow,5,2,110,carter,NA,illiterate,NA,NA,NA,HH21 39/2,carter,illiterate,illiterate,NA,"(14,19]",49.89512,157.48000000000002
+225,974,july,1850,NA,NA,female,31,ireland,ireland,greenock,5,3,138,sewing,NA,NA,NA,NA,NA,HH21 39/2,sewing,NA,NA,NA,"(19,50]",62.595696,160.02
+226,1978,august,1850,NA,NA,male,64,ireland,ireland,barrhead,5,6,135,soldier,NA,read & write well,NA,NA,NA,HH21 39/2,soldier,write,read & write well,NA,"(50,Inf]",61.23492,167.64000000000001
+227,1979,august,1850,NA,NA,male,25,at sea,NA,barrhead,5,8,126,mill worker,NA,read & write well,NA,NA,NA,HH21 39/2,mill worker,write,read & write well,NA,"(19,50]",57.152592,172.72
+228,1988,august,1850,NA,NA,male,18,ferguslie,scotland,paisley,5,2.5,119,weaver,NA,read a little,NA,NA,NA,HH21 39/2,weaver,read,read a little,NA,"(14,19]",53.977448,158.75
+229,1991,august,1850,NA,NA,male,24,ayrshire,scotland,kelvindock,5,6,146,collier,NA,read & write well,NA,NA,NA,HH21 39/2,collier,write,read & write well,NA,"(19,50]",66.224432,167.64000000000001
+230,1994,august,1850,NA,NA,male,27,paisley,scotland,paisley,5,9.5,149,tailor,NA,read & write well,NA,NA,NA,HH21 39/2,tailor,write,read & write well,NA,"(19,50]",67.585208,176.53
+231,1999,august,1850,NA,NA,male,28,highlands,scotland,greenock,5,10.25,163,labourer,NA,read & write well,NA,NA,NA,HH21 39/2,labourer,write,read & write well,NA,"(19,50]",73.935496,178.435
+232,1010,september,1850,NA,NA,female,24,ireland,ireland,port glasgow,5,3.5,132,mill girl,NA,NA,NA,NA,NA,HH21 39/2,mill girl,NA,NA,NA,"(19,50]",59.874144,161.29000000000002
+233,2088,september,1850,NA,NA,male,25,kilbarchan,scotland,paisley,5,4,126,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(19,50]",57.152592,162.56
+234,2184,december,1850,NA,NA,male,51,greenock,scotland,greenock,5,7,141,shoe maker,NA,read & write well,NA,NA,NA,HH21 39/2,shoe maker,write,read & write well,NA,"(50,Inf]",63.956472,170.18
+235,2185,december,1850,NA,NA,male,40,paisley,scotland,paisley,5,3.75,133,web twister,NA,read a little,NA,NA,NA,HH21 39/2,web twister,read,read a little,NA,"(19,50]",60.327736,161.925
+236,2193,december,1850,NA,NA,male,56,greenock,scotland,greenock,5,8,163,joiner,NA,read & write well,NA,NA,NA,HH21 39/2,joiner,write,read & write well,NA,"(50,Inf]",73.935496,172.72
+237,2274,february,1851,NA,NA,male,21,glasgow,scotland,elderslie,5,8.25,140,calico printer,NA,read & write well,NA,NA,NA,HH21 39/2,calico printer,write,read & write well,NA,"(19,50]",63.50288,173.35500000000002
+238,2278,february,1851,NA,NA,male,28,lochwinnoch,scotland,paisley,5,5.5,139,carter,NA,read a little,NA,NA,NA,HH21 39/2,carter,read,read a little,NA,"(19,50]",63.049288,166.37
+239,2280,february,1851,NA,NA,male,21,paisley,scotland,paisley,5,3.5,141,sweep,NA,read a little,NA,NA,NA,HH21 39/2,sweep,read,read a little,NA,"(19,50]",63.956472,161.29000000000002
+240,2281,february,1851,NA,NA,male,21,ireland,ireland,paisley,5,6.5,146,labourer,NA,illiterate,NA,NA,NA,HH21 39/2,labourer,illiterate,illiterate,NA,"(19,50]",66.224432,168.91
+241,2461,july,1851,NA,NA,male,22,paisley,scotland,paisley,5,6.5,143,labourer,NA,illiterate,NA,NA,NA,HH21 39/2,labourer,illiterate,illiterate,NA,"(19,50]",64.863656,168.91
+242,1198,july,1851,NA,NA,female,20,thornliebank,scotland,glasgow,5,1,112,mill girl,NA,NA,NA,NA,NA,HH21 39/2,mill girl,NA,NA,NA,"(19,50]",50.802304,154.94
+243,2474,july,1851,NA,NA,male,73,ireland,ireland,falkirk,5,3,132,labourer,NA,illiterate,NA,NA,NA,HH21 39/2,labourer,illiterate,illiterate,NA,"(50,Inf]",59.874144,160.02
+244,2544,september,1851,NA,NA,male,20,barrhead,scotland,paisley,5,4,124,baker,NA,read a little,NA,NA,NA,HH21 39/2,baker,read,read a little,NA,"(19,50]",56.245408,162.56
+245,1259,october,1851,NA,NA,female,21,kilwinning,scotland,kilwinning,5,0,124,bleacher,NA,read well,NA,NA,NA,HH21 39/2,bleacher,read,read well,NA,"(19,50]",56.245408,152.4
+246,2548,october,1851,NA,NA,male,24,paisley,scotland,paisley,5,6,130,weaver,NA,read & write a little,NA,NA,NA,HH21 39/2,weaver,read,read & write a little,NA,"(19,50]",58.96696,167.64000000000001
+247,2634,december,1851,NA,NA,male,29,ayrshire,scotland,travelling,5,10.75,154,violin player,NA,read & write well,NA,NA,NA,HH21 39/2,violin player,write,read & write well,NA,"(19,50]",69.853168,179.705
+248,2637,december,1851,NA,NA,male,19,ireland,ireland,bridge of weir,5,5,133,cotton spinner,NA,read a little,NA,NA,NA,HH21 39/2,cotton spinner,read,read a little,NA,"(14,19]",60.327736,165.1
+249,2638,december,1851,NA,NA,male,51,ireland,ireland,johnston,5,7.5,154,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(50,Inf]",69.853168,171.45000000000002
+250,1302,december,1851,NA,NA,female,32,glasgow,scotland,greenock,5,3,142,washing,NA,read a little,NA,NA,NA,HH21 39/2,washing,read,read a little,NA,"(19,50]",64.410064,160.02
+251,1303,december,1851,NA,NA,female,17,glasgow,scotland,greenock,5,2,126,servant,NA,illiterate,NA,NA,NA,HH21 39/2,servant,illiterate,illiterate,NA,"(14,19]",57.152592,157.48000000000002
+252,2728,february,1852,NA,NA,male,53,ireland,ireland,paisley,5,4,126,labourer,NA,illiterate,NA,NA,NA,HH21 39/2,labourer,illiterate,illiterate,NA,"(50,Inf]",57.152592,162.56
+253,2730,february,1852,NA,NA,male,33,dumfries,scotland,barrhead,5,11,162,sawyer,NA,read & write well,NA,NA,NA,HH21 39/2,sawyer,write,read & write well,NA,"(19,50]",73.481904,180.34
+254,2742,february,1852,NA,NA,male,25,paisley,scotland,paisley,5,5.5,142,starch maker,NA,read & write well,NA,NA,NA,HH21 39/2,starch maker,write,read & write well,NA,"(19,50]",64.410064,166.37
+255,2818,april,1852,NA,NA,male,23,paisley,scotland,paisley,5,5,139,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(19,50]",63.049288,165.1
+256,2916,june,1852,NA,NA,male,35,greenock,scotland,greenock,5,6.5,140,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(19,50]",63.50288,168.91
+257,1440,june,1852,NA,NA,female,27,paisley,scotland,paisley,4,8,121,prostitute,NA,read a little,NA,NA,NA,HH21 39/2,prostitute,read,read a little,NA,"(19,50]",54.884631999999996,142.24
+258,2933,june,1852,NA,NA,male,27,ireland,ireland,renfrew,5,8.75,166,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(19,50]",75.296272,174.625
+259,3018,july,1852,NA,NA,male,61,arskine,scotland,renfrew,5,6,137,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(50,Inf]",62.142103999999996,167.64000000000001
+260,3022,july,1852,NA,NA,male,18,paisley,scotland,paisley,5,5,109,coal carrier,NA,illiterate,NA,NA,NA,HH21 39/2,coal carrier,illiterate,illiterate,NA,"(14,19]",49.441528,165.1
+261,3023,july,1852,NA,NA,male,18,ireland,ireland,paisley,5,4,112,labourer,NA,read a little,NA,NA,NA,HH21 39/2,labourer,read,read a little,NA,"(14,19]",50.802304,162.56
+262,3033,august,1852,NA,NA,male,22,ireland,ireland,nitshill,5,5.75,140,coal drawer,NA,read & write a little,NA,NA,NA,HH21 39/2,coal drawer,read,read & write a little,NA,"(19,50]",63.50288,167.005
+263,3035,august,1852,NA,NA,male,23,ireland,ireland,nitshill,5,8.25,154,coal drawer,NA,read & write a little,NA,NA,NA,HH21 39/2,coal drawer,read,read & write a little,NA,"(19,50]",69.853168,173.35500000000002
+264,3043,august,1852,NA,NA,male,39,paisley,scotland,paisley,5,5.5,121,weaver,NA,read & write well,NA,NA,NA,HH21 39/2,weaver,write,read & write well,NA,"(19,50]",54.884631999999996,166.37
+265,1477,august,1852,NA,NA,female,41,ayrshire,scotland,paisley,5,3.5,122,hawker,NA,read a little,NA,NA,NA,HH21 39/2,hawker,read,read a little,NA,"(19,50]",55.338224,161.29000000000002
+266,3131,september,1852,NA,NA,male,30,ireland,ireland,paisley,5,7.5,150,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(19,50]",68.0388,171.45000000000002
+267,1515,september,1852,NA,NA,female,22,gourock,scotland,port glasgow,5,3,158,sewing & servic,NA,read & write well,NA,NA,NA,HH21 39/2,sewing & servic,write,read & write well,NA,"(19,50]",71.667536,160.02
+268,1517,september,1852,NA,NA,female,28,glasgow,scotland,paisley,4,11,128,servant,NA,read a little,NA,NA,NA,HH21 39/2,servant,read,read a little,NA,"(19,50]",58.059776,149.86
+269,3217,november,1852,NA,NA,male,25,paisley,scotland,paisley,5,7.5,149,boatman,NA,read a little,NA,NA,NA,HH21 39/2,boatman,read,read a little,NA,"(19,50]",67.585208,171.45000000000002
+270,1574,november,1852,NA,NA,female,29,neilston,scotland,paisley,5,2.5,121,bleacher,NA,read well,NA,NA,NA,HH21 39/2,bleacher,read,read well,NA,"(19,50]",54.884631999999996,158.75
+271,3302,december,1852,NA,NA,male,49,ireland,ireland,at sea,5,7,152,sailor,NA,read a little,NA,NA,NA,HH21 39/2,sailor,read,read a little,NA,"(19,50]",68.945984,170.18
+272,3303,december,1852,NA,NA,male,24,south america,overseas,at sea,5,7.75,148,sailor,NA,illiterate,NA,NA,NA,HH21 39/2,sailor,illiterate,illiterate,NA,"(19,50]",67.131616,172.085
+273,3315,december,1852,NA,NA,male,30,glasgow,scotland,greenock,5,9,144,moulder,NA,read & write a little,NA,NA,NA,HH21 39/2,moulder,read,read & write a little,NA,"(19,50]",65.317248,175.26
+274,3393,february,1853,NA,NA,male,20,ireland,ireland,hurlet,5,7,146,miner,NA,illiterate,NA,NA,NA,HH21 39/2,miner,illiterate,illiterate,NA,"(19,50]",66.224432,170.18
+275,3396,february,1853,NA,NA,male,26,ayrshire,scotland,travelling,5,8,132,labourer,NA,read & write well,NA,NA,NA,HH21 39/2,labourer,write,read & write well,NA,"(19,50]",59.874144,172.72
+276,1661,february,1853,NA,NA,female,23,paisley,scotland,paisley,5,4,151,prostitute,NA,superior education,NA,NA,NA,HH21 39/2,prostitute,write,superior education,NA,"(19,50]",68.492392,162.56
+277,3484,march,1853,NA,NA,male,20,ireland,ireland,greenock,5,7.5,168,labourer,NA,illiterate,NA,NA,NA,HH21 39/2,labourer,illiterate,illiterate,NA,"(19,50]",76.203456,171.45000000000002
+278,3487,april,1853,NA,NA,male,50,paisley,scotland,paisley,5,10,144,weaver,NA,read & write well,NA,NA,NA,HH21 39/2,weaver,write,read & write well,NA,"(19,50]",65.317248,177.8
+279,1779,june,1853,NA,NA,female,19,greenock,scotland,greenock,4,9,116,prostitute,NA,illiterate,NA,NA,NA,HH21 39/2,prostitute,illiterate,illiterate,NA,"(14,19]",52.616672,144.78
+280,3678,august,1853,NA,NA,male,17,greenock,scotland,greenock,5,5.5,124,cooper,NA,read a little,NA,NA,NA,HH21 39/2,cooper,read,read a little,NA,"(14,19]",56.245408,166.37
+281,3769,october,1853,NA,NA,male,17,greenock,scotland,greenock,5,1,121,seaman,NA,read & write a little,NA,NA,NA,HH21 39/2,seaman,read,read & write a little,NA,"(14,19]",54.884631999999996,154.94
+282,3775,october,1853,NA,NA,male,29,paisley,scotland,paisley,5,10,161,soldier,NA,read & write a little,NA,NA,NA,HH21 39/2,soldier,read,read & write a little,NA,"(19,50]",73.028312,177.8
+283,3784,november,1853,NA,NA,male,22,paisley,scotland,paisley,5,8,142,dyer,NA,read & write a little,NA,NA,NA,HH21 39/2,dyer,read,read & write a little,NA,"(19,50]",64.410064,172.72
+284,3787,november,1853,NA,NA,male,22,edinburgh,scotland,glasgow,5,5.5,130,hawker,NA,read a little,NA,NA,NA,HH21 39/2,hawker,read,read a little,NA,"(19,50]",58.96696,166.37
+285,1925,november,1853,NA,NA,female,39,greenock,scotland,greenock,5,5,110,married,NA,read & write a little,NA,NA,NA,HH21 39/2,married,read,read & write a little,NA,"(19,50]",49.89512,165.1
+286,3865,january,1854,NA,NA,male,18,ireland,ireland,barrhead,5,6,124,labourer,NA,illiterate,NA,NA,NA,HH21 39/2,labourer,illiterate,illiterate,NA,"(14,19]",56.245408,167.64000000000001
+287,1969,january,1854,NA,NA,female,47,paisley,scotland,paisley,5,0,154,house keeper,NA,read a little,NA,NA,NA,HH21 39/2,house keeper,read,read a little,NA,"(19,50]",69.853168,152.4
+288,1970,january,1854,NA,NA,female,49,paisley,scotland,paisley,5,4,161,washing,NA,read a little,NA,NA,NA,HH21 39/2,washing,read,read a little,NA,"(19,50]",73.028312,162.56
+289,3870,january,1854,NA,NA,male,50,ireland,ireland,pollockshaws,5,2,140,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(19,50]",63.50288,157.48000000000002
+290,3965,march,1854,NA,NA,male,22,england,england,greenock,5,3,119,seaman,NA,read a little,NA,NA,NA,HH21 39/2,seaman,read,read a little,NA,"(19,50]",53.977448,160.02
+291,3968,march,1854,NA,NA,male,24,ireland,ireland,johnston,5,6,130,broker,NA,read & write a little,NA,NA,NA,HH21 39/2,broker,read,read & write a little,NA,"(19,50]",58.96696,167.64000000000001
+292,3976,march,1854,NA,NA,male,59,greenock,scotland,greenock,5,8,180,joiner,NA,read & write well,NA,NA,NA,HH21 39/2,joiner,write,read & write well,NA,"(50,Inf]",81.64656,172.72
+293,3977,march,1854,NA,NA,male,32,ireland,ireland,greenock,5,7,147,labourer,NA,read a little,NA,NA,NA,HH21 39/2,labourer,read,read a little,NA,"(19,50]",66.678024,170.18
+294,2051,may,1854,NA,NA,female,29,paisley,scotland,paisley,5,6,118,house keeper,NA,read a little,NA,NA,NA,HH21 39/2,house keeper,read,read a little,NA,"(19,50]",53.523856,167.64000000000001
+295,2054,may,1854,NA,NA,female,40,ireland,ireland,paisley,5,2,93,servant,NA,read a little,NA,NA,NA,HH21 39/2,servant,read,read a little,NA,"(19,50]",42.184056,157.48000000000002
+296,2064,may,1854,NA,NA,female,21,greenock,scotland,paisley,5,11.5,133,servant,NA,read & write a little,NA,NA,NA,HH21 39/2,servant,read,read & write a little,NA,"(19,50]",60.327736,181.61
+297,4066,may,1854,NA,NA,male,12,barrhead,scotland,paisley,4,4,72,none,NA,illiterate,NA,NA,NA,HH21 39/2,none,illiterate,illiterate,NA,"(0,14]",32.658624,132.08
+298,4140,june,1854,NA,NA,male,13,dumbarton,scotland,greenock,4,7.5,91,coal pit,NA,illiterate,NA,NA,NA,HH21 39/2,coal pit,illiterate,illiterate,NA,"(0,14]",41.276872,140.97
+299,4150,june,1854,NA,NA,male,21,ireland,ireland,crosslie,5,9.75,160,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(19,50]",72.57472,177.16500000000002
+300,2114,june,1854,NA,NA,female,25,ireland,ireland,greenock,5,0,146,prostitute,NA,read a little,NA,NA,NA,HH21 39/2,prostitute,read,read a little,NA,"(19,50]",66.224432,152.4
+301,2117,july,1854,NA,NA,female,10,paisley,scotland,paisley,3,10,51,at school,NA,read a little,NA,NA,NA,HH21 39/2,at school,read,read a little,NA,"(0,14]",23.133192,116.84
+302,4224,august,1854,NA,NA,male,20,glasgow,scotland,glasgow,5,5,134,clerk,NA,read & write well,NA,NA,NA,HH21 39/2,clerk,write,read & write well,NA,"(19,50]",60.781328,165.1
+303,4236,august,1854,NA,NA,male,19,pollockshaws,scotland,pollockshaws,5,2.25,122,miner,NA,read & write a little,NA,NA,NA,HH21 39/2,miner,read,read & write a little,NA,"(14,19]",55.338224,158.115
+304,4237,august,1854,NA,NA,male,22,lanarkshire,scotland,glasgow,5,11,179,ship's carenter,NA,read & write a little,NA,NA,NA,HH21 39/2,ship's carenter,read,read & write a little,NA,"(19,50]",81.192968,180.34
+305,4314,november,1854,NA,NA,male,9,barrhead,scotland,paisley,3,10,51,none,NA,illiterate,NA,NA,NA,HH21 39/2,none,illiterate,illiterate,NA,"(0,14]",23.133192,116.84
+306,4378,december,1854,NA,NA,male,26,dublin,ireland,paisley,5,8.25,144,block printer,NA,read & write well,NA,NA,NA,HH21 39/2,block printer,write,read & write well,NA,"(19,50]",65.317248,173.35500000000002
+307,4379,december,1854,NA,NA,male,12,greenock,scotland,greenock,4,1.5,64,in prison,NA,read a little,NA,NA,NA,HH21 39/2,in prison,read,read a little,NA,"(0,14]",29.029888,125.73
+308,4386,january,1855,NA,NA,male,18,glasgow,scotland,paisley,5,7,128,twister,NA,read a little,NA,NA,NA,HH21 39/2,twister,read,read a little,NA,"(14,19]",58.059776,170.18
+309,4392,january,1855,NA,NA,male,37,ireland,ireland,paisley,5,3,112,tailor,NA,read a little,NA,NA,NA,HH21 39/2,tailor,read,read a little,NA,"(19,50]",50.802304,160.02
+310,4396,january,1855,NA,NA,male,23,ayrshire,scotland,blacklan,5,9,144,bleacher,NA,read & write well,NA,NA,NA,HH21 39/2,bleacher,write,read & write well,NA,"(19,50]",65.317248,175.26
+311,4401,january,1855,NA,NA,male,29,falkirk,scotland,glasgow,5,5.5,146,labourer,NA,read & write well,NA,NA,NA,HH21 39/2,labourer,write,read & write well,NA,"(19,50]",66.224432,166.37
+312,2335,march,1855,NA,NA,female,59,cathcart,scotland,pollockshaws,5,2,119,washing,NA,read well,NA,NA,NA,HH21 39/2,washing,read,read well,NA,"(50,Inf]",53.977448,157.48000000000002
+313,4474,march,1855,NA,NA,male,35,bonaw,scotland,paisley,5,6.5,151,black smith,NA,read & write well,NA,NA,NA,HH21 39/2,black smith,write,read & write well,NA,"(19,50]",68.492392,168.91
+314,2341,march,1855,NA,NA,female,23,paisley,scotland,paisley,4,10.5,117,dress maker,NA,read & write well,NA,NA,NA,HH21 39/2,dress maker,write,read & write well,NA,"(19,50]",53.070264,148.59
+315,4481,march,1855,NA,NA,male,28,hamilton,scotland,paisley,5,7,170,farm servant,NA,read & write well,NA,NA,NA,HH21 39/2,farm servant,write,read & write well,NA,"(19,50]",77.11064,170.18
+316,2386,may,1855,NA,NA,female,19,london derrry,ireland,greenock,4,8.5,108,servant,NA,illiterate,NA,NA,NA,HH21 39/2,servant,illiterate,illiterate,NA,"(14,19]",48.987936,143.51
+317,4566,june,1855,NA,NA,male,27,glasgow,scotland,barrhead,5,7,140,printer,NA,read & write a little,NA,NA,NA,HH21 39/2,printer,read,read & write a little,NA,"(19,50]",63.50288,170.18
+318,4577,june,1855,NA,NA,male,14,bridge of wier,scotland,johnston,4,7.5,74,piecer,NA,read a little,NA,NA,NA,HH21 39/2,piecer,read,read a little,NA,"(0,14]",33.565808,140.97
+319,4647,august,1855,NA,NA,male,14,paisley,scotland,paisley,4,11.5,86,none,NA,illiterate,NA,NA,NA,HH21 39/2,none,illiterate,illiterate,NA,"(0,14]",39.008912,151.13
+320,4665,september,1855,NA,NA,male,24,rosshire,scotland,greenock,5,6.5,154,ship carpenter,NA,superior education,NA,NA,NA,HH21 39/2,ship carpenter,write,superior education,NA,"(19,50]",69.853168,168.91
+321,4667,september,1855,NA,NA,male,29,troon,scotland,renfrew,5,10,161,ship carpenter,NA,read & write well,NA,NA,NA,HH21 39/2,ship carpenter,write,read & write well,NA,"(19,50]",73.028312,177.8
+322,4749,november,1855,NA,NA,male,39,paisley,scotland,paisley,5,6,154,flower lasher,NA,read & write well,NA,NA,NA,HH21 39/2,flower lasher,write,read & write well,NA,"(19,50]",69.853168,167.64000000000001
+323,4758,november,1855,NA,NA,male,20,paisley,scotland,paisley,5,6,145,baker,NA,read a little,NA,NA,NA,HH21 39/2,baker,read,read a little,NA,"(19,50]",65.77083999999999,167.64000000000001
+324,2489,november,1855,NA,NA,female,30,lgilphead,scotland,pollockshaws,5,0,140,bleacher,NA,read a little,NA,NA,NA,HH21 39/2,bleacher,read,read a little,NA,"(19,50]",63.50288,152.4
+325,4762,november,1855,NA,NA,male,35,paisley,scotland,paisley,5,2,119,weaver,NA,illiterate,NA,NA,NA,HH21 39/2,weaver,illiterate,illiterate,NA,"(19,50]",53.977448,157.48000000000002
+326,2527,january,1856,NA,NA,female,23,paisley,scotland,paisley,5,1,116,dealer,NA,read & write a little,NA,NA,NA,HH21 39/2,dealer,read,read & write a little,NA,"(19,50]",52.616672,154.94
+327,4850,january,1856,NA,NA,male,27,kilbwonie,scotland,beith,5,4.75,136,weaver,NA,read & write a little,NA,NA,NA,HH21 39/2,weaver,read,read & write a little,NA,"(19,50]",61.688512,164.465
+328,4854,january,1856,NA,NA,male,21,ireland,ireland,houston,5,6.5,151,miner,NA,illiterate,NA,NA,NA,HH21 39/2,miner,illiterate,illiterate,NA,"(19,50]",68.492392,168.91
+329,4855,january,1856,NA,NA,male,60,ireland,ireland,houston,5,8.5,141,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(50,Inf]",63.956472,173.99
+330,4932,february,1856,NA,NA,male,53,glasgow,scotland,paisley,5,11.5,171,keeps eating ho,NA,read & write a little,NA,NA,NA,HH21 39/2,keeps eating ho,read,read & write a little,NA,"(50,Inf]",77.564232,181.61
+331,2576,february,1856,NA,NA,female,18,ireland,ireland,paisley,5,1,121,mill,NA,illiterate,NA,NA,NA,HH21 39/2,mill,illiterate,illiterate,NA,"(14,19]",54.884631999999996,154.94
+332,4945,february,1856,NA,NA,male,35,houston,scotland,paisley,5,3.5,119,spinner,NA,read a little,NA,NA,NA,HH21 39/2,spinner,read,read a little,NA,"(19,50]",53.977448,161.29000000000002
+333,4950,february,1856,NA,NA,male,12,pollockshaws,scotland,paisley,4,6,70,tearer,NA,read & write a little,NA,NA,NA,HH21 39/2,tearer,read,read & write a little,NA,"(0,14]",31.75144,137.16
+334,2607,may,1856,NA,NA,female,32,greenock,scotland,greenock,4,11.5,112,house keeper,NA,read & write a little,NA,NA,NA,HH21 39/2,house keeper,read,read & write a little,NA,"(19,50]",50.802304,151.13
+335,2618,may,1856,NA,NA,female,19,ireland,ireland,paisley,5,2,126,prostitute,NA,illiterate,NA,NA,NA,HH21 39/2,prostitute,illiterate,illiterate,NA,"(14,19]",57.152592,157.48000000000002
+336,5124,july,1856,NA,NA,male,21,mingay,scotland,barrhead,5,8.5,151,printer,NA,read a little,NA,NA,NA,HH21 39/2,printer,read,read a little,NA,"(19,50]",68.492392,173.99
+337,5130,july,1856,NA,NA,male,19,ireland,ireland,paisley,5,6,140,driver,NA,read a little,NA,NA,NA,HH21 39/2,driver,read,read a little,NA,"(14,19]",63.50288,167.64000000000001
+338,5143,july,1856,NA,NA,male,37,paisley,scotland,greenock,5,5,123,merchant,NA,read & write well,NA,NA,NA,HH21 39/2,merchant,write,read & write well,NA,"(19,50]",55.791816,165.1
+339,2719,october,1856,NA,NA,female,35,nitshill,scotland,paisley,5,5.5,140,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/2,prostitute,read,read & write a little,NA,"(19,50]",63.50288,166.37
+340,5229,october,1856,NA,NA,male,42,ayr,scotland,paisley,5,5,126,carter,NA,read & write a little,NA,NA,NA,HH21 39/2,carter,read,read & write a little,NA,"(19,50]",57.152592,165.1
+341,5295,january,1857,NA,NA,male,31,kilmalcolm,scotland,greenock,5,10,169,carter,NA,read & write a little,NA,NA,NA,HH21 39/2,carter,read,read & write a little,NA,"(19,50]",76.657048,177.8
+342,5319,january,1857,NA,NA,male,40,ireland,ireland,paisley,5,8.5,176,bleacher,NA,illiterate,NA,NA,NA,HH21 39/2,bleacher,illiterate,illiterate,NA,"(19,50]",79.83219199999999,173.99
+343,2807,april,1857,NA,NA,female,54,paisley,scotland,paisley,5,3,112,fringer,NA,read & write a little,NA,NA,NA,HH21 39/2,fringer,read,read & write a little,NA,"(50,Inf]",50.802304,160.02
+344,5408,may,1857,NA,NA,male,27,glasgow,scotland,greenock,5,8.75,142,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(19,50]",64.410064,174.625
+345,5480,june,1857,NA,NA,male,22,crossmaloof,scotland,pollockshaws,5,5.5,156,carter,NA,read a little,NA,NA,NA,HH21 39/2,carter,read,read a little,NA,"(19,50]",70.760352,166.37
+346,5497,july,1857,NA,NA,male,33,paisley,scotland,paisley,5,8.25,144,weaver,NA,read & write a little,NA,NA,NA,HH21 39/2,weaver,read,read & write a little,NA,"(19,50]",65.317248,173.35500000000002
+347,2868,july,1857,NA,NA,female,35,greenock,scotland,greenock,5,0.5,123,house keeper,NA,read a little,NA,NA,NA,HH21 39/2,house keeper,read,read a little,NA,"(19,50]",55.791816,153.67000000000002
+348,2895,august,1857,NA,NA,female,22,port glasgow,scotland,greenock,5,2,149,prostitute,NA,read a little,NA,NA,NA,HH21 39/2,prostitute,read,read a little,NA,"(19,50]",67.585208,157.48000000000002
+349,5582,august,1857,NA,NA,male,12,ireland,ireland,greenock,4,4,65,tobacco boy,NA,illiterate,NA,NA,NA,HH21 39/2,tobacco boy,illiterate,illiterate,NA,"(0,14]",29.48348,132.08
+350,5583,august,1857,NA,NA,male,15,greenock,scotland,greenock,5,0,72,rivetter,NA,read & write a little,NA,NA,NA,HH21 39/2,rivetter,read,read & write a little,NA,"(14,19]",32.658624,152.4
+351,2965,november,1857,NA,NA,female,23,paisley,scotland,paisley,5,4,146,prostitute,NA,read a little,NA,NA,NA,HH21 39/2,prostitute,read,read a little,NA,"(19,50]",66.224432,162.56
+352,5680,november,1857,NA,NA,male,14,dillwinie,NA,renfrew,5,0.5,102,labourer,NA,illiterate,NA,NA,NA,HH21 39/2,labourer,illiterate,illiterate,NA,"(0,14]",46.266384,153.67000000000002
+353,5763,january,1858,NA,NA,male,30,crossmill,scotland,barrhead,5,6,133,printer,NA,read & write a little,NA,NA,NA,HH21 39/2,printer,read,read & write a little,NA,"(19,50]",60.327736,167.64000000000001
+354,5764,january,1858,NA,NA,male,20,springbank,scotland,barrhead,6,0,140,printer,NA,read & write a little,NA,NA,NA,HH21 39/2,printer,read,read & write a little,NA,"(19,50]",63.50288,182.88
+355,5775,february,1858,NA,NA,male,40,ireland,ireland,paisley,5,5.5,156,labourer,NA,illiterate,NA,NA,NA,HH21 39/2,labourer,illiterate,illiterate,NA,"(19,50]",70.760352,166.37
+356,5861,april,1858,NA,NA,male,39,london,england,at sea,5,9.5,175,seaman,NA,read & write well,NA,NA,NA,HH21 39/2,seaman,write,read & write well,NA,"(19,50]",79.3786,176.53
+357,3065,april,1858,NA,NA,female,23,glasgow,scotland,glasgow,4,11,126,mill worker,NA,illiterate,NA,NA,NA,HH21 39/2,mill worker,illiterate,illiterate,NA,"(19,50]",57.152592,149.86
+358,3116,july,1858,NA,NA,female,30,ireland,ireland,greenock,5,3,130,hawker,NA,illiterate,NA,NA,NA,HH21 39/2,hawker,illiterate,illiterate,NA,"(19,50]",58.96696,160.02
+359,3123,july,1858,NA,NA,female,24,argyle,scotland,greenock,5,3.5,156,prostitute,NA,read a little,NA,NA,NA,HH21 39/2,prostitute,read,read a little,NA,"(19,50]",70.760352,161.29000000000002
+360,5946,july,1858,NA,NA,male,21,kilmarnock,scotland,greenock,5,5.5,119,carpenter,NA,read & write a little,NA,NA,NA,HH21 39/2,carpenter,read,read & write a little,NA,"(19,50]",53.977448,166.37
+361,6011,september,1858,NA,NA,male,30,lochwinnoch,scotland,lochwinnoch,5,11.25,168,mason,NA,read & write a little,NA,NA,NA,HH21 39/2,mason,read,read & write a little,NA,"(19,50]",76.203456,180.975
+362,6013,september,1858,NA,NA,male,38,liverpool,england,travelling,5,10.5,140,groom,NA,read & write a little,NA,NA,NA,HH21 39/2,groom,read,read & write a little,NA,"(19,50]",63.50288,179.07
+363,6019,september,1858,NA,NA,male,23,ireland,ireland,paisley,5,5,140,miner,NA,illiterate,NA,NA,NA,HH21 39/2,miner,illiterate,illiterate,NA,"(19,50]",63.50288,165.1
+364,6021,september,1858,NA,NA,male,14,camlachie,scotland,paisley,4,9.75,77,draw boy,NA,read & write a little,NA,NA,NA,HH21 39/2,draw boy,read,read & write a little,NA,"(0,14]",34.926584,146.685
+365,6030,september,1858,NA,NA,male,19,pollockshaws,scotland,pollockshaws,5,4,112,quarrier,NA,read & write a little,NA,NA,NA,HH21 39/2,quarrier,read,read & write a little,NA,"(14,19]",50.802304,162.56
+366,6031,september,1858,NA,NA,male,30,ireland,ireland,bridge of weir,5,8,160,miner,NA,illiterate,NA,NA,NA,HH21 39/2,miner,illiterate,illiterate,NA,"(19,50]",72.57472,172.72
+367,6098,november,1858,NA,NA,male,28,ireland,ireland,busby,5,5,140,labourer,NA,illiterate,NA,NA,NA,HH21 39/2,labourer,illiterate,illiterate,NA,"(19,50]",63.50288,165.1
+368,6101,november,1858,NA,NA,male,57,ireland,ireland,kilbarchan,5,7,151,carter,NA,read & write a little,NA,NA,NA,HH21 39/2,carter,read,read & write a little,NA,"(50,Inf]",68.492392,170.18
+369,3235,november,1858,NA,NA,female,25,paisley,scotland,paisley,5,6,150,prostitute,NA,superior education,NA,NA,NA,HH21 39/2,prostitute,write,superior education,NA,"(19,50]",68.0388,167.64000000000001
+370,6198,january,1859,NA,NA,male,21,england,england,greenock,5,0,112,seaman,NA,illiterate,NA,NA,NA,HH21 39/2,seaman,illiterate,illiterate,NA,"(19,50]",50.802304,152.4
+371,6199,january,1859,NA,NA,male,28,kilbarchan,scotland,kilbarchan,5,8,144,farm servant,NA,illiterate,NA,NA,NA,HH21 39/2,farm servant,illiterate,illiterate,NA,"(19,50]",65.317248,172.72
+372,3272,january,1859,NA,NA,female,36,greenock,scotland,greenock,5,5,133,prostitute,NA,read a little,NA,NA,NA,HH21 39/2,prostitute,read,read a little,NA,"(19,50]",60.327736,165.1
+373,3276,january,1859,NA,NA,female,20,ireland,ireland,greenock,5,2,158,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/2,prostitute,read,read & write a little,NA,"(19,50]",71.667536,157.48000000000002
+374,6287,march,1859,NA,NA,male,24,edinburgh,scotland,howood,5,9.5,163,cloth capper,NA,read & write a little,NA,NA,NA,HH21 39/2,cloth capper,read,read & write a little,NA,"(19,50]",73.935496,176.53
+375,3312,march,1859,NA,NA,female,50,bishopton,scotland,paisley,5,1,130,house keeper,NA,read & write a little,NA,NA,NA,HH21 39/2,house keeper,read,read & write a little,NA,"(19,50]",58.96696,154.94
+376,3319,march,1859,NA,NA,female,21,ireland,ireland,greenock,5,2,144,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/2,prostitute,read,read & write a little,NA,"(19,50]",65.317248,157.48000000000002
+377,3376,may,1859,NA,NA,female,60,ireland,ireland,greenock,5,1,98,hawker,NA,read & write a little,NA,NA,NA,HH21 39/2,hawker,read,read & write a little,NA,"(50,Inf]",44.452016,154.94
+378,6370,may,1859,NA,NA,male,37,argyle,scotland,paisley,5,10,182,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(19,50]",82.553744,177.8
+379,3380,may,1859,NA,NA,female,22,ayr,scotland,greenock,4,11.5,148,sewing,NA,read & write a little,NA,NA,NA,HH21 39/2,sewing,read,read & write a little,NA,"(19,50]",67.131616,151.13
+380,6372,may,1859,NA,NA,male,23,greenock,scotland,greenock,5,4,122,hammerman,NA,read & write a little,NA,NA,NA,HH21 39/2,hammerman,read,read & write a little,NA,"(19,50]",55.338224,162.56
+381,3434,june,1859,NA,NA,female,19,kilmarnock,scotland,paisley,5,5,154,mill worker,NA,read & write a little,NA,NA,NA,HH21 39/2,mill worker,read,read & write a little,NA,"(14,19]",69.853168,165.1
+382,6448,june,1859,NA,NA,male,21,ireland,ireland,greenock,5,7.5,147,labourer,NA,read & write a little,NA,NA,NA,HH21 39/2,labourer,read,read & write a little,NA,"(19,50]",66.678024,171.45000000000002
+383,6457,june,1859,NA,NA,male,46,kilmarnock,scotland,paisley,5,10,175,labourer,NA,read & write well,NA,NA,NA,HH21 39/2,labourer,write,read & write well,NA,"(19,50]",79.3786,177.8
+384,6633,november,1859,NA,NA,male,38,neilston,scotland,paisley,5,10,182,sawyer,NA,read & write well,NA,NA,NA,HH21 39/3,sawyer,write,read & write well,NA,"(19,50]",82.553744,177.8
+385,3606,november,1859,NA,NA,female,35,lochwinnoch,scotland,paisley,5,1.5,130,house keepi,NA,NA,NA,NA,NA,HH21 39/3,house keepi,NA,NA,NA,"(19,50]",58.96696,156.21
+386,3609,november,1859,NA,NA,female,39,paisley,scotland,paisley,4,11,94,house keepi,NA,NA,NA,NA,NA,HH21 39/3,house keepi,NA,NA,NA,"(19,50]",42.637648,149.86
+387,3673,february,1860,NA,NA,female,20,paisley,scotland,paisley,5,0,112,prostitute,NA,NA,NA,NA,NA,HH21 39/3,prostitute,NA,NA,NA,"(19,50]",50.802304,152.4
+388,6740,february,1860,NA,NA,male,26,ireland,ireland,paisley,5,5.5,140,miner,NA,read & write a little,NA,NA,NA,HH21 39/3,miner,read,read & write a little,NA,"(19,50]",63.50288,166.37
+389,6821,march,1860,NA,NA,male,22,paisley,scotland,paisley,5,5.5,133,weaver,NA,read & write a little,NA,NA,NA,HH21 39/3,weaver,read,read & write a little,NA,"(19,50]",60.327736,166.37
+390,6827,march,1860,NA,NA,male,36,kilmarnock,scotland,lochwinnoch,5,7.5,144,joiner,NA,read & write well,NA,NA,NA,HH21 39/3,joiner,write,read & write well,NA,"(19,50]",65.317248,171.45000000000002
+391,3729,march,1860,NA,NA,female,50,greenock,scotland,greenock,5,2,120,hawker,NA,NA,NA,NA,NA,HH21 39/3,hawker,NA,NA,NA,"(19,50]",54.431039999999996,157.48000000000002
+392,6839,april,1860,NA,NA,male,21,glasgow,scotland,glasgow,5,2,130,seaman,NA,read a little,NA,NA,NA,HH21 39/3,seaman,read,read a little,NA,"(19,50]",58.96696,157.48000000000002
+393,3779,may,1860,NA,NA,female,31,paisley,scotland,paisley,5,1,112,mill worker,NA,NA,NA,NA,NA,HH21 39/3,mill worker,NA,NA,NA,"(19,50]",50.802304,154.94
+394,6913,may,1860,NA,NA,male,24,ireland,ireland,glasgow,5,11,158,labourer,NA,illiterate,NA,NA,NA,HH21 39/3,labourer,illiterate,illiterate,NA,"(19,50]",71.667536,180.34
+395,6919,may,1860,NA,NA,male,27,bunock,NA,paisley,5,9.5,147,printer,NA,read & write a little,NA,NA,NA,HH21 39/3,printer,read,read & write a little,NA,"(19,50]",66.678024,176.53
+396,6920,may,1860,NA,NA,male,26,greenock,scotland,greenock,5,7,154,boatman,NA,illiterate,NA,NA,NA,HH21 39/3,boatman,illiterate,illiterate,NA,"(19,50]",69.853168,170.18
+397,6924,may,1860,NA,NA,male,32,kilbarchan,scotland,kilbarchan,5,6,152,labourer or,NA,read & write a little,NA,NA,NA,HH21 39/3,labourer or,read,read & write a little,NA,"(19,50]",68.945984,167.64000000000001
+398,3786,may,1860,NA,NA,female,34,ireland,ireland,paisley,5,3,133,hawker,NA,NA,NA,NA,NA,HH21 39/3,hawker,NA,NA,NA,"(19,50]",60.327736,160.02
+399,6978,july,1860,NA,NA,male,25,ireland,ireland,paisley,5,6,140,miner,NA,illiterate,NA,NA,NA,HH21 39/3,miner,illiterate,illiterate,NA,"(19,50]",63.50288,167.64000000000001
+400,6986,july,1860,NA,NA,male,26,ireland,ireland,elderslie,5,10,154,cotton spin,NA,read a little,NA,NA,NA,HH21 39/3,cotton spin,read,read a little,NA,"(19,50]",69.853168,177.8
+401,3895,august,1860,NA,NA,female,66,greenock,scotland,greenock,4,8,98,sewing,NA,NA,NA,NA,NA,HH21 39/3,sewing,NA,NA,NA,"(50,Inf]",44.452016,142.24
+402,3900,august,1860,NA,NA,female,37,glasgow,scotland,paisley,4,11.5,133,hawker,NA,NA,NA,NA,NA,HH21 39/3,hawker,NA,NA,NA,"(19,50]",60.327736,151.13
+403,3904,september,1860,NA,NA,female,9,glasgow,scotland,johnston,3,10,47,none,NA,NA,NA,NA,NA,HH21 39/3,none,NA,NA,NA,"(0,14]",21.318824,116.84
+404,7081,september,1860,NA,NA,male,18,renfrew,scotland,renfrew,5,11.5,147,boiler make,NA,read & write a little,NA,NA,NA,HH21 39/3,boiler make,read,read & write a little,NA,"(14,19]",66.678024,181.61
+405,7176,october,1860,NA,NA,male,35,ireland,ireland,inchinan,5,6.5,154,quarrymaan,NA,illiterate,NA,NA,NA,HH21 39/3,quarrymaan,illiterate,illiterate,NA,"(19,50]",69.853168,168.91
+406,7180,october,1860,NA,NA,male,43,glasgow,scotland,paisley,5,6,126,weaver,NA,read a little,NA,NA,NA,HH21 39/3,weaver,read,read a little,NA,"(19,50]",57.152592,167.64000000000001
+407,7262,december,1860,NA,NA,male,43,ireland,ireland,barrhead,5,7.5,140,shoemaker,NA,read & write a little,NA,NA,NA,HH21 39/3,shoemaker,read,read & write a little,NA,"(19,50]",63.50288,171.45000000000002
+408,7275,december,1860,NA,NA,male,28,greenock,scotland,greenock,5,6.5,154,boat builde,NA,read & write a little,NA,NA,NA,HH21 39/3,boat builde,read,read & write a little,NA,"(19,50]",69.853168,168.91
+409,7277,january,1861,NA,NA,male,30,paisley,scotland,barrhead,5,5.5,140,sweep,NA,read a little,NA,NA,NA,HH21 39/3,sweep,read,read a little,NA,"(19,50]",63.50288,166.37
+410,4021,january,1861,NA,NA,female,26,ireland,ireland,dumbarton,5,5,144,out door,NA,NA,NA,NA,NA,HH21 39/3,out door,NA,NA,NA,"(19,50]",65.317248,165.1
+411,7364,march,1861,NA,NA,male,38,argyle,scotland,paisley,5,6.5,140,black smith,NA,read & write a little,NA,NA,NA,HH21 39/3,black smith,read,read & write a little,NA,"(19,50]",63.50288,168.91
+412,7434,april,1861,NA,NA,male,32,greenock,scotland,greenock,5,6,133,baker,NA,read a little,NA,NA,NA,HH21 39/3,baker,read,read a little,NA,"(19,50]",60.327736,167.64000000000001
+413,4118,april,1861,NA,NA,female,25,fort will,scotland,greenock,5,1.5,132,hawker,NA,NA,NA,NA,NA,HH21 39/3,hawker,NA,NA,NA,"(19,50]",59.874144,156.21
+414,7439,april,1861,NA,NA,male,27,duntochte,scotland,paisley,5,7.5,154,miner,NA,read & write a little,NA,NA,NA,HH21 39/3,miner,read,read & write a little,NA,"(19,50]",69.853168,171.45000000000002
+415,4119,april,1861,NA,NA,female,61,paisley,scotland,paisley,5,3.5,118,enterer,NA,NA,NA,NA,NA,HH21 39/3,enterer,NA,NA,NA,"(50,Inf]",53.523856,161.29000000000002
+416,7449,may,1861,NA,NA,male,27,dublin,ireland,belfast,5,7,186,dealer,NA,read & write well,NA,NA,NA,HH21 39/3,dealer,write,read & write well,NA,"(19,50]",84.368112,170.18
+417,7528,june,1861,NA,NA,male,28,ayrshire,scotland,gourock,5,7,151,gardener,NA,read & write well,NA,NA,NA,HH21 39/3,gardener,write,read & write well,NA,"(19,50]",68.492392,170.18
+418,7529,june,1861,NA,NA,male,33,lochwinnoch,scotland,lochwinnoch,5,7.5,151,weaver,NA,read a little,NA,NA,NA,HH21 39/3,weaver,read,read a little,NA,"(19,50]",68.492392,171.45000000000002
+419,4178,june,1861,NA,NA,female,50,port glasgow,scotland,port glasgow,5,4.5,126,none,NA,NA,NA,NA,NA,HH21 39/3,none,NA,NA,NA,"(19,50]",57.152592,163.83
+420,7605,july,1861,NA,NA,male,39,ireland,ireland,paisley,5,5,133,soldier,NA,read & write a little,NA,NA,NA,HH21 39/3,soldier,read,read & write a little,NA,"(19,50]",60.327736,165.1
+421,7606,july,1861,NA,NA,male,27,paisley,scotland,paisley,4,6.5,84,not able,NA,illiterate,NA,NA,NA,HH21 39/3,not able,illiterate,illiterate,NA,"(19,50]",38.101728,138.43
+422,7617,august,1861,NA,NA,male,20,grahamsto,scotland,paisley,5,3,112,labourer,NA,read & write a little,NA,NA,NA,HH21 39/3,labourer,read,read & write a little,NA,"(19,50]",50.802304,160.02
+423,7618,august,1861,NA,NA,male,46,sweden,overseas,quebec,5,7,160,seaman,NA,illiterate,NA,NA,NA,HH21 39/3,seaman,illiterate,illiterate,NA,"(19,50]",72.57472,170.18
+424,7619,august,1861,NA,NA,male,56,ireland,ireland,paisley,5,7,137,hawker,NA,read a little,NA,NA,NA,HH21 39/3,hawker,read,read a little,NA,"(50,Inf]",62.142103999999996,170.18
+425,7687,september,1861,NA,NA,male,35,johnston,scotland,johnston,5,7,147,mill worker,NA,read & write a little,NA,NA,NA,HH21 39/3,mill worker,read,read & write a little,NA,"(19,50]",66.678024,170.18
+426,7700,september,1861,NA,NA,male,17,kilmarnock,scotland,paisley,5,3,112,boot closer,NA,read & write a little,NA,NA,NA,HH21 39/3,boot closer,read,read & write a little,NA,"(14,19]",50.802304,160.02
+427,7781,november,1861,NA,NA,male,23,ireland,ireland,paisley,5,9,147,labourer,NA,read & write a little,NA,NA,NA,HH21 39/3,labourer,read,read & write a little,NA,"(19,50]",66.678024,175.26
+428,4392,december,1861,NA,NA,female,54,ireland,ireland,barrhead,5,2.5,120,hawker,NA,NA,NA,NA,NA,HH21 39/3,hawker,NA,NA,NA,"(50,Inf]",54.431039999999996,158.75
+429,7870,december,1861,NA,NA,male,24,campsie,scotland,barrhead,5,11.5,140,block print,NA,read & write well,NA,NA,NA,HH21 39/3,block printer,write,read & write well,NA,"(19,50]",63.50288,181.61
+430,4396,december,1861,NA,NA,female,35,ireland,ireland,paisley,4,11,119,prostitute,NA,NA,NA,NA,NA,HH21 39/3,prostitute,NA,NA,NA,"(19,50]",53.977448,149.86
+431,7981,february,1862,NA,NA,male,42,paisley,scotland,paisley,5,10,133,weaver,NA,read & write a little,NA,NA,NA,HH21 39/3,weaver,read,read & write a little,NA,"(19,50]",60.327736,177.8
+432,7982,february,1862,NA,NA,male,21,girvan,scotland,girvan,5,7,147,labourer,NA,read & write a little,NA,NA,NA,HH21 39/3,labourer,read,read & write a little,NA,"(19,50]",66.678024,170.18
+433,7990,february,1862,NA,NA,male,67,larg,scotland,paisley,5,7,126,mason,NA,read & write well,NA,NA,NA,HH21 39/3,mason,write,read & write well,NA,"(50,Inf]",57.152592,170.18
+434,7992,february,1862,NA,NA,male,19,campsie,scotland,barrhead,5,1.5,134,labourer,NA,read & write a little,NA,NA,NA,HH21 39/3,labourer,read,read & write a little,NA,"(14,19]",60.781328,156.21
+435,8074,april,1862,NA,NA,male,22,england,england,travelling,5,7,135,travling,NA,read & write well,NA,NA,NA,HH21 39/3,travling,write,read & write well,NA,"(19,50]",61.23492,170.18
+436,8081,april,1862,NA,NA,male,43,paisley,scotland,paisley,5,6,133,baker,NA,read & write a little,NA,NA,NA,HH21 39/3,baker,read,read & write a little,NA,"(19,50]",60.327736,167.64000000000001
+437,8176,june,1862,NA,NA,male,23,glasgow,scotland,glasgow,5,4.5,126,NA,NA,read & write a little,NA,NA,NA,HH21 39/4,NA,read,read & write a little,NA,"(19,50]",57.152592,163.83
+438,4548,june,1862,NA,NA,female,60,ireland,ireland,paisley,5,0,133,NA,NA,illiterate,NA,NA,NA,HH21 39/4,NA,illiterate,illiterate,NA,"(50,Inf]",60.327736,152.4
+439,4553,june,1862,NA,NA,female,25,dunkeld,scotland,bridge of weir,5,4,126,NA,NA,illiterate,NA,NA,NA,HH21 39/4,NA,illiterate,illiterate,NA,"(19,50]",57.152592,162.56
+440,4555,june,1862,NA,NA,female,30,ireland,ireland,greenock,4,11,126,NA,NA,read a little,NA,NA,NA,HH21 39/4,NA,read,read a little,NA,"(19,50]",57.152592,149.86
+441,4558,june,1862,NA,NA,female,32,ireland,ireland,paisley,5,3.5,140,NA,NA,read & write a little,NA,NA,NA,HH21 39/4,NA,read,read & write a little,NA,"(19,50]",63.50288,161.29000000000002
+442,8260,july,1862,NA,NA,male,36,glasgow,scotland,renfrew,5,7.5,123,NA,NA,read & write a little,NA,NA,NA,HH21 39/4,NA,read,read & write a little,NA,"(19,50]",55.791816,171.45000000000002
+443,4597,july,1862,NA,NA,female,22,paisley,scotland,paisley,5,8,140,NA,NA,read & write a little,NA,NA,NA,HH21 39/4,NA,read,read & write a little,NA,"(19,50]",63.50288,172.72
+444,8270,july,1862,NA,NA,male,18,edinburgh,scotland,airdrie,5,4.5,116,NA,NA,read & write a little,NA,NA,NA,HH21 39/4,NA,read,read & write a little,NA,"(14,19]",52.616672,163.83
+445,4603,july,1862,NA,NA,female,41,ireland,ireland,paisley,5,4,140,NA,NA,read well,NA,NA,NA,HH21 39/4,NA,read,read well,NA,"(19,50]",63.50288,162.56
+446,8272,july,1862,NA,NA,male,26,england,england,greenock,5,4.5,126,NA,NA,read a little,NA,NA,NA,HH21 39/4,NA,read,read a little,NA,"(19,50]",57.152592,163.83
+447,4646,september,1862,NA,NA,female,17,galloway,scotland,paisley,5,2,126,NA,NA,illiterate,NA,NA,NA,HH21 39/4,NA,illiterate,illiterate,NA,"(14,19]",57.152592,157.48000000000002
+448,8350,september,1862,NA,NA,male,79,ireland,ireland,paisley,5,3.5,128,NA,NA,illiterate,NA,NA,NA,HH21 39/4,NA,illiterate,illiterate,NA,"(50,Inf]",58.059776,161.29000000000002
+449,4648,september,1862,NA,NA,female,18,paisley,scotland,paisley,5,1,126,NA,NA,read a little,NA,NA,NA,HH21 39/4,NA,read,read a little,NA,"(14,19]",57.152592,154.94
+450,4686,october,1862,NA,NA,female,59,ireland,ireland,paisley,5,3,126,NA,NA,read & write a little,NA,NA,NA,HH21 39/4,NA,read,read & write a little,NA,"(50,Inf]",57.152592,160.02
+451,4687,november,1862,NA,NA,female,29,paisley,scotland,paisley,5,1,116,NA,NA,illiterate,NA,NA,NA,HH21 39/4,NA,illiterate,illiterate,NA,"(19,50]",52.616672,154.94
+452,8448,november,1862,NA,NA,male,13,renfrew,scotland,renfrew,5,0,84,NA,NA,illiterate,NA,NA,NA,HH21 39/4,NA,illiterate,illiterate,NA,"(0,14]",38.101728,152.4
+453,4690,november,1862,NA,NA,female,42,paisley,scotland,paisley,5,1.5,119,NA,NA,illiterate,NA,NA,NA,HH21 39/4,NA,illiterate,illiterate,NA,"(19,50]",53.977448,156.21
+454,8463,november,1862,NA,NA,male,24,paisley,scotland,paisley,5,8,154,NA,NA,read & write well,NA,NA,NA,HH21 39/4,NA,write,read & write well,NA,"(19,50]",69.853168,172.72
+455,8552,january,1863,NA,NA,male,53,paisley,scotland,glasgow,5,7.5,130,NA,NA,read & write a little,NA,NA,NA,HH21 39/4,NA,read,read & write a little,NA,"(50,Inf]",58.96696,171.45000000000002
+456,8554,january,1863,NA,NA,male,14,paisley,scotland,paisley,4,10,80,NA,NA,read & write a little,NA,NA,NA,HH21 39/4,NA,read,read & write a little,NA,"(0,14]",36.28736,147.32
+457,8641,february,1863,NA,NA,male,22,glasgow,scotland,glasgow,5,9,154,carter,NA,read & write a little,NA,NA,NA,HH21 39/4,carter,read,read & write a little,NA,"(19,50]",69.853168,175.26
+458,8644,february,1863,NA,NA,male,19,renfrew,scotland,glasgow,5,6.5,137,dyer,NA,read & write a little,NA,NA,NA,HH21 39/4,dyer,read,read & write a little,NA,"(14,19]",62.142103999999996,168.91
+459,4774,february,1863,NA,NA,female,33,paisley,scotland,paisley,5,2.5,133,prostitute,NA,read a little,NA,NA,NA,HH21 39/4,prostitute,read,read a little,NA,"(19,50]",60.327736,158.75
+460,4783,march,1863,NA,NA,female,40,ireland,ireland,paisley,5,1,130,house keepe,NA,read a little,NA,NA,NA,HH21 39/4,house keepe,read,read a little,NA,"(19,50]",58.96696,154.94
+461,8733,april,1863,NA,NA,male,30,ireland,ireland,greenock,5,5,140,labourer,NA,illiterate,NA,NA,NA,HH21 39/4,labourer,illiterate,illiterate,NA,"(19,50]",63.50288,165.1
+462,8737,april,1863,NA,NA,male,22,paisley,scotland,paisley,5,5.5,140,baker,NA,read & write a little,NA,NA,NA,HH21 39/4,baker,read,read & write a little,NA,"(19,50]",63.50288,166.37
+463,4825,april,1863,NA,NA,female,49,beath,scotland,NA,5,0,133,house keepe,NA,illiterate,NA,NA,NA,HH21 39/4,house keepe,illiterate,illiterate,NA,"(19,50]",60.327736,152.4
+464,4827,april,1863,NA,NA,female,40,barrhead,scotland,paisley,5,3,140,prostitute,NA,read & write well,NA,NA,NA,HH21 39/4,prostitute,write,read & write well,NA,"(19,50]",63.50288,160.02
+465,8749,april,1863,NA,NA,male,27,paisley,scotland,paisley,5,6.5,147,dyer,NA,read & write a little,NA,NA,NA,HH21 39/4,dyer,read,read & write a little,NA,"(19,50]",66.678024,168.91
+466,8844,june,1863,NA,NA,male,41,greenock,scotland,greenock,5,9,168,flesher,NA,read a little,NA,NA,NA,HH21 39/4,flesher,read,read a little,NA,"(19,50]",76.203456,175.26
+467,4904,june,1863,NA,NA,female,50,greenock,scotland,paisley,5,1.5,112,sewing,NA,read & write a little,NA,NA,NA,HH21 39/4,sewing,read,read & write a little,NA,"(19,50]",50.802304,156.21
+468,8939,july,1863,NA,NA,male,33,hurlet,scotland,paisley,5,7,144,miner,NA,read & write a little,NA,NA,NA,HH21 39/4,miner,read,read & write a little,NA,"(19,50]",65.317248,170.18
+469,5033,september,1863,NA,NA,female,32,campsie,scotland,paisley,5,1.5,126,house keepe,NA,read & write a little,NA,NA,NA,HH21 39/4,house keepe,read,read & write a little,NA,"(19,50]",57.152592,156.21
+470,5034,september,1863,NA,NA,female,29,ireland,ireland,crosslie,5,3,145,house keepe,NA,read a little,NA,NA,NA,HH21 39/4,house keepe,read,read a little,NA,"(19,50]",65.77083999999999,160.02
+471,5072,october,1863,NA,NA,female,25,paisley,scotland,paisley,4,8.5,111,out door,NA,illiterate,NA,NA,NA,HH21 39/4,out door,illiterate,illiterate,NA,"(19,50]",50.348712,143.51
+472,5074,october,1863,NA,NA,female,28,paisley,scotland,greenock,5,5,137,servant,NA,read & write a little,NA,NA,NA,HH21 39/4,servant,read,read & write a little,NA,"(19,50]",62.142103999999996,165.1
+473,9216,november,1863,NA,NA,male,24,ireland,ireland,toll cross,5,10,154,labourer,NA,illiterate,NA,NA,NA,HH21 39/4,labourer,illiterate,illiterate,NA,"(19,50]",69.853168,177.8
+474,5080,november,1863,NA,NA,female,24,ireland,ireland,paisley,5,1.5,132,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/4,prostitute,read,read & write a little,NA,"(19,50]",59.874144,156.21
+475,9233,november,1863,NA,NA,male,30,ireland,ireland,paisley,5,7.5,138,dealer,NA,read & write a little,NA,NA,NA,HH21 39/4,dealer,read,read & write a little,NA,"(19,50]",62.595696,171.45000000000002
+476,9322,december,1863,NA,NA,male,29,ireland,ireland,rothesay,5,4,149,gardener,NA,read & write a little,NA,NA,NA,HH21 39/4,gardener,read,read & write a little,NA,"(19,50]",67.585208,162.56
+477,9406,january,1864,NA,NA,male,25,paisley,scotland,paisley,5,3,136,weaver,NA,read a little,NA,NA,NA,HH21 39/4,weaver,read,read a little,NA,"(19,50]",61.688512,160.02
+478,9407,january,1864,NA,NA,male,28,ireland,ireland,gourock,5,3.5,134,labourer,NA,illiterate,NA,NA,NA,HH21 39/4,labourer,illiterate,illiterate,NA,"(19,50]",60.781328,161.29000000000002
+479,9422,january,1864,NA,NA,male,24,sweeden,overseas,at sea,5,9,164,seaman,NA,read & write a little,NA,NA,NA,HH21 39/4,seaman,read,read & write a little,NA,"(19,50]",74.389088,175.26
+480,9425,january,1864,NA,NA,male,19,norway,overseas,at sea,5,6,137,seaman,NA,read & write a little,NA,NA,NA,HH21 39/4,seaman,read,read & write a little,NA,"(14,19]",62.142103999999996,167.64000000000001
+481,9515,march,1864,NA,NA,male,23,glasgow,scotland,renfrew,5,6,193,flesher,NA,read & write well,NA,NA,NA,HH21 39/4,flesher,write,read & write well,NA,"(19,50]",87.543256,167.64000000000001
+482,9634,april,1864,NA,NA,male,21,ireland,ireland,greenock,5,5.5,123,shoemaker &,NA,read a little,NA,NA,NA,HH21 39/4,shoemaker &,read,read a little,NA,"(19,50]",55.791816,166.37
+483,5248,april,1864,NA,NA,female,25,belfast,ireland,greenock,5,4,140,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/4,prostitute,read,read & write a little,NA,"(19,50]",63.50288,162.56
+484,9643,may,1864,NA,NA,male,25,paisley,scotland,paisley,5,8,158,weaver,NA,read & write a little,NA,NA,NA,HH21 39/4,weaver,read,read & write a little,NA,"(19,50]",71.667536,172.72
+485,9644,may,1864,NA,NA,male,40,ireland,ireland,paisley,5,3,123,labourer,NA,read & write a little,NA,NA,NA,HH21 39/4,labourer,read,read & write a little,NA,"(19,50]",55.791816,160.02
+486,9650,may,1864,NA,NA,male,25,ayrshire,scotland,paisley,5,9.5,160,dyer,NA,read & write a little,NA,NA,NA,HH21 39/4,dyer,read,read & write a little,NA,"(19,50]",72.57472,176.53
+487,9739,june,1864,NA,NA,male,18,ireland,ireland,paisley,5,4.5,132,iron drawer,NA,read & write a little,NA,NA,NA,HH21 39/4,iron drawer,read,read & write a little,NA,"(14,19]",59.874144,163.83
+488,9744,june,1864,NA,NA,male,20,ireland,ireland,renfrew,5,9.5,161,labourer,NA,read & write a little,NA,NA,NA,HH21 39/4,labourer,read,read & write a little,NA,"(19,50]",73.028312,176.53
+489,9747,june,1864,NA,NA,male,35,greenock,scotland,greenock,5,10,184,carpenter,NA,read a little,NA,NA,NA,HH21 39/4,carpenter,read,read a little,NA,"(19,50]",83.460928,177.8
+490,5385,august,1864,NA,NA,female,32,glasgow,scotland,paisley,5,2,110,stay maker,NA,read a little,NA,NA,NA,HH21 39/4,stay maker,read,read a little,NA,"(19,50]",49.89512,157.48000000000002
+491,5394,september,1864,NA,NA,female,33,paisley,scotland,paisley,4,10.5,112,prostitute,NA,read a little,NA,NA,NA,HH21 39/4,prostitute,read,read a little,NA,"(19,50]",50.802304,148.59
+492,9925,september,1864,NA,NA,male,22,strathaven,scotland,paisley,5,8.5,140,tinsmith,NA,read & write a little,NA,NA,NA,HH21 39/4,tinsmith,read,read & write a little,NA,"(19,50]",63.50288,173.99
+493,5397,september,1864,NA,NA,female,89,belfast,ireland,paisley,4,9,98,none,NA,read a little,NA,NA,NA,HH21 39/4,none,read,read a little,NA,"(50,Inf]",44.452016,144.78
+494,9928,september,1864,NA,NA,male,42,glasgow,scotland,pollockshaws,5,6,137,dealer,NA,read a little,NA,NA,NA,HH21 39/4,dealer,read,read a little,NA,"(19,50]",62.142103999999996,167.64000000000001
+495,5429,october,1864,NA,NA,female,36,sky,scotland,greenock,5,2,144,married,NA,illiterate,NA,NA,NA,HH21 39/4,married,illiterate,illiterate,NA,"(19,50]",65.317248,157.48000000000002
+496,5431,october,1864,NA,NA,female,20,port glasgow,scotland,greenock,5,2,147,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/4,prostitute,read,read & write a little,NA,"(19,50]",66.678024,157.48000000000002
+497,5432,october,1864,NA,NA,female,18,greenock,scotland,greenock,4,11,154,prostitute,NA,read a little,NA,NA,NA,HH21 39/4,prostitute,read,read a little,NA,"(14,19]",69.853168,149.86
+498,10010,october,1864,NA,NA,male,16,kirkintilloch,scotland,greenock,5,1,137,seaman,NA,read a little,NA,NA,NA,HH21 39/4,seaman,read,read a little,NA,"(14,19]",62.142103999999996,154.94
+499,5441,october,1864,NA,NA,female,43,ireland,ireland,paisley,5,4,138,dresser,NA,read & write a little,NA,NA,NA,HH21 39/4,dresser,read,read & write a little,NA,"(19,50]",62.595696,162.56
+500,10103,november,1864,NA,NA,male,24,ireland,ireland,greenock,5,5,134,labourer,NA,read & write a little,NA,NA,NA,HH21 39/4,labourer,read,read & write a little,NA,"(19,50]",60.781328,165.1
+501,10115,november,1864,NA,NA,male,32,belfast,ireland,johnston,5,8.5,138,engineer,NA,read & write well,NA,NA,NA,HH21 39/4,engineer,write,read & write well,NA,"(19,50]",62.595696,173.99
+502,10205,january,1865,NA,NA,male,20,port glasgow,scotland,port glasgow,5,8.5,126,labourer,NA,read a little,NA,NA,NA,HH21 39/4,labourer,read,read a little,NA,"(19,50]",57.152592,173.99
+503,5517,january,1865,NA,NA,female,60,ireland,ireland,greenock,5,2,123,married,NA,read a little,NA,NA,NA,HH21 39/4,married,read,read a little,NA,"(50,Inf]",55.791816,157.48000000000002
+504,5518,january,1865,NA,NA,female,29,aberdeen,scotland,greenock,5,1,132,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/4,prostitute,read,read & write a little,NA,"(19,50]",59.874144,154.94
+505,5551,february,1865,NA,NA,female,36,paisley,scotland,paisley,5,1.5,119,married,NA,read & write a little,NA,NA,NA,HH21 39/4,married,read,read & write a little,NA,"(19,50]",53.977448,156.21
+506,5555,march,1865,NA,NA,female,12,berwick,scotland,paisley,4,10.5,90,none,NA,illiterate,NA,NA,NA,HH21 39/4,none,illiterate,illiterate,NA,"(0,14]",40.82328,148.59
+507,10386,april,1865,NA,NA,male,29,glasgow,scotland,glasgow,5,10.5,182,painter,NA,read & write a little,NA,NA,NA,HH21 39/4,painter,read,read & write a little,NA,"(19,50]",82.553744,179.07
+508,5611,april,1865,NA,NA,female,43,anderston,scotland,annisland,NA,NA,134,house keepe,NA,read & write a little,NA,NA,NA,HH21 39/4,house keepe,read,read & write a little,NA,"(19,50]",60.781328,NA
+509,5612,april,1865,NA,NA,female,30,ireland,ireland,houston,5,2,116,house keepe,NA,read a little,NA,NA,NA,HH21 39/4,house keepe,read,read a little,NA,"(19,50]",52.616672,157.48000000000002
+510,5614,april,1865,NA,NA,female,20,new castle,england,paisley,5,1.5,144,prostitute,NA,read a little,NA,NA,NA,HH21 39/4,prostitute,read,read a little,NA,"(19,50]",65.317248,156.21
+511,10402,april,1865,NA,NA,male,42,old byres,england,paisley,6,0,180,carter,NA,read & write a little,NA,NA,NA,HH21 39/4,carter,read,read & write a little,NA,"(19,50]",81.64656,182.88
+512,10475,june,1865,NA,NA,male,29,ireland,ireland,elderslie,5,10,147,labourer,NA,illiterate,NA,NA,NA,HH21 39/5,labourer,illiterate,illiterate,NA,"(19,50]",66.678024,177.8
+513,10566,july,1865,NA,NA,male,46,irvine,scotland,greenock,5,8.5,141,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",63.956472,173.99
+514,10568,july,1865,NA,NA,male,18,paisley,scotland,paisley,5,0,102,baker,NA,read & write a little,NA,NA,NA,HH21 39/5,baker,read,read & write a little,NA,"(14,19]",46.266384,152.4
+515,5719,july,1865,NA,NA,female,60,ireland,ireland,paisley,4,11,105,married,NA,illiterate,NA,NA,NA,HH21 39/5,married,illiterate,illiterate,NA,"(50,Inf]",47.627159999999996,149.86
+516,10663,august,1865,NA,NA,male,31,ireland,ireland,paisley,5,7,144,labourer,NA,illiterate,NA,NA,NA,HH21 39/5,labourer,illiterate,illiterate,NA,"(19,50]",65.317248,170.18
+517,10668,august,1865,NA,NA,male,41,ayr,scotland,greenock,5,5,137,shoe maker,NA,read & write a little,NA,NA,NA,HH21 39/5,shoe maker,read,read & write a little,NA,"(19,50]",62.142103999999996,165.1
+518,10671,august,1865,NA,NA,male,13,paisley,scotland,paisley,4,5,67,shoe maker,NA,illiterate,NA,NA,NA,HH21 39/5,shoe maker,illiterate,illiterate,NA,"(0,14]",30.390664,134.62
+519,5754,august,1865,NA,NA,female,26,ireland,ireland,port glasgow,5,2,132,broker,NA,read & write a little,NA,NA,NA,HH21 39/5,broker,read,read & write a little,NA,"(19,50]",59.874144,157.48000000000002
+520,10751,october,1865,NA,NA,male,21,rothesay,scotland,rothesay,5,5,138,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",62.595696,165.1
+521,5809,october,1865,NA,NA,female,22,greenock,scotland,greenock,5,1,131,prostitute,NA,illiterate,NA,NA,NA,HH21 39/5,prostitute,illiterate,illiterate,NA,"(19,50]",59.420552,154.94
+522,5818,october,1865,NA,NA,female,41,greenock,scotland,greenock,5,1,141,prostitute,NA,illiterate,NA,NA,NA,HH21 39/5,prostitute,illiterate,illiterate,NA,"(19,50]",63.956472,154.94
+523,10832,november,1865,NA,NA,male,20,dumfries,scotland,paisley,5,10,153,labourer,NA,read a little,NA,NA,NA,HH21 39/5,labourer,read,read a little,NA,"(19,50]",69.399576,177.8
+524,10841,november,1865,NA,NA,male,28,ireland,ireland,greenock,5,11,159,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",72.121128,180.34
+525,10843,november,1865,NA,NA,male,42,sandyford,scotland,paisley,5,9,179,black smith,NA,read & write a little,NA,NA,NA,HH21 39/5,black smith,read,read & write a little,NA,"(19,50]",81.192968,175.26
+526,5868,december,1865,NA,NA,female,27,glasgow,scotland,greenock,5,2.5,157,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/5,prostitute,read,read & write a little,NA,"(19,50]",71.213944,158.75
+527,5869,december,1865,NA,NA,female,50,ireland,ireland,paisley,4,10,105,hawker,NA,illiterate,NA,NA,NA,HH21 39/5,hawker,illiterate,illiterate,NA,"(19,50]",47.627159999999996,147.32
+528,10851,december,1865,NA,NA,male,36,ireland,ireland,jachall,5,6.5,162,NA,NA,read & write a little,NA,NA,NA,HH21 39/5,NA,read,read & write a little,NA,"(19,50]",73.481904,168.91
+529,10922,january,1866,NA,NA,male,25,liverpool,england,at sea,5,2,125,seaman,NA,read & write a little,NA,NA,NA,HH21 39/5,seaman,read,read & write a little,NA,"(19,50]",56.699,157.48000000000002
+530,10931,january,1866,NA,NA,male,26,greenock,scotland,lion,5,8.5,157,seaman,NA,read & write a little,NA,NA,NA,HH21 39/5,seaman,read,read & write a little,NA,"(19,50]",71.213944,173.99
+531,5970,february,1866,NA,NA,female,15,paisley,scotland,greenock,5,0,121,mill worker,NA,read a little,NA,NA,NA,HH21 39/5,mill worker,read,read a little,NA,"(14,19]",54.884631999999996,152.4
+532,5983,march,1866,NA,NA,female,45,ireland,ireland,howood,5,4.5,121,out door,NA,read a little,NA,NA,NA,HH21 39/5,out door,read,read a little,NA,"(19,50]",54.884631999999996,163.83
+533,5986,march,1866,NA,NA,female,26,paisley,scotland,greenock,5,5,154,dealer,NA,read a little,NA,NA,NA,HH21 39/5,dealer,read,read a little,NA,"(19,50]",69.853168,165.1
+534,11079,april,1866,NA,NA,male,26,chatham,england,lion,5,7,160,marine,NA,read & write a little,NA,NA,NA,HH21 39/5,marine,read,read & write a little,NA,"(19,50]",72.57472,170.18
+535,11083,april,1866,NA,NA,male,19,kilwinning,scotland,lochwinnoch,5,9,175,surface min,NA,read & write a little,NA,NA,NA,HH21 39/5,surface min,read,read & write a little,NA,"(14,19]",79.3786,175.26
+536,11084,april,1866,NA,NA,male,33,johnston,scotland,johnston,5,4.5,136,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",61.688512,163.83
+537,11154,may,1866,NA,NA,male,41,ireland,ireland,nitshill,5,8,147,publican,NA,read & write a little,NA,NA,NA,HH21 39/5,publican,read,read & write a little,NA,"(19,50]",66.678024,172.72
+538,11156,may,1866,NA,NA,male,20,tarbert,scotland,greenock,5,1,126,fisherman,NA,illiterate,NA,NA,NA,HH21 39/5,fisherman,illiterate,illiterate,NA,"(19,50]",57.152592,154.94
+539,6159,july,1866,NA,NA,female,44,ireland,ireland,glasgow,5,2,116,vagrant,NA,read & write a little,NA,NA,NA,HH21 39/5,vagrant,read,read & write a little,NA,"(19,50]",52.616672,157.48000000000002
+540,6218,august,1866,NA,NA,female,42,paisley,scotland,paisley,4,11,102,sewer,NA,read & write a little,NA,NA,NA,HH21 39/5,sewer,read,read & write a little,NA,"(19,50]",46.266384,149.86
+541,11314,august,1866,NA,NA,male,37,easdeal,scotland,greenock,5,7,133,carpenter,NA,read & write a little,NA,NA,NA,HH21 39/5,carpenter,read,read & write a little,NA,"(19,50]",60.327736,170.18
+542,6264,september,1866,NA,NA,female,29,greenock,scotland,greenock,5,3.5,146,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/5,prostitute,read,read & write a little,NA,"(19,50]",66.224432,161.29000000000002
+543,6266,september,1866,NA,NA,female,36,ireland,ireland,greenock,5,1,116,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",52.616672,154.94
+544,11499,november,1866,NA,NA,male,25,annan,scotland,paisley,5,6,135,soldier,NA,read a little,NA,NA,NA,HH21 39/5,soldier,read,read a little,NA,"(19,50]",61.23492,167.64000000000001
+545,6328,november,1866,NA,NA,female,21,ireland,ireland,greenock,4,8,126,prostitute,NA,illiterate,NA,NA,NA,HH21 39/5,prostitute,illiterate,illiterate,NA,"(19,50]",57.152592,142.24
+546,11575,december,1866,NA,NA,male,24,ireland,ireland,kilbarchan,5,10,166,labourer,NA,read a little,NA,NA,NA,HH21 39/5,labourer,read,read a little,NA,"(19,50]",75.296272,177.8
+547,11579,december,1866,NA,NA,male,20,ireland,ireland,greenock,5,8,173,carpenter,NA,read & write a little,NA,NA,NA,HH21 39/5,carpenter,read,read & write a little,NA,"(19,50]",78.471416,172.72
+548,11583,december,1866,NA,NA,male,21,greenock,scotland,greenock,5,5.5,142,sailor,NA,read & write a little,NA,NA,NA,HH21 39/5,sailor,read,read & write a little,NA,"(19,50]",64.410064,166.37
+549,6386,january,1867,NA,NA,female,27,ireland,ireland,paisley,5,2,121,house keepe,NA,read a little,NA,NA,NA,HH21 39/5,house keepe,read,read a little,NA,"(19,50]",54.884631999999996,157.48000000000002
+550,6429,february,1867,NA,NA,female,30,ireland,ireland,renfrew,5,1.5,112,house keepe,NA,read a little,NA,NA,NA,HH21 39/5,house keepe,read,read a little,NA,"(19,50]",50.802304,156.21
+551,6438,february,1867,NA,NA,female,45,paisley,scotland,paisley,5,0,114,sweep,NA,read a little,NA,NA,NA,HH21 39/5,sweep,read,read a little,NA,"(19,50]",51.709488,152.4
+552,6479,april,1867,NA,NA,female,45,ireland,ireland,greenock,5,3,109,servant,NA,illiterate,NA,NA,NA,HH21 39/5,servant,illiterate,illiterate,NA,"(19,50]",49.441528,160.02
+553,6484,april,1867,NA,NA,female,26,greenock,scotland,greenock,5,3,148,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/5,prostitute,read,read & write a little,NA,"(19,50]",67.131616,160.02
+554,11768,april,1867,NA,NA,male,25,barrhead,scotland,paisley,5,6,145,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",65.77083999999999,167.64000000000001
+555,6529,may,1867,NA,NA,female,22,ireland,ireland,port glasgow,5,1,126,prostitute,NA,illiterate,NA,NA,NA,HH21 39/5,prostitute,illiterate,illiterate,NA,"(19,50]",57.152592,154.94
+556,11856,may,1867,NA,NA,male,23,montrose,scotland,at sea,5,5,135,seaman,NA,read a little,NA,NA,NA,HH21 39/5,seaman,read,read a little,NA,"(19,50]",61.23492,165.1
+557,6582,july,1867,NA,NA,female,18,glasgow,scotland,glasgow,4,10,130,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(14,19]",58.96696,147.32
+558,11936,july,1867,NA,NA,male,31,paisley,scotland,paisley,5,7.5,140,cab driver,NA,read a little,NA,NA,NA,HH21 39/5,cab driver,read,read a little,NA,"(19,50]",63.50288,171.45000000000002
+559,11938,july,1867,NA,NA,male,34,rutherglen,scotland,balaclava,5,6.5,149,miner,NA,read & write a little,NA,NA,NA,HH21 39/5,miner,read,read & write a little,NA,"(19,50]",67.585208,168.91
+560,11943,july,1867,NA,NA,male,18,glasgow,scotland,glasgow,5,4.5,136,moulder,NA,read & write a little,NA,NA,NA,HH21 39/5,moulder,read,read & write a little,NA,"(14,19]",61.688512,163.83
+561,6631,august,1867,NA,NA,female,21,ireland,ireland,glasgow,5,3,119,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",53.977448,160.02
+562,6638,august,1867,NA,NA,female,36,belfast,ireland,paisley,5,3,107,house keepe,NA,illiterate,NA,NA,NA,HH21 39/5,house keepe,illiterate,illiterate,NA,"(19,50]",48.534344,160.02
+563,12037,august,1867,NA,NA,male,35,paisley,scotland,paisley,5,7,156,baker,NA,read & write a little,NA,NA,NA,HH21 39/5,baker,read,read & write a little,NA,"(19,50]",70.760352,170.18
+564,12110,october,1867,NA,NA,male,32,ireland,ireland,bishopton,5,5.5,152,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",68.945984,166.37
+565,12126,october,1867,NA,NA,male,25,barrhead,scotland,barrhead,5,5,132,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",59.874144,165.1
+566,6722,october,1867,NA,NA,female,40,glasgow,scotland,paisley,5,5.5,145,cap man,NA,read a little,NA,NA,NA,HH21 39/5,cap man,read,read a little,NA,"(19,50]",65.77083999999999,166.37
+567,12127,october,1867,NA,NA,male,45,glasgow,scotland,paisley,5,8.5,141,shoe maker,NA,read a little,NA,NA,NA,HH21 39/5,shoe maker,read,read a little,NA,"(19,50]",63.956472,173.99
+568,12132,october,1867,NA,NA,male,18,ireland,ireland,greenock,5,10,148,boatyard,NA,read a little,NA,NA,NA,HH21 39/5,boatyard,read,read a little,NA,"(14,19]",67.131616,177.8
+569,12226,december,1867,NA,NA,male,45,england,england,kilbarchan,5,4.5,158,labourer,NA,read a little,NA,NA,NA,HH21 39/5,labourer,read,read a little,NA,"(19,50]",71.667536,163.83
+570,12228,december,1867,NA,NA,male,22,campsie,scotland,glasgow,6,1,165,miner,NA,read & write a little,NA,NA,NA,HH21 39/5,miner,read,read & write a little,NA,"(19,50]",74.84268,185.42
+571,6774,december,1867,NA,NA,female,NA,dumfries,scotland,hawker,5,0.5,120,hawker,NA,read a little,NA,NA,NA,HH21 39/5,hawker,read,read a little,NA,NA,54.431039999999996,153.67000000000002
+572,12233,december,1867,NA,NA,male,47,ireland,ireland,glasgow,5,4,128,carter,NA,read & write a little,NA,NA,NA,HH21 39/5,carter,read,read & write a little,NA,"(19,50]",58.059776,162.56
+573,6843,january,1868,NA,NA,female,28,greenock,scotland,greenock,5,0,102,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",46.266384,152.4
+574,6846,january,1868,NA,NA,female,18,kilbwonie,scotland,greenock,4,11,144,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(14,19]",65.317248,149.86
+575,6882,march,1868,NA,NA,female,39,greenock,scotland,greenock,4,10.5,117,dealer,NA,read & write a little,NA,NA,NA,HH21 39/5,dealer,read,read & write a little,NA,"(19,50]",53.070264,148.59
+576,12377,march,1868,NA,NA,male,60,ireland,ireland,paisley,5,4.5,120,cutler,NA,read & write a little,NA,NA,NA,HH21 39/5,cutler,read,read & write a little,NA,"(50,Inf]",54.431039999999996,163.83
+577,12453,april,1868,NA,NA,male,12,greenock,scotland,paisley,4,4.5,77,tobacco,NA,read a little,NA,NA,NA,HH21 39/5,tobacco,read,read a little,NA,"(0,14]",34.926584,133.35
+578,6924,april,1868,NA,NA,female,24,greenock,scotland,barrhead,5,2.5,134,mill,NA,read a little,NA,NA,NA,HH21 39/5,mill,read,read a little,NA,"(19,50]",60.781328,158.75
+579,12457,april,1868,NA,NA,male,28,kilbride,scotland,kilbarchan,5,4.5,158,hawker,NA,read & write a little,NA,NA,NA,HH21 39/5,hawker,read,read & write a little,NA,"(19,50]",71.667536,163.83
+580,12521,may,1868,NA,NA,male,26,ireland,ireland,lochwinnoch,5,11,166,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",75.296272,180.34
+581,12530,may,1868,NA,NA,male,16,ireland,ireland,greenock,5,2,110,hammerman,NA,read & write a little,NA,NA,NA,HH21 39/5,hammerman,read,read & write a little,NA,"(14,19]",49.89512,157.48000000000002
+582,12598,june,1868,NA,NA,male,27,hartford,england,lion,5,6.75,162,marine,NA,read a little,NA,NA,NA,HH21 39/5,marine,read,read a little,NA,"(19,50]",73.481904,169.54500000000002
+583,12613,july,1868,NA,NA,male,47,ireland,ireland,renfrew,5,7.5,143,labourer,NA,read a little,NA,NA,NA,HH21 39/5,labourer,read,read a little,NA,"(19,50]",64.863656,171.45000000000002
+584,12700,july,1868,NA,NA,male,35,ayr,scotland,renfrew,5,8.5,133,store keepe,NA,read & write well,NA,NA,NA,HH21 39/5,store keepe,write,read & write well,NA,"(19,50]",60.327736,173.99
+585,12705,july,1868,NA,NA,male,19,ireland,ireland,glasgow,5,4,140,shop ?,NA,read & write a little,NA,NA,NA,HH21 39/5,shop ?,read,read & write a little,NA,"(14,19]",63.50288,162.56
+586,7139,september,1868,NA,NA,female,27,ireland,ireland,greenock,5,2,163,house keepe,NA,illiterate,NA,NA,NA,HH21 39/5,house keepe,illiterate,illiterate,NA,"(19,50]",73.935496,157.48000000000002
+587,12797,september,1868,NA,NA,male,50,ireland,ireland,johnston,5,6,142,labourer,NA,illiterate,NA,NA,NA,HH21 39/5,labourer,illiterate,illiterate,NA,"(19,50]",64.410064,167.64000000000001
+588,12862,october,1868,NA,NA,male,45,paisley,scotland,paisley,4,11,116,card ?,NA,illiterate,NA,NA,NA,HH21 39/5,card ?,illiterate,illiterate,NA,"(19,50]",52.616672,149.86
+589,12865,october,1868,NA,NA,male,34,lanark,scotland,paisley,5,2.25,107,groom,NA,read & write a little,NA,NA,NA,HH21 39/5,groom,read,read & write a little,NA,"(19,50]",48.534344,158.115
+590,12938,november,1868,NA,NA,male,44,ireland,ireland,paisley,5,6,143,shoe maker,NA,read & write a little,NA,NA,NA,HH21 39/5,shoe maker,read,read & write a little,NA,"(19,50]",64.863656,167.64000000000001
+591,12948,november,1868,NA,NA,male,35,elderslie,scotland,thorn,5,10,170,miner,NA,read & write a little,NA,NA,NA,HH21 39/5,miner,read,read & write a little,NA,"(19,50]",77.11064,177.8
+592,12949,november,1868,NA,NA,male,28,greenock,scotland,paisley,5,7.75,135,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",61.23492,172.085
+593,7256,december,1868,NA,NA,female,25,ireland,ireland,paisley,5,2,130,house keepe,NA,illiterate,NA,NA,NA,HH21 39/5,house keepe,illiterate,illiterate,NA,"(19,50]",58.96696,157.48000000000002
+594,7258,december,1868,NA,NA,female,19,port glasgow,scotland,greenock,NA,NA,116,prostitute,NA,illiterate,NA,NA,NA,HH21 39/5,prostitute,illiterate,illiterate,NA,"(14,19]",52.616672,NA
+595,7365,march,1869,NA,NA,female,31,greenock,scotland,greenock,5,1.5,119,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",53.977448,156.21
+596,13132,march,1869,NA,NA,male,46,thornhill,scotland,cathcart,5,7,135,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",61.23492,170.18
+597,7367,march,1869,NA,NA,female,42,paisley,scotland,paisley,5,3,112,house keepe,NA,read & write a little,NA,NA,NA,HH21 39/5,house keepe,read,read & write a little,NA,"(19,50]",50.802304,160.02
+598,7427,may,1869,NA,NA,female,29,greenock,scotland,greenock,5,3,140,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",63.50288,160.02
+599,7480,june,1869,NA,NA,female,25,johnston,scotland,greenock,4,11.5,134,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",60.781328,151.13
+600,7481,june,1869,NA,NA,female,54,port glasgow,scotland,port glasgow,5,4.5,126,none,NA,read a little,NA,NA,NA,HH21 39/5,none,read,read a little,NA,"(50,Inf]",57.152592,163.83
+601,7536,july,1869,NA,NA,female,37,paisley,scotland,paisley,5,4,151,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",68.492392,162.56
+602,7538,july,1869,NA,NA,female,27,greenock,scotland,greenock,4,8,102,house keepe,NA,read & write a little,NA,NA,NA,HH21 39/5,house keepe,read,read & write a little,NA,"(19,50]",46.266384,142.24
+603,7541,july,1869,NA,NA,female,28,glasgow,scotland,paisley,5,2.5,118,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",53.523856,158.75
+604,7574,august,1869,NA,NA,female,35,port glasgow,scotland,greenock,5,0.5,124,dealer,NA,read a little,NA,NA,NA,HH21 39/5,dealer,read,read a little,NA,"(19,50]",56.245408,153.67000000000002
+605,7579,august,1869,NA,NA,female,40,glasgow,scotland,glasgow,5,3.5,135,house keepe,NA,read & write a little,NA,NA,NA,HH21 39/5,house keepe,read,read & write a little,NA,"(19,50]",61.23492,161.29000000000002
+606,13513,september,1869,NA,NA,male,67,kilsyth,scotland,greenock,5,9,149,sawyer,NA,read & write a little,NA,NA,NA,HH21 39/5,sawyer,read,read & write a little,NA,"(50,Inf]",67.585208,175.26
+607,7624,october,1869,NA,NA,female,35,ireland,ireland,neilston,5,3,127,house keepe,NA,read & write a little,NA,NA,NA,HH21 39/5,house keepe,read,read & write a little,NA,"(19,50]",57.606184,160.02
+608,13586,october,1869,NA,NA,male,40,ireland,ireland,greenock,5,4,124,seaman,NA,read & write a little,NA,NA,NA,HH21 39/5,seaman,read,read & write a little,NA,"(19,50]",56.245408,162.56
+609,13587,october,1869,NA,NA,male,37,paisley,scotland,paisley,5,7,144,ham curer,NA,read & write a little,NA,NA,NA,HH21 39/5,ham curer,read,read & write a little,NA,"(19,50]",65.317248,170.18
+610,13671,november,1869,NA,NA,male,20,edinburgh,scotland,brig prince,5,3.5,152,seaman,NA,read & write a little,NA,NA,NA,HH21 39/5,seaman,read,read & write a little,NA,"(19,50]",68.945984,161.29000000000002
+611,13672,november,1869,NA,NA,male,28,ayr,scotland,paisley,5,10,170,boiler make,NA,read a little,NA,NA,NA,HH21 39/5,boiler make,read,read a little,NA,"(19,50]",77.11064,177.8
+612,13679,november,1869,NA,NA,male,28,ireland,ireland,eaglesham,5,6,138,labourer,NA,read a little,NA,NA,NA,HH21 39/5,labourer,read,read a little,NA,"(19,50]",62.595696,167.64000000000001
+613,7683,november,1869,NA,NA,female,15,dalry,scotland,paisley,4,6,78,hawker,NA,illiterate,NA,NA,NA,HH21 39/5,hawker,illiterate,illiterate,NA,"(14,19]",35.380176,137.16
+614,13686,november,1869,NA,NA,male,25,isle of mull,scotland,greenock,5,6.5,154,farm servan,NA,illiterate,NA,NA,NA,HH21 39/5,farm servan,illiterate,illiterate,NA,"(19,50]",69.853168,168.91
+615,13790,january,1870,NA,NA,male,18,glasgow,scotland,glasgow,5,8,146,thief carte,NA,illiterate,NA,NA,NA,HH21 39/5,thief carte,illiterate,illiterate,NA,"(14,19]",66.224432,172.72
+616,13807,january,1870,NA,NA,male,32,ireland,ireland,inkerman,5,7.25,159,miner,NA,illiterate,NA,NA,NA,HH21 39/5,miner,illiterate,illiterate,NA,"(19,50]",72.121128,170.815
+617,13809,january,1870,NA,NA,male,33,ireland,ireland,paisley,6,1,161,miner,NA,illiterate,NA,NA,NA,HH21 39/5,miner,illiterate,illiterate,NA,"(19,50]",73.028312,185.42
+618,13889,march,1870,NA,NA,male,50,upchurch,england,dumbarton,5,5,119,printer,NA,read & write a little,NA,NA,NA,HH21 39/5,printer,read,read & write a little,NA,"(19,50]",53.977448,165.1
+619,13890,march,1870,NA,NA,male,48,dumfries,scotland,paisley,5,1.5,106,shoe maker,NA,read & write a little,NA,NA,NA,HH21 39/5,shoe maker,read,read & write a little,NA,"(19,50]",48.080752,156.21
+620,7794,march,1870,NA,NA,female,20,ireland,ireland,paisley,5,1,119,bleacher,NA,illiterate,NA,NA,NA,HH21 39/5,bleacher,illiterate,illiterate,NA,"(19,50]",53.977448,154.94
+621,13961,may,1870,NA,NA,male,29,paisley,scotland,paisley,5,6.5,130,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",58.96696,168.91
+622,13969,may,1870,NA,NA,male,22,ireland,ireland,coatbridge,5,5,137,miner,NA,read a little,NA,NA,NA,HH21 39/5,miner,read,read a little,NA,"(19,50]",62.142103999999996,165.1
+623,13975,may,1870,NA,NA,male,48,carlisle,england,glasgow,5,6.5,146,tailor,NA,read & write a little,NA,NA,NA,HH21 39/5,tailor,read,read & write a little,NA,"(19,50]",66.224432,168.91
+624,13980,may,1870,NA,NA,male,29,dundee,scotland,paisley,6,1,156,carpenter,NA,read & write a little,NA,NA,NA,HH21 39/5,carpenter,read,read & write a little,NA,"(19,50]",70.760352,185.42
+625,7887,july,1870,NA,NA,female,70,glasgow,scotland,hurlet,5,3,126,sewing,NA,read & write a little,NA,NA,NA,HH21 39/5,sewing,read,read & write a little,NA,"(50,Inf]",57.152592,160.02
+626,14070,july,1870,NA,NA,male,21,elenfield,ireland,paisley,5,6.5,140,cabman,NA,read & write a little,NA,NA,NA,HH21 39/5,cabman,read,read & write a little,NA,"(19,50]",63.50288,168.91
+627,14072,july,1870,NA,NA,male,29,barrhead,scotland,paisley,4,5.5,135,miner,NA,read a little,NA,NA,NA,HH21 39/5,miner,read,read a little,NA,"(19,50]",61.23492,135.89000000000001
+628,14166,september,1870,NA,NA,male,15,cumbernauld,scotland,halfwayhouse,5,2,116,miner,NA,read & write a little,NA,NA,NA,HH21 39/5,miner,read,read & write a little,NA,"(14,19]",52.616672,157.48000000000002
+629,7973,november,1870,NA,NA,female,23,ayr,scotland,paisley,5,1,108,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",48.987936,154.94
+630,14355,january,1871,NA,NA,male,27,paisley,scotland,paisley,5,0,119,weaver,NA,illiterate,NA,NA,NA,HH21 39/5,weaver,illiterate,illiterate,NA,"(19,50]",53.977448,152.4
+631,14361,february,1871,NA,NA,male,27,paisley,scotland,paisley,4,11,119,ticket writ,NA,read & write well,NA,NA,NA,HH21 39/5,ticket writ,write,read & write well,NA,"(19,50]",53.977448,149.86
+632,8022,february,1871,NA,NA,female,20,wishaw,scotland,paisley,5,1,118,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",53.523856,154.94
+633,14437,may,1871,NA,NA,male,16,portsmouth,england,paisley,5,4.5,126,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(14,19]",57.152592,163.83
+634,14444,may,1871,NA,NA,male,39,greenock,scotland,greenock,5,0.5,131,seaman,NA,read & write a little,NA,NA,NA,HH21 39/5,seaman,read,read & write a little,NA,"(19,50]",59.420552,153.67000000000002
+635,14446,may,1871,NA,NA,male,27,beith,scotland,glasgow,5,6.5,147,thief,NA,read & write well,NA,NA,NA,HH21 39/5,thief,write,read & write well,NA,"(19,50]",66.678024,168.91
+636,8062,may,1871,NA,NA,female,56,glasgow,scotland,greenock,5,0,112,hawker,NA,read a little,NA,NA,NA,HH21 39/5,hawker,read,read a little,NA,"(50,Inf]",50.802304,152.4
+637,14452,may,1871,NA,NA,male,45,paisley,scotland,paisley,5,3.5,132,black smith,NA,read & write a little,NA,NA,NA,HH21 39/5,black smith,read,read & write a little,NA,"(19,50]",59.874144,161.29000000000002
+638,8064,may,1871,NA,NA,female,32,england,england,greenock,5,2.5,132,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",59.874144,158.75
+639,14463,may,1871,NA,NA,male,41,renfrew,scotland,renfrew,5,9.5,147,iron dresse,NA,read a little,NA,NA,NA,HH21 39/5,iron dresse,read,read a little,NA,"(19,50]",66.678024,176.53
+640,8090,july,1871,NA,NA,female,46,ireland,ireland,barrhead,5,2,118,house keepe,NA,read a little,NA,NA,NA,HH21 39/5,house keepe,read,read a little,NA,"(19,50]",53.523856,157.48000000000002
+641,14557,july,1871,NA,NA,male,21,paisley,scotland,paisley,5,10,137,mill,NA,read a little,NA,NA,NA,HH21 39/5,mill,read,read a little,NA,"(19,50]",62.142103999999996,177.8
+642,14565,july,1871,NA,NA,male,23,paisley,scotland,paisley,6,1,172,boatman,NA,read a little,NA,NA,NA,HH21 39/5,boatman,read,read a little,NA,"(19,50]",78.017824,185.42
+643,14572,july,1871,NA,NA,male,19,paisley,scotland,neilston,5,7.5,139,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(14,19]",63.049288,171.45000000000002
+644,8128,september,1871,NA,NA,female,28,glasgow,scotland,glasgow,5,2.5,119,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",53.977448,158.75
+645,14653,september,1871,NA,NA,male,24,govan,scotland,glasgow,5,6.5,136,boiler make,NA,read a little,NA,NA,NA,HH21 39/5,boiler make,read,read a little,NA,"(19,50]",61.688512,168.91
+646,14662,september,1871,NA,NA,male,35,greenock,scotland,renfrew,5,6.5,135,engineer,NA,read & write a little,NA,NA,NA,HH21 39/5,engineer,read,read & write a little,NA,"(19,50]",61.23492,168.91
+647,14664,september,1871,NA,NA,male,17,paisley,scotland,paisley,5,7,136,labourer,NA,illiterate,NA,NA,NA,HH21 39/5,labourer,illiterate,illiterate,NA,"(14,19]",61.688512,170.18
+648,14668,september,1871,NA,NA,male,33,ireland,ireland,glasgow,5,6.75,156,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",70.760352,169.54500000000002
+649,14752,november,1871,NA,NA,male,26,ireland,ireland,glasgow,5,8,144,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",65.317248,172.72
+650,8167,november,1871,NA,NA,female,55,ireland,ireland,paisley,5,2.75,118,out door,NA,illiterate,NA,NA,NA,HH21 39/5,out door,illiterate,illiterate,NA,"(50,Inf]",53.523856,159.38500000000002
+651,14762,november,1871,NA,NA,male,49,ireland,ireland,renfrew,5,7.5,138,labourer,NA,read a little,NA,NA,NA,HH21 39/5,labourer,read,read a little,NA,"(19,50]",62.595696,171.45000000000002
+652,14766,november,1871,NA,NA,male,35,ireland,ireland,paisley,5,0,118,labourer,NA,illiterate,NA,NA,NA,HH21 39/5,labourer,illiterate,illiterate,NA,"(19,50]",53.523856,152.4
+653,14770,november,1871,NA,NA,male,38,ireland,ireland,greenock,5,6,140,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",63.50288,167.64000000000001
+654,8174,november,1871,NA,NA,female,19,port glasgow,scotland,paisley,4,10,121,servant,NA,read & write a little,NA,NA,NA,HH21 39/5,servant,read,read & write a little,NA,"(14,19]",54.884631999999996,147.32
+655,14864,january,1872,NA,NA,male,48,old kilpatrick,scotland,paisley,5,8,158,black smith,NA,read & write a little,NA,NA,NA,HH21 39/5,black smith,read,read & write a little,NA,"(19,50]",71.667536,172.72
+656,8211,january,1872,NA,NA,female,26,bridge of weir,scotland,paisley,5,2,119,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",53.977448,157.48000000000002
+657,14962,march,1872,NA,NA,male,54,glasgow,scotland,bridge of weir,5,7,133,cotton spin,NA,read a little,NA,NA,NA,HH21 39/5,cotton spin,read,read a little,NA,"(50,Inf]",60.327736,170.18
+658,14963,march,1872,NA,NA,male,15,paisley,scotland,paisley,4,10,84,stableboy,NA,read a little,NA,NA,NA,HH21 39/5,stableboy,read,read a little,NA,"(14,19]",38.101728,147.32
+659,14971,march,1872,NA,NA,male,47,glasgow,scotland,paisley,5,7,151,teacher,NA,superior education,NA,NA,NA,HH21 39/5,teacher,write,superior education,NA,"(19,50]",68.492392,170.18
+660,15048,may,1872,NA,NA,male,61,paisley,scotland,paisley,5,6.5,126,pauper,NA,illiterate,NA,NA,NA,HH21 39/5,pauper,illiterate,illiterate,NA,"(50,Inf]",57.152592,168.91
+661,8297,may,1872,NA,NA,female,19,saltcoats,scotland,paisley,5,2,135,prostitute,NA,illiterate,NA,NA,NA,HH21 39/5,prostitute,illiterate,illiterate,NA,"(14,19]",61.23492,157.48000000000002
+662,15060,may,1872,NA,NA,male,48,greenock,scotland,greenock,5,9,139,block maker,NA,read & write a little,NA,NA,NA,HH21 39/5,block maker,read,read & write a little,NA,"(19,50]",63.049288,175.26
+663,15061,may,1872,NA,NA,male,18,bridge of weir,scotland,bridge of weir,5,6.5,140,miner,NA,illiterate,NA,NA,NA,HH21 39/5,miner,illiterate,illiterate,NA,"(14,19]",63.50288,168.91
+664,15069,may,1872,NA,NA,male,18,milngaivie,scotland,barrhead,5,5.5,130,dyer,NA,read & write a little,NA,NA,NA,HH21 39/5,dyer,read,read & write a little,NA,"(14,19]",58.96696,166.37
+665,15159,june,1872,NA,NA,male,20,paisley,scotland,paisley,5,5.5,128,miner,NA,read & write a little,NA,NA,NA,HH21 39/5,miner,read,read & write a little,NA,"(19,50]",58.059776,166.37
+666,15164,june,1872,NA,NA,male,19,paisley,scotland,paisley,5,6,154,boatman,NA,read a little,NA,NA,NA,HH21 39/5,boatman,read,read a little,NA,"(14,19]",69.853168,167.64000000000001
+667,15174,june,1872,NA,NA,male,30,ireland,ireland,paisley,5,8.5,133,rope spinne,NA,read & write a little,NA,NA,NA,HH21 39/5,rope spinne,read,read & write a little,NA,"(19,50]",60.327736,173.99
+668,8368,july,1872,NA,NA,female,16,paisley,scotland,paisley,5,2.5,132,prostitute,NA,illiterate,NA,NA,NA,HH21 39/5,prostitute,illiterate,illiterate,NA,"(14,19]",59.874144,158.75
+669,15355,september,1872,NA,NA,male,21,glasgow,scotland,paisley,5,9.5,161,brick maker,NA,read & write a little,NA,NA,NA,HH21 39/5,brick maker,read,read & write a little,NA,"(19,50]",73.028312,176.53
+670,15364,september,1872,NA,NA,male,28,paisley,scotland,paisley,5,4.5,140,dyer,NA,read & write a little,NA,NA,NA,HH21 39/5,dyer,read,read & write a little,NA,"(19,50]",63.50288,163.83
+671,15370,september,1872,NA,NA,male,28,ireland,ireland,paisley,5,5,144,rivetter,NA,read a little,NA,NA,NA,HH21 39/5,rivetter,read,read a little,NA,"(19,50]",65.317248,165.1
+672,15372,september,1872,NA,NA,male,34,paisley,scotland,paisley,5,9.5,133,weaver,NA,read a little,NA,NA,NA,HH21 39/5,weaver,read,read a little,NA,"(19,50]",60.327736,176.53
+673,15547,december,1872,NA,NA,male,31,paisley,scotland,paisley,5,4,133,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",60.327736,162.56
+674,8495,december,1872,NA,NA,female,20,inverness,scotland,neilston,4,10,137,wharehouse,NA,read & write well,NA,NA,NA,HH21 39/5,wharehouse,write,read & write well,NA,"(19,50]",62.142103999999996,147.32
+675,15553,december,1872,NA,NA,male,15,barrhead,scotland,neilston,5,1,91,draw,NA,read & write a little,NA,NA,NA,HH21 39/5,draw,read,read & write a little,NA,"(14,19]",41.276872,154.94
+676,8497,december,1872,NA,NA,female,28,ireland,ireland,greenock,5,3,146,prostitute,NA,illiterate,NA,NA,NA,HH21 39/5,prostitute,illiterate,illiterate,NA,"(19,50]",66.224432,160.02
+677,15568,december,1872,NA,NA,male,30,ireland,ireland,pollockshaws,6,0.5,165,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",74.84268,184.15
+678,8536,february,1873,NA,NA,female,56,paisley,scotland,paisley,5,3,118,vagrant,NA,read & write a little,NA,NA,NA,HH21 39/5,vagrant,read,read & write a little,NA,"(50,Inf]",53.523856,160.02
+679,15647,february,1873,NA,NA,male,38,ireland,ireland,paisley,5,8.5,145,dyer,NA,read a little,NA,NA,NA,HH21 39/5,dyer,read,read a little,NA,"(19,50]",65.77083999999999,173.99
+680,15650,february,1873,NA,NA,male,41,lesmahagow,scotland,paisley,5,10,161,weaver,NA,read & write a little,NA,NA,NA,HH21 39/5,weaver,read,read & write a little,NA,"(19,50]",73.028312,177.8
+681,8539,february,1873,NA,NA,female,15,paisley,scotland,paisley,5,0,119,miner,NA,read & write a little,NA,NA,NA,HH21 39/5,miner,read,read & write a little,NA,"(14,19]",53.977448,152.4
+682,15754,april,1873,NA,NA,male,23,perth,scotland,glasgow,5,5.5,132,thief,NA,read & write a little,NA,NA,NA,HH21 39/5,thief,read,read & write a little,NA,"(19,50]",59.874144,166.37
+683,8572,april,1873,NA,NA,female,30,newarthill,scotland,barrhead,5,2,133,bleacher,NA,illiterate,NA,NA,NA,HH21 39/5,bleacher,illiterate,illiterate,NA,"(19,50]",60.327736,157.48000000000002
+684,15755,april,1873,NA,NA,male,33,paisley,scotland,paisley,5,3,119,riveter,NA,read a little,NA,NA,NA,HH21 39/5,riveter,read,read a little,NA,"(19,50]",53.977448,160.02
+685,8577,april,1873,NA,NA,female,61,cumnock,scotland,paisley,4,11.5,119,sewer,NA,read & write a little,NA,NA,NA,HH21 39/5,sewer,read,read & write a little,NA,"(50,Inf]",53.977448,151.13
+686,15768,april,1873,NA,NA,male,40,ayrshire,scotland,paisley,5,7,121,flesher,NA,read & write a little,NA,NA,NA,HH21 39/5,flesher,read,read & write a little,NA,"(19,50]",54.884631999999996,170.18
+687,15854,june,1873,NA,NA,male,45,ireland,ireland,paisley,5,8,150,dealer,NA,read & write a little,NA,NA,NA,HH21 39/5,dealer,read,read & write a little,NA,"(19,50]",68.0388,172.72
+688,15861,june,1873,NA,NA,male,55,greenock,scotland,paisley,5,6.5,133,joiner,NA,read & write a little,NA,NA,NA,HH21 39/5,joiner,read,read & write a little,NA,"(50,Inf]",60.327736,168.91
+689,15872,july,1873,NA,NA,male,14,glasgow,scotland,glasgow,4,9,84,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(0,14]",38.101728,144.78
+690,15958,august,1873,NA,NA,male,41,kilbarchan,scotland,paisley,5,5.5,144,engineer,NA,read & write a little,NA,NA,NA,HH21 39/5,engineer,read,read & write a little,NA,"(19,50]",65.317248,166.37
+691,15963,august,1873,NA,NA,male,26,paisley,scotland,paisley,5,11,160,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",72.57472,180.34
+692,15971,august,1873,NA,NA,male,24,girvan,scotland,glasgow,5,3.5,126,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",57.152592,161.29000000000002
+693,15973,august,1873,NA,NA,male,23,lochwinnoch,scotland,lochwinnoch,5,6,137,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",62.142103999999996,167.64000000000001
+694,15974,august,1873,NA,NA,male,17,ireland,ireland,glasgow,5,6.5,123,dealer,NA,illiterate,NA,NA,NA,HH21 39/5,dealer,illiterate,illiterate,NA,"(14,19]",55.791816,168.91
+695,16161,november,1873,NA,NA,male,16,paisley,scotland,paisley,4,11,88,sprigger,NA,illiterate,NA,NA,NA,HH21 39/5,sprigger,illiterate,illiterate,NA,"(14,19]",39.916095999999996,149.86
+696,16165,november,1873,NA,NA,male,15,paisley,scotland,paisley,4,5,69,messenger,NA,illiterate,NA,NA,NA,HH21 39/5,messenger,illiterate,illiterate,NA,"(14,19]",31.297848,134.62
+697,8726,december,1873,NA,NA,female,27,ireland,ireland,paisley,5,3,130,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",58.96696,160.02
+698,16268,january,1874,NA,NA,male,21,england,england,brig prince,5,8.5,167,marine,NA,read & write a little,NA,NA,NA,HH21 39/5,marine,read,read & write a little,NA,"(19,50]",75.749864,173.99
+699,16274,january,1874,NA,NA,male,24,ireland,ireland,glasgow,5,8,154,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",69.853168,172.72
+700,8756,january,1874,NA,NA,female,34,glasgow,scotland,glasgow,5,0.5,112,house keeper,NA,read a little,NA,NA,NA,HH21 39/5,house keeper,read,read a little,NA,"(19,50]",50.802304,153.67000000000002
+701,16372,february,1874,NA,NA,male,36,paisley,scotland,paisley,5,4.5,144,sawyer,NA,read a little,NA,NA,NA,HH21 39/5,sawyer,read,read a little,NA,"(19,50]",65.317248,163.83
+702,16471,march,1874,NA,NA,male,43,aberdeen,scotland,edinburgh,6,0,153,coal miner,NA,read & write well,NA,NA,NA,HH21 39/5,coal miner,write,read & write well,NA,"(19,50]",69.399576,182.88
+703,16553,may,1874,NA,NA,male,28,ireland,ireland,glasgow,5,9,153,moulder,NA,read a little,NA,NA,NA,HH21 39/5,moulder,read,read a little,NA,"(19,50]",69.399576,175.26
+704,16568,may,1874,NA,NA,male,22,glasgow,scotland,glasgow,5,6,135,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",61.23492,167.64000000000001
+705,16672,july,1874,NA,NA,male,59,johnston,scotland,paisley,5,4,126,weaver,NA,read a little,NA,NA,NA,HH21 39/5,weaver,read,read a little,NA,"(50,Inf]",57.152592,162.56
+706,8938,july,1874,NA,NA,female,22,paisley,scotland,paisley,5,2,138,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(19,50]",62.595696,157.48000000000002
+707,16749,august,1874,NA,NA,male,33,forfarshire,scotland,glasgow,NA,NA,NA,NA,NA,read & write a little,NA,NA,NA,HH21 39/5,NA,read,read & write a little,NA,"(19,50]",NA,NA
+708,16770,august,1874,NA,NA,male,24,paisley,scotland,paisley,5,8.5,154,labourer,NA,read & write a little,NA,NA,NA,HH21 39/5,labourer,read,read & write a little,NA,"(19,50]",69.853168,173.99
+709,16772,august,1874,NA,NA,male,64,paisley,scotland,paisley,5,3.25,85,weaver,NA,read & write a little,NA,NA,NA,HH21 39/5,weaver,read,read & write a little,NA,"(50,Inf]",38.55532,160.655
+710,16773,august,1874,NA,NA,male,40,paisley,scotland,paisley,5,4,160,weaver,NA,read & write a little,NA,NA,NA,HH21 39/5,weaver,read,read & write a little,NA,"(19,50]",72.57472,162.56
+711,8972,august,1874,NA,NA,female,18,paisley,scotland,paisley,5,6,128,prostitute,NA,read a little,NA,NA,NA,HH21 39/5,prostitute,read,read a little,NA,"(14,19]",58.059776,167.64000000000001
+712,8999,september,1874,NA,NA,female,20,glasgow,scotland,glasgow,5,3.5,137,mill thief,NA,illiterate,NA,NA,NA,HH21 39/5,mill thief,illiterate,illiterate,NA,"(19,50]",62.142103999999996,161.29000000000002
+713,9000,september,1874,NA,NA,female,37,greenock,scotland,greenock,5,2.5,130,prostitute,NA,illiterate,NA,NA,NA,HH21 39/5,prostitute,illiterate,illiterate,NA,"(19,50]",58.96696,158.75
+714,16974,october,1874,NA,NA,male,48,ireland,ireland,paisley,5,7,166,shoemaker,NA,illiterate,NA,NA,NA,HH21 39/5,shoemaker,illiterate,illiterate,NA,"(19,50]",75.296272,170.18
+715,16994,november,1874,NA,NA,male,24,govan,scotland,glasgow,5,8.75,161,boilermaker,NA,read & write a little,NA,NA,NA,HH21 39/5,boilermaker,read,read & write a little,NA,"(19,50]",73.028312,174.625
+716,16999,november,1874,NA,NA,male,31,ireland,ireland,johnston,5,5,126,heckler,NA,read & write a little,NA,NA,NA,HH21 39/5,heckler,read,read & write a little,NA,"(19,50]",57.152592,165.1
+717,17080,december,1874,NA,NA,male,25,renfrew,scotland,renfrew,5,6,147,caulker,NA,read a little,NA,NA,NA,HH21 39/5,caulker,read,read a little,NA,"(19,50]",66.678024,167.64000000000001
+718,17085,january,1875,NA,NA,male,27,argyleshire,scotland,lochwinnoch,5,8.5,165,boatman,NA,read & write a little,NA,NA,NA,HH21 39/5,boatman,read,read & write a little,NA,"(19,50]",74.84268,173.99
+719,17086,january,1875,NA,NA,male,20,paisley,scotland,paisley,5,6,130,labourer,NA,read a little,NA,NA,NA,HH21 39/5,labourer,read,read a little,NA,"(19,50]",58.96696,167.64000000000001
+720,17100,january,1875,NA,NA,male,22,barrhead,scotland,pollockshaws,5,4,140,smith,NA,read & write a little,NA,NA,NA,HH21 39/5,smith,read,read & write a little,NA,"(19,50]",63.50288,162.56
+721,17188,february,1875,NA,NA,male,27,rutherglen,scotland,paisley,5,4.5,126,miner,NA,read & write a little,NA,NA,NA,HH21 39/5,miner,read,read & write a little,NA,"(19,50]",57.152592,163.83
+722,17311,april,1875,NA,NA,male,19,arran,scotland,glasgow,5,6,142,labourer,NA,read & write a little,NA,NA,NA,HH21 39/6,labourer,read,read & write a little,NA,"(14,19]",64.410064,167.64000000000001
+723,9126,april,1875,NA,NA,male,48,ireland,ireland,paisley,5,3,113,out door,NA,read & write a little,NA,NA,NA,HH21 39/6,out door,read,read & write a little,NA,"(19,50]",51.255896,160.02
+724,17409,june,1875,NA,NA,male,32,johnston,scotland,paisley,5,4,145,fitter,NA,read & write a little,NA,NA,NA,HH21 39/6,fitter,read,read & write a little,NA,"(19,50]",65.77083999999999,162.56
+725,9197,july,1875,NA,NA,female,39,glasgow,scotland,glasgow,5,0.25,112,house keeper,NA,read a little,NA,NA,NA,HH21 39/6,house keeper,read,read a little,NA,"(19,50]",50.802304,153.035
+726,9199,july,1875,NA,NA,female,52,ireland,ireland,paisley,5,2,118,house keeper,NA,read & write a little,NA,NA,NA,HH21 39/6,house keeper,read,read & write a little,NA,"(50,Inf]",53.523856,157.48000000000002
+727,17512,august,1875,NA,NA,male,25,ireland,ireland,glasgow,5,10,147,labourer,NA,read & write a little,NA,NA,NA,HH21 39/6,labourer,read,read & write a little,NA,"(19,50]",66.678024,177.8
+728,9205,august,1875,NA,NA,female,28,ireland,ireland,paisley,5,2.5,130,prostitute,NA,illiterate,NA,NA,NA,HH21 39/6,prostitute,illiterate,illiterate,NA,"(19,50]",58.96696,158.75
+729,9245,september,1875,NA,NA,female,28,ireland,ireland,paisley,5,2.5,124,prostitute,NA,illiterate,NA,NA,NA,HH21 39/6,prostitute,illiterate,illiterate,NA,"(19,50]",56.245408,158.75
+730,17609,september,1875,NA,NA,male,19,ireland,ireland,greenock,5,4.5,133,fireman,NA,read & write a little,NA,NA,NA,HH21 39/6,fireman,read,read & write a little,NA,"(14,19]",60.327736,163.83
+731,17611,september,1875,NA,NA,male,34,paisley,scotland,paisley,5,4,133,carter,NA,read & write a little,NA,NA,NA,HH21 39/6,carter,read,read & write a little,NA,"(19,50]",60.327736,162.56
+732,9249,september,1875,NA,NA,female,52,barrhead,scotland,paisley,5,2,115,hawker,NA,read a little,NA,NA,NA,HH21 39/6,hawker,read,read a little,NA,"(50,Inf]",52.16308,157.48000000000002
+733,17618,october,1875,NA,NA,male,22,pollockshaws,scotland,glasgow,5,7,160,engraver,NA,read & write a little,NA,NA,NA,HH21 39/6,engraver,read,read & write a little,NA,"(19,50]",72.57472,170.18
+734,17621,october,1875,NA,NA,male,17,glasgow,scotland,glasgow,5,5.5,132,cooper,NA,read & write a little,NA,NA,NA,HH21 39/6,cooper,read,read & write a little,NA,"(14,19]",59.874144,166.37
+735,9277,november,1875,NA,NA,female,25,dumbarton,scotland,paisley,5,3,135,prostitute,NA,read a little,NA,NA,NA,HH21 39/6,prostitute,read,read a little,NA,"(19,50]",61.23492,160.02
+736,17708,november,1875,NA,NA,male,32,ireland,ireland,paisley,6,0,188,slater,NA,illiterate,NA,NA,NA,HH21 39/6,slater,illiterate,illiterate,NA,"(19,50]",85.275296,182.88
+737,9279,november,1875,NA,NA,female,70,ireland,ireland,glasgow,4,11,100,cleaning,NA,illiterate,NA,NA,NA,HH21 39/6,cleaning,illiterate,illiterate,NA,"(50,Inf]",45.3592,149.86
+738,9283,december,1875,NA,NA,female,25,inverness,scotland,glasgow,5,3.5,114,sawing,NA,read & write a little,NA,NA,NA,HH21 39/6,sawing,read,read & write a little,NA,"(19,50]",51.709488,161.29000000000002
+739,17718,december,1875,NA,NA,male,21,houston,scotland,bridge of weir,5,9,175,farm servant,NA,illiterate,NA,NA,NA,HH21 39/6,farm servant,illiterate,illiterate,NA,"(19,50]",79.3786,175.26
+740,17722,december,1875,NA,NA,male,31,glasgow,scotland,glasgow,5,5.5,137,carter,NA,read & write a little,NA,NA,NA,HH21 39/6,carter,read,read & write a little,NA,"(19,50]",62.142103999999996,166.37
+741,17811,january,1876,NA,NA,male,57,ireland,ireland,paisley,5,2,126,pauper,NA,read well,NA,NA,NA,HH21 39/6,pauper,read,read well,NA,"(50,Inf]",57.152592,157.48000000000002
+742,17820,january,1876,NA,NA,male,42,paisley,scotland,paisley,5,5.5,130,dyer,NA,read & write a little,NA,NA,NA,HH21 39/6,dyer,read,read & write a little,NA,"(19,50]",58.96696,166.37
+743,17823,january,1876,NA,NA,male,33,glasgow,scotland,paisley,5,6,150,caulker,NA,read & write a little,NA,NA,NA,HH21 39/6,caulker,read,read & write a little,NA,"(19,50]",68.0388,167.64000000000001
+744,17828,january,1876,NA,NA,male,27,ayr,scotland,glasgow,6,0,165,clock maker jeweller,NA,read & write well,NA,NA,NA,HH21 39/6,clock maker jeweller,write,read & write well,NA,"(19,50]",74.84268,182.88
+745,17829,january,1876,NA,NA,male,21,ireland,ireland,greenock,5,1.5,124,joiner,NA,read a little,NA,NA,NA,HH21 39/6,joiner,read,read a little,NA,"(19,50]",56.245408,156.21
+746,17920,march,1876,NA,NA,male,20,bunscar,NA,paisley,5,7,137,miner,NA,illiterate,NA,NA,NA,HH21 39/6,miner,illiterate,illiterate,NA,"(19,50]",62.142103999999996,170.18
+747,17929,march,1876,NA,NA,male,38,beith,scotland,beith,5,7,150,labourer,NA,read & write a little,NA,NA,NA,HH21 39/6,labourer,read,read & write a little,NA,"(19,50]",68.0388,170.18
+748,18023,may,1876,NA,NA,male,24,renfrew,scotland,renfrew,5,5,140,caulker,NA,read & write a little,NA,NA,NA,HH21 39/6,caulker,read,read & write a little,NA,"(19,50]",63.50288,165.1
+749,18025,may,1876,NA,NA,male,20,paisley,scotland,paisley,5,6,140,labourer,NA,illiterate,NA,NA,NA,HH21 39/6,labourer,illiterate,illiterate,NA,"(19,50]",63.50288,167.64000000000001
+750,18027,may,1876,NA,NA,male,42,paisley,scotland,paisley,5,5.5,120,dyer,NA,read & write a little,NA,NA,NA,HH21 39/6,dyer,read,read & write a little,NA,"(19,50]",54.431039999999996,166.37
+751,9419,june,1876,NA,NA,female,20,paisley,scotland,paisley,5,6,150,prostitute,NA,illiterate,NA,NA,NA,HH21 39/6,prostitute,illiterate,illiterate,NA,"(19,50]",68.0388,167.64000000000001
+752,18120,june,1876,NA,NA,male,39,kirkintilloch,scotland,paisley,5,10,144,cooper,NA,read & write a little,NA,NA,NA,HH21 39/6,cooper,read,read & write a little,NA,"(19,50]",65.317248,177.8
+753,9424,june,1876,NA,NA,female,34,ireland,ireland,glasgow,5,2,122,house keeper,NA,illiterate,NA,NA,NA,HH21 39/6,house keeper,illiterate,illiterate,NA,"(19,50]",55.338224,157.48000000000002
+754,18140,july,1876,NA,NA,male,20,belfast,ireland,johnston,5,7.5,150,hammerman,NA,read a little,NA,NA,NA,HH21 39/6,hammerman,read,read a little,NA,"(19,50]",68.0388,171.45000000000002
+755,18221,august,1876,NA,NA,male,21,ireland,ireland,glasgow,5,6,144,carter,NA,read & write a little,NA,NA,NA,HH21 39/6,carter,read,read & write a little,NA,"(19,50]",65.317248,167.64000000000001
+756,9468,august,1876,NA,NA,female,50,thornliebank,scotland,glasgow,5,0,121,house keeper,NA,read & write a little,NA,NA,NA,HH21 39/6,house keeper,read,read & write a little,NA,"(19,50]",54.884631999999996,152.4
+757,9469,august,1876,NA,NA,female,30,ireland,ireland,pollockshaws,5,0.5,123,servant,NA,read & write a little,NA,NA,NA,HH21 39/6,servant,read,read & write a little,NA,"(19,50]",55.791816,153.67000000000002
+758,18232,august,1876,NA,NA,male,28,america,overseas,glasgow,5,5.5,125,painter,NA,read & write a little,NA,NA,NA,HH21 39/6,painter,read,read & write a little,NA,"(19,50]",56.699,166.37
+759,18234,august,1876,NA,NA,male,10,paisley,scotland,paisley,4,4,65,none,NA,illiterate,NA,NA,NA,HH21 39/6,none,illiterate,illiterate,NA,"(0,14]",29.48348,132.08
+760,18316,september,1876,NA,NA,male,33,ireland,ireland,kingspark,5,8.5,130,plasterer,NA,read & write a little,NA,NA,NA,HH21 39/6,plasterer,read,read & write a little,NA,"(19,50]",58.96696,173.99
+761,9511,october,1876,NA,NA,female,29,ireland,ireland,paisley,5,3,119,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/6,prostitute,read,read & write a little,NA,"(19,50]",53.977448,160.02
+762,9549,december,1876,NA,NA,female,47,ireland,ireland,kingspark,5,0,106,out door,NA,illiterate,NA,NA,NA,HH21 39/6,out door,illiterate,illiterate,NA,"(19,50]",48.080752,152.4
+763,18529,january,1877,NA,NA,male,50,ireland,ireland,glasgow,5,5,130,labourer,NA,illiterate,NA,NA,NA,HH21 39/6,labourer,illiterate,illiterate,NA,"(19,50]",58.96696,165.1
+764,18620,february,1877,NA,NA,male,26,ireland,ireland,glasgow,5,9,162,labourer,NA,read & write a little,NA,NA,NA,HH21 39/6,labourer,read,read & write a little,NA,"(19,50]",73.481904,175.26
+765,18627,february,1877,NA,NA,male,29,dumfries,scotland,glasgow,5,6,150,carter,NA,read a little,NA,NA,NA,HH21 39/6,carter,read,read a little,NA,"(19,50]",68.0388,167.64000000000001
+766,18631,february,1877,NA,NA,male,31,glasgow,scotland,glasgow,5,5,131,tailor,NA,read & write a little,NA,NA,NA,HH21 39/6,tailor,read,read & write a little,NA,"(19,50]",59.420552,165.1
+767,18644,february,1877,NA,NA,male,20,greenock,scotland,greenock,5,2.5,140,labourer,NA,read a little,NA,NA,NA,HH21 39/6,labourer,read,read a little,NA,"(19,50]",63.50288,158.75
+768,18755,march,1877,NA,NA,male,22,glasgow,scotland,glasgow,5,2,130,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",58.96696,157.48000000000002
+769,9637,march,1877,NA,NA,female,48,paisley,scotland,paisley,5,1.5,144,house keeper,NA,read & write a little,NA,NA,NA,HH21 39/7,house keeper,read,read & write a little,NA,"(19,50]",65.317248,156.21
+770,18770,march,1877,NA,NA,male,40,glasgow,scotland,glasgow,5,6.5,132,painter,NA,read & write a little,NA,NA,NA,HH21 39/7,painter,read,read & write a little,NA,"(19,50]",59.874144,168.91
+771,18771,march,1877,NA,NA,male,50,ireland,ireland,glasgow,5,5.25,144,joiner,NA,read & write a little,NA,NA,NA,HH21 39/7,joiner,read,read & write a little,NA,"(19,50]",65.317248,165.735
+772,18867,april,1877,NA,NA,male,28,glasgow,scotland,glasgow,5,2,128,mason,NA,read & write a little,NA,NA,NA,HH21 39/7,mason,read,read & write a little,NA,"(19,50]",58.059776,157.48000000000002
+773,18887,april,1877,NA,NA,male,19,glasgow,scotland,glasgow,5,2.5,110,wood turner,NA,illiterate,NA,NA,NA,HH21 39/7,wood turner,illiterate,illiterate,NA,"(14,19]",49.89512,158.75
+774,19001,may,1877,NA,NA,male,19,ireland,ireland,rutherglen,5,4,120,hairdresser,NA,read & write a little,NA,NA,NA,HH21 39/7,hairdresser,read,read & write a little,NA,"(14,19]",54.431039999999996,162.56
+775,19239,july,1877,NA,NA,male,17,glasgow,scotland,glasgow,5,3,112,tailor,NA,read & write a little,NA,NA,NA,HH21 39/7,tailor,read,read & write a little,NA,"(14,19]",50.802304,160.02
+776,19243,july,1877,NA,NA,male,20,ireland,ireland,glasgow,5,4,122,rope spinner,NA,read & write a little,NA,NA,NA,HH21 39/7,rope spinner,read,read & write a little,NA,"(19,50]",55.338224,162.56
+777,19251,july,1877,NA,NA,male,15,glasgow,scotland,glasgow,4,10,84,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(14,19]",38.101728,147.32
+778,19346,july,1877,NA,NA,male,53,ireland,ireland,tramp,5,4,138,hawker,NA,read a little,NA,NA,NA,HH21 39/7,hawker,read,read a little,NA,"(50,Inf]",62.595696,162.56
+779,19351,august,1877,NA,NA,male,18,ireland,ireland,glasgow,5,2,120,boot closer,NA,illiterate,NA,NA,NA,HH21 39/7,boot closer,illiterate,illiterate,NA,"(14,19]",54.431039999999996,157.48000000000002
+780,17472,august,1877,NA,NA,male,42,paisley,scotland,paisley,5,4,135,carter,NA,illiterate,NA,NA,NA,HH21 39/7,carter,illiterate,illiterate,NA,"(19,50]",61.23492,162.56
+781,17482,august,1877,NA,NA,male,69,dumfries,scotland,glasgow,5,9,162,vagrant,NA,read & write a little,NA,NA,NA,HH21 39/7,vagrant,read,read & write a little,NA,"(50,Inf]",73.481904,175.26
+782,17493,august,1877,NA,NA,male,24,london,england,glasgow,5,4.5,133,tailor,NA,read & write a little,NA,NA,NA,HH21 39/7,tailor,read,read & write a little,NA,"(19,50]",60.327736,163.83
+783,17496,august,1877,NA,NA,male,26,dundee,scotland,glasgow,5,11,142,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",64.410064,180.34
+784,17593,september,1877,NA,NA,male,66,ireland,ireland,linwood,5,6.5,132,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(50,Inf]",59.874144,168.91
+785,17726,october,1877,NA,NA,male,40,ireland,ireland,paisley,5,5,147,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",66.678024,165.1
+786,17744,october,1877,NA,NA,male,53,england,england,glasgow,5,4,140,seaman,NA,read & write a little,NA,NA,NA,HH21 39/7,seaman,read,read & write a little,NA,"(50,Inf]",63.50288,162.56
+787,17866,december,1877,NA,NA,male,43,ireland,ireland,glasgow,5,6,138,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",62.595696,167.64000000000001
+788,17965,december,1877,NA,NA,male,26,nairn,scotland,greenock,5,7,151,slater,NA,read & write well,NA,NA,NA,HH21 39/7,slater,write,read & write well,NA,"(19,50]",68.492392,170.18
+789,18086,january,1878,NA,NA,male,17,ireland,ireland,glasgow,5,4,106,lamp lighter,NA,read & write a little,NA,NA,NA,HH21 39/7,lamp lighter,read,read & write a little,NA,"(14,19]",48.080752,162.56
+790,18097,january,1878,NA,NA,male,14,govan,scotland,govan,4,7,95,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(0,14]",43.09124,139.7
+791,18224,february,1878,NA,NA,male,21,skye,scotland,glasgow,5,6,156,seaman,NA,illiterate,NA,NA,NA,HH21 39/7,seaman,illiterate,illiterate,NA,"(19,50]",70.760352,167.64000000000001
+792,18231,february,1878,NA,NA,male,25,paisley,scotland,paisley,5,8.5,160,farm servant,NA,read & write a little,NA,NA,NA,HH21 39/7,farm servant,read,read & write a little,NA,"(19,50]",72.57472,173.99
+793,18325,march,1878,NA,NA,male,24,dundee,scotland,renfrew,5,7,146,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",66.224432,170.18
+794,18442,april,1878,NA,NA,male,36,paisley,scotland,paisley,5,5.5,154,dyer,NA,read a little,NA,NA,NA,HH21 39/7,dyer,read,read a little,NA,"(19,50]",69.853168,166.37
+795,9903,april,1878,NA,NA,female,27,paisley prison,NA,paisley,5,2,137,prostitute,NA,read a little,NA,NA,NA,HH21 39/7,prostitute,read,read a little,NA,"(19,50]",62.142103999999996,157.48000000000002
+796,18454,april,1878,NA,NA,male,20,greenock,scotland,glasgow,5,8.5,163,carter,NA,read & write a little,NA,NA,NA,HH21 39/7,carter,read,read & write a little,NA,"(19,50]",73.935496,173.99
+797,18458,april,1878,NA,NA,male,43,perth,scotland,glasgow,5,6.75,146,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",66.224432,169.54500000000002
+798,18682,may,1878,NA,NA,male,15,glasgow,scotland,glasgow,5,1,105,frame maker,NA,read & write a little,NA,NA,NA,HH21 39/7,frame maker,read,read & write a little,NA,"(14,19]",47.627159999999996,154.94
+799,18685,may,1878,NA,NA,male,54,ayr,scotland,glasgow,5,4.5,126,hammerman,NA,read & write a little,NA,NA,NA,HH21 39/7,hammerman,read,read & write a little,NA,"(50,Inf]",57.152592,163.83
+800,18710,june,1878,NA,NA,male,24,ireland,ireland,paisley,5,8.5,147,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",66.678024,173.99
+801,18799,june,1878,NA,NA,male,17,glasgow,scotland,glasgow,5,4,124,tailor,NA,read & write a little,NA,NA,NA,HH21 39/7,tailor,read,read & write a little,NA,"(14,19]",56.245408,162.56
+802,18826,june,1878,NA,NA,male,38,greenock,scotland,paisley,5,6.5,137,comb maker,NA,read & write a little,NA,NA,NA,HH21 39/7,comb maker,read,read & write a little,NA,"(19,50]",62.142103999999996,168.91
+803,9992,july,1878,NA,NA,female,22,beith,scotland,paisley,4,10,140,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/7,prostitute,read,read & write a little,NA,"(19,50]",63.50288,147.32
+804,9994,july,1878,NA,NA,female,23,glasgow,scotland,glasgow,5,4,123,servant,NA,illiterate,NA,NA,NA,HH21 39/7,servant,illiterate,illiterate,NA,"(19,50]",55.791816,162.56
+805,9999,july,1878,NA,NA,female,67,ireland,ireland,barrhead,5,0,95,house keeper,NA,illiterate,NA,NA,NA,HH21 39/7,house keeper,illiterate,illiterate,NA,"(50,Inf]",43.09124,152.4
+806,21038,august,1878,NA,NA,male,40,ireland,ireland,polmadie,5,7.5,164,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",74.389088,171.45000000000002
+807,21046,august,1878,NA,NA,male,40,dublin,ireland,dublin,5,8.25,114,thief,NA,illiterate,NA,NA,NA,HH21 39/7,thief,illiterate,illiterate,NA,"(19,50]",51.709488,173.35500000000002
+808,21176,august,1878,NA,NA,male,40,ireland,ireland,glasgow,5,5,157,coal dealer,NA,illiterate,NA,NA,NA,HH21 39/7,coal dealer,illiterate,illiterate,NA,"(19,50]",71.213944,165.1
+809,10045,september,1878,NA,NA,female,14,bellshill,scotland,bellshill,5,3,110,servant,NA,read & write a little,NA,NA,NA,HH21 39/7,servant,read,read & write a little,NA,"(0,14]",49.89512,160.02
+810,21185,september,1878,NA,NA,male,22,pollockshaws,scotland,pollockshaws,5,8,138,carter,NA,illiterate,NA,NA,NA,HH21 39/7,carter,illiterate,illiterate,NA,"(19,50]",62.595696,172.72
+811,21194,september,1878,NA,NA,male,11,glasgow,scotland,glasgow,4,3.5,70,none,NA,read & write a little,NA,NA,NA,HH21 39/7,none,read,read & write a little,NA,"(0,14]",31.75144,130.81
+812,21294,september,1878,NA,NA,male,52,glasgow,scotland,glasgow,5,4,126,nailman,NA,read & write a little,NA,NA,NA,HH21 39/7,nailman,read,read & write a little,NA,"(50,Inf]",57.152592,162.56
+813,21299,september,1878,NA,NA,male,54,n kilpatrick,scotland,glasgow,5,4,124,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(50,Inf]",56.245408,162.56
+814,21301,september,1878,NA,NA,male,21,ireland,ireland,glasgow,5,5,132,moulder,NA,read a little,NA,NA,NA,HH21 39/7,moulder,read,read a little,NA,"(19,50]",59.874144,165.1
+815,10069,september,1878,NA,NA,female,52,kilwinning,scotland,w kilbride,5,4,144,outdoor,NA,read a little,NA,NA,NA,HH21 39/7,outdoor,read,read a little,NA,"(50,Inf]",65.317248,162.56
+816,21414,october,1878,NA,NA,male,37,ireland,ireland,glasgow,5,8,160,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",72.57472,172.72
+817,21419,october,1878,NA,NA,male,25,aberdeen,scotland,glasgow,5,8,156,gardner,NA,read & write a little,NA,NA,NA,HH21 39/7,gardner,read,read & write a little,NA,"(19,50]",70.760352,172.72
+818,21423,october,1878,NA,NA,male,26,e indies,NA,glasgow,5,4,130,boilermaker,NA,illiterate,NA,NA,NA,HH21 39/7,boilermaker,illiterate,illiterate,NA,"(19,50]",58.96696,162.56
+819,21427,october,1878,NA,NA,male,19,glasgow,scotland,glasgow,5,7,140,boot binder,NA,read & write a little,NA,NA,NA,HH21 39/7,boot binder,read,read & write a little,NA,"(14,19]",63.50288,170.18
+820,21439,october,1878,NA,NA,male,19,pollockshaws,scotland,pollockshaws,5,3,110,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(14,19]",49.89512,160.02
+821,10107,november,1878,NA,NA,female,55,ireland,ireland,pollockshaws,5,2,124,house keeper,NA,read & write a little,NA,NA,NA,HH21 39/7,house keeper,read,read & write a little,NA,"(50,Inf]",56.245408,157.48000000000002
+822,21664,december,1878,NA,NA,male,18,glasgow,scotland,glasgow,5,7.5,147,shoemaker,NA,read & write a little,NA,NA,NA,HH21 39/7,shoemaker,read,read & write a little,NA,"(14,19]",66.678024,171.45000000000002
+823,21670,december,1878,NA,NA,male,22,greenock,scotland,kingspark,5,5,140,carter,NA,read & write a little,NA,NA,NA,HH21 39/7,carter,read,read & write a little,NA,"(19,50]",63.50288,165.1
+824,21671,december,1878,NA,NA,male,36,ireland,ireland,kingspark,5,4.5,130,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",58.96696,163.83
+825,21675,december,1878,NA,NA,male,21,dundee,scotland,dundee,5,4.5,133,seaman,NA,read & write a little,NA,NA,NA,HH21 39/7,seaman,read,read & write a little,NA,"(19,50]",60.327736,163.83
+826,21770,january,1879,NA,NA,male,19,greenock,scotland,glasgow,5,7,136,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(14,19]",61.688512,170.18
+827,21877,february,1879,NA,NA,male,20,liverpool,england,glasgow,5,5,128,seaman,NA,read & write a little,NA,NA,NA,HH21 39/7,seaman,read,read & write a little,NA,"(19,50]",58.059776,165.1
+828,21879,february,1879,NA,NA,male,18,glasgow,scotland,glasgow,5,2.5,106,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(14,19]",48.080752,158.75
+829,21880,february,1879,NA,NA,male,17,glasgow,scotland,glasgow,5,2,122,plasterer,NA,read & write a little,NA,NA,NA,HH21 39/7,plasterer,read,read & write a little,NA,"(14,19]",55.338224,157.48000000000002
+830,21881,february,1879,NA,NA,male,18,glasgow,scotland,glasgow,5,6,126,baker,NA,read & write a little,NA,NA,NA,HH21 39/7,baker,read,read & write a little,NA,"(14,19]",57.152592,167.64000000000001
+831,21886,february,1879,NA,NA,male,22,perth,scotland,glasgow,5,6.5,150,blacksmith,NA,read & write a little,NA,NA,NA,HH21 39/7,black smith,read,read & write a little,NA,"(19,50]",68.0388,168.91
+832,21889,february,1879,NA,NA,male,30,paisley,scotland,paisley,5,5,121,shoemaker,NA,read & write a little,NA,NA,NA,HH21 39/7,shoemaker,read,read & write a little,NA,"(19,50]",54.884631999999996,165.1
+833,21904,february,1879,NA,NA,male,32,crosshill,scotland,glasgow,5,7,144,weaver,NA,read & write a little,NA,NA,NA,HH21 39/7,weaver,read,read & write a little,NA,"(19,50]",65.317248,170.18
+834,22004,march,1879,NA,NA,male,21,paisley,scotland,yoker,5,9.5,147,riveter,NA,illiterate,NA,NA,NA,HH21 39/7,riveter,illiterate,illiterate,NA,"(19,50]",66.678024,176.53
+835,22008,march,1879,NA,NA,male,33,glasgow,scotland,glasgow,5,5.5,132,joiner,NA,read & write a little,NA,NA,NA,HH21 39/7,joiner,read,read & write a little,NA,"(19,50]",59.874144,166.37
+836,22023,march,1879,NA,NA,male,21,denny,scotland,glasgow,5,9.5,168,black smith,NA,read & write a little,NA,NA,NA,HH21 39/7,black smith,read,read & write a little,NA,"(19,50]",76.203456,176.53
+837,22123,april,1879,NA,NA,male,20,glasgow,scotland,glasgow,5,4,146,hammerman,NA,read & write a little,NA,NA,NA,HH21 39/7,hammerman,read,read & write a little,NA,"(19,50]",66.224432,162.56
+838,22234,may,1879,NA,NA,male,41,dublin,ireland,glasgow,5,9,164,compositor,NA,read & write a little,NA,NA,NA,HH21 39/7,compositor,read,read & write a little,NA,"(19,50]",74.389088,175.26
+839,10244,may,1879,NA,NA,female,32,paisley,scotland,paisley,5,0,124,prostitute,NA,illiterate,NA,NA,NA,HH21 39/7,prostitute,illiterate,illiterate,NA,"(19,50]",56.245408,152.4
+840,22252,may,1879,NA,NA,male,49,ireland,ireland,paisley,5,6,152,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",68.945984,167.64000000000001
+841,22367,june,1879,NA,NA,male,45,paisley,scotland,paisley,4,6,84,none,NA,illiterate,NA,NA,NA,HH21 39/7,none,illiterate,illiterate,NA,"(19,50]",38.101728,137.16
+842,10260,june,1879,NA,NA,female,38,paisley,scotland,paisley,5,2.5,112,prostitute,NA,read a little,NA,NA,NA,HH21 39/7,prostitute,read,read a little,NA,"(19,50]",50.802304,158.75
+843,22369,june,1879,NA,NA,male,26,ayr,scotland,glasgow,5,10,158,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",71.667536,177.8
+844,22383,june,1879,NA,NA,male,30,glasgow,scotland,glasgow,5,7,158,stableman,NA,read & write a little,NA,NA,NA,HH21 39/7,stableman,read,read & write a little,NA,"(19,50]",71.667536,170.18
+845,10264,june,1879,NA,NA,female,35,argyle,scotland,crosshill,5,1.5,104,servant,NA,read & write a little,NA,NA,NA,HH21 39/7,servant,read,read & write a little,NA,"(19,50]",47.173568,156.21
+846,10286,july,1879,NA,NA,female,19,ireland,ireland,greenock,5,0,119,mill,NA,illiterate,NA,NA,NA,HH21 39/7,mill,illiterate,illiterate,NA,"(14,19]",53.977448,152.4
+847,10287,july,1879,NA,NA,female,27,ireland,ireland,greenock,4,11,124,house keeper,NA,illiterate,NA,NA,NA,HH21 39/7,house keeper,illiterate,illiterate,NA,"(19,50]",56.245408,149.86
+848,22484,july,1879,NA,NA,male,22,glasgow,scotland,glasgow,5,3,128,labourer,NA,read a little,NA,NA,NA,HH21 39/7,labourer,read,read a little,NA,"(19,50]",58.059776,160.02
+849,22490,july,1879,NA,NA,male,30,belfast,ireland,glasgow,5,3,124,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",56.245408,160.02
+850,22493,july,1879,NA,NA,male,34,at sea,NA,govan,5,7,156,clerk,NA,read & write well,NA,NA,NA,HH21 39/7,clerk,write,read & write well,NA,"(19,50]",70.760352,170.18
+851,22595,july,1879,NA,NA,male,60,ireland,ireland,kingspark,5,7,153,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(50,Inf]",69.399576,170.18
+852,22597,july,1879,NA,NA,male,27,glasgow,scotland,glasgow,5,5.75,144,miner,NA,read & write well,NA,NA,NA,HH21 39/7,miner,write,read & write well,NA,"(19,50]",65.317248,167.005
+853,10310,july,1879,NA,NA,female,32,glasgow,scotland,glasgow,5,0,98,prostitute,NA,illiterate,NA,NA,NA,HH21 39/7,prostitute,illiterate,illiterate,NA,"(19,50]",44.452016,152.4
+854,22606,july,1879,NA,NA,male,60,france,overseas,kingspark,5,8,147,labourer,NA,read & write well,NA,NA,NA,HH21 39/7,labourer,write,read & write well,NA,"(50,Inf]",66.678024,172.72
+855,22610,july,1879,NA,NA,male,20,paisley,scotland,paisley,5,4,125,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",56.699,162.56
+856,10312,july,1879,NA,NA,female,50,paisley,scotland,paisley,5,1,107,warehouse,NA,read a little,NA,NA,NA,HH21 39/7,warehouse,read,read a little,NA,"(19,50]",48.534344,154.94
+857,10314,july,1879,NA,NA,female,28,paisley prison,NA,paisley,5,2,142,prostitute,NA,read a little,NA,NA,NA,HH21 39/7,prostitute,read,read a little,NA,"(19,50]",64.410064,157.48000000000002
+858,22717,august,1879,NA,NA,male,36,england,england,glasgow,5,6.5,132,labourer,NA,read a little,NA,NA,NA,HH21 39/7,labourer,read,read a little,NA,"(19,50]",59.874144,168.91
+859,22720,august,1879,NA,NA,male,25,ireland,ireland,glasgow,5,3.5,122,baker,NA,read & write a little,NA,NA,NA,HH21 39/7,baker,read,read & write a little,NA,"(19,50]",55.338224,161.29000000000002
+860,22724,august,1879,NA,NA,male,24,govan,scotland,polmandie,5,5,140,miner,NA,read & write a little,NA,NA,NA,HH21 39/7,miner,read,read & write a little,NA,"(19,50]",63.50288,165.1
+861,22729,august,1879,NA,NA,male,36,ireland,ireland,pollockshaws,5,2,132,quarrier,NA,illiterate,NA,NA,NA,HH21 39/7,quarrier,illiterate,illiterate,NA,"(19,50]",59.874144,157.48000000000002
+862,10359,september,1879,NA,NA,female,26,kincardine,scotland,govan,5,2,133,warehouse,NA,read a little,NA,NA,NA,HH21 39/7,warehouse,read,read a little,NA,"(19,50]",60.327736,157.48000000000002
+863,22844,september,1879,NA,NA,male,18,pollockshaws,scotland,pollockshaws,5,4.5,151,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(14,19]",68.492392,163.83
+864,22845,september,1879,NA,NA,male,23,pollockshaws,scotland,pollockshaws,5,6,140,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",63.50288,167.64000000000001
+865,22940,september,1879,NA,NA,male,19,belfast,ireland,glasgow,5,3.5,126,van driver,NA,read a little,NA,NA,NA,HH21 39/7,van driver,read,read a little,NA,"(14,19]",57.152592,161.29000000000002
+866,22944,september,1879,NA,NA,male,29,liverpool,england,glasgow,5,3,140,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",63.50288,160.02
+867,22947,september,1879,NA,NA,male,27,paisley,scotland,glasgow,5,9,142,fish curer,NA,read & write a little,NA,NA,NA,HH21 39/7,fish curer,read,read & write a little,NA,"(19,50]",64.410064,175.26
+868,22958,september,1879,NA,NA,male,27,ireland,ireland,pollockshaws,5,8.5,154,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",69.853168,173.99
+869,23062,october,1879,NA,NA,male,29,paisley,scotland,paisley,5,8,144,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",65.317248,172.72
+870,10394,october,1879,NA,NA,female,27,linwood,scotland,paisley,4,10,116,prostitute,NA,illiterate,NA,NA,NA,HH21 39/7,prostitute,illiterate,illiterate,NA,"(19,50]",52.616672,147.32
+871,10397,october,1879,NA,NA,female,22,govan,scotland,govan,5,1,140,mill,NA,read a little,NA,NA,NA,HH21 39/7,mill,read,read a little,NA,"(19,50]",63.50288,154.94
+872,23072,october,1879,NA,NA,male,26,belfast,ireland,glasgow,5,6,136,joiner,NA,read & write well,NA,NA,NA,HH21 39/7,joiner,write,read & write well,NA,"(19,50]",61.688512,167.64000000000001
+873,10402,october,1879,NA,NA,female,24,dublin,ireland,glasgow,5,5,130,dressmaker,NA,read & write well,NA,NA,NA,HH21 39/7,dressmaker,write,read & write well,NA,"(19,50]",58.96696,165.1
+874,23193,november,1879,NA,NA,male,20,greenock,scotland,greenock,5,7.5,140,clerk,NA,read & write well,NA,NA,NA,HH21 39/7,clerk,write,read & write well,NA,"(19,50]",63.50288,171.45000000000002
+875,23194,november,1879,NA,NA,male,38,port glasgow,scotland,greenock,5,5.5,118,labourer,NA,read a little,NA,NA,NA,HH21 39/7,labourer,read,read a little,NA,"(19,50]",53.523856,166.37
+876,23199,november,1879,NA,NA,male,47,ireland,ireland,paisley,6,0,165,dealer,NA,read & write a little,NA,NA,NA,HH21 39/7,dealer,read,read & write a little,NA,"(19,50]",74.84268,182.88
+877,23310,december,1879,NA,NA,male,42,east kilbride,scotland,glasgow,5,8,134,dealer,NA,read & write well,NA,NA,NA,HH21 39/7,dealer,write,read & write well,NA,"(19,50]",60.781328,172.72
+878,23430,january,1880,NA,NA,male,45,glasgow,scotland,glasgow,5,4,116,shoemaker,NA,read a little,NA,NA,NA,HH21 39/7,shoemaker,read,read a little,NA,"(19,50]",52.616672,162.56
+879,23434,january,1880,NA,NA,male,19,paisley,scotland,paisley,5,4,128,carter,NA,read & write a little,NA,NA,NA,HH21 39/7,carter,read,read & write a little,NA,"(14,19]",58.059776,162.56
+880,23435,january,1880,NA,NA,male,39,ireland,ireland,paisley,5,7.5,140,shoemaker,NA,read & write a little,NA,NA,NA,HH21 39/7,shoemaker,read,read & write a little,NA,"(19,50]",63.50288,171.45000000000002
+881,23440,january,1880,NA,NA,male,38,ireland,ireland,paisley,5,8,154,shoemaker,NA,read & write a little,NA,NA,NA,HH21 39/7,shoemaker,read,read & write a little,NA,"(19,50]",69.853168,172.72
+882,23449,january,1880,NA,NA,male,17,liverpool,england,pollockshaws,4,11,100,papermill,NA,read a little,NA,NA,NA,HH21 39/7,papermill,read,read a little,NA,"(14,19]",45.3592,149.86
+883,23535,february,1880,NA,NA,male,42,ireland,ireland,glasgow,5,9,154,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",69.853168,175.26
+884,23543,february,1880,NA,NA,male,43,belfast,ireland,glasgow,5,8,144,barber,NA,read & write a little,NA,NA,NA,HH21 39/7,barber,read,read & write a little,NA,"(19,50]",65.317248,172.72
+885,23544,february,1880,NA,NA,male,18,ireland,ireland,glasgow,5,3.5,140,carter,NA,read & write a little,NA,NA,NA,HH21 39/7,carter,read,read & write a little,NA,"(14,19]",63.50288,161.29000000000002
+886,23553,february,1880,NA,NA,male,24,yoker,scotland,kingspark,5,6,140,carpenter,NA,read & write a little,NA,NA,NA,HH21 39/7,carpenter,read,read & write a little,NA,"(19,50]",63.50288,167.64000000000001
+887,10483,february,1880,NA,NA,female,41,glasgow,scotland,glasgow,5,5,133,hawker,NA,read a little,NA,NA,NA,HH21 39/7,hawker,read,read a little,NA,"(19,50]",60.327736,165.1
+888,10501,march,1880,NA,NA,female,47,ireland,ireland,greenock,4,10.5,123,house keeper,NA,illiterate,NA,NA,NA,HH21 39/7,house keeper,illiterate,illiterate,NA,"(19,50]",55.791816,148.59
+889,10503,march,1880,NA,NA,female,22,greenock,scotland,greenock,4,11,123,prostitute,NA,read & write a little,NA,NA,NA,HH21 39/7,prostitute,read,read & write a little,NA,"(19,50]",55.791816,149.86
+890,23671,march,1880,NA,NA,male,19,glasgow,scotland,glasgow,5,8.5,149,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(14,19]",67.585208,173.99
+891,23679,march,1880,NA,NA,male,41,ireland,ireland,glasgow,5,8.5,142,labourer,NA,read a little,NA,NA,NA,HH21 39/7,labourer,read,read a little,NA,"(19,50]",64.410064,173.99
+892,23783,march,1880,NA,NA,male,40,renfrew,scotland,renfrew,5,6.5,155,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",70.30676,168.91
+893,23796,april,1880,NA,NA,male,34,ireland,ireland,glasgow,5,7.5,140,chair maker,NA,read & write a little,NA,NA,NA,HH21 39/7,chair maker,read,read & write a little,NA,"(19,50]",63.50288,171.45000000000002
+894,23908,april,1880,NA,NA,male,23,glasgow,scotland,glasgow,5,5,126,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",57.152592,165.1
+895,23911,april,1880,NA,NA,male,23,partick,scotland,glasgow,5,5,122,smith,NA,read & write a little,NA,NA,NA,HH21 39/7,smith,read,read & write a little,NA,"(19,50]",55.338224,165.1
+896,23916,april,1880,NA,NA,male,19,glasgow,scotland,glasgow,5,5,128,labourer,NA,read a little,NA,NA,NA,HH21 39/7,labourer,read,read a little,NA,"(14,19]",58.059776,165.1
+897,23920,april,1880,NA,NA,male,26,edinburgh,scotland,glasgow,5,3.5,150,painter,NA,read & write a little,NA,NA,NA,HH21 39/7,painter,read,read & write a little,NA,"(19,50]",68.0388,161.29000000000002
+898,24022,may,1880,NA,NA,male,22,dumbartonshire,scotland,paisley,5,10,146,riveter,NA,read & write a little,NA,NA,NA,HH21 39/7,riveter,read,read & write a little,NA,"(19,50]",66.224432,177.8
+899,24027,may,1880,NA,NA,male,36,johnstone,scotland,paisley,5,4,141,riveter,NA,read & write a little,NA,NA,NA,HH21 39/7,riveter,read,read & write a little,NA,"(19,50]",63.956472,162.56
+900,24031,may,1880,NA,NA,male,12,paisley,scotland,paisley,4,3.5,70,none,NA,read a little,NA,NA,NA,HH21 39/7,none,read,read a little,NA,"(0,14]",31.75144,130.81
+901,24040,may,1880,NA,NA,male,19,ireland,ireland,glasgow,5,3.5,126,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(14,19]",57.152592,161.29000000000002
+902,24045,may,1880,NA,NA,male,24,glasgow,scotland,glasgow,5,5.5,134,engraver,NA,read & write a little,NA,NA,NA,HH21 39/7,engraver,read,read & write a little,NA,"(19,50]",60.781328,166.37
+903,24162,june,1880,NA,NA,male,42,govan,scotland,paisley,5,6,151,carter,NA,read & write a little,NA,NA,NA,HH21 39/7,carter,read,read & write a little,NA,"(19,50]",68.492392,167.64000000000001
+904,10582,june,1880,NA,NA,female,24,greenock,scotland,busby,5,1,106,mill,NA,read & write a little,NA,NA,NA,HH21 39/7,mill,read,read & write a little,NA,"(19,50]",48.080752,154.94
+905,24245,july,1880,NA,NA,male,34,greenock,scotland,glasgow,5,7,154,cooper,NA,read & write a little,NA,NA,NA,HH21 39/7,cooper,read,read & write a little,NA,"(19,50]",69.853168,170.18
+906,24246,july,1880,NA,NA,male,31,glasgow,scotland,glasgow,5,5,140,slater,NA,read & write a little,NA,NA,NA,HH21 39/7,slater,read,read & write a little,NA,"(19,50]",63.50288,165.1
+907,24348,july,1880,NA,NA,male,15,glasgow,scotland,glasgow,4,7,84,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(14,19]",38.101728,139.7
+908,24353,july,1880,NA,NA,male,17,glasgow,scotland,glasgow,4,11,96,trace boy,NA,read & write a little,NA,NA,NA,HH21 39/7,trace boy,read,read & write a little,NA,"(14,19]",43.544832,149.86
+909,24365,july,1880,NA,NA,male,37,ireland,ireland,paisley,5,8.5,164,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",74.389088,173.99
+910,24366,august,1880,NA,NA,male,31,denny,scotland,paisley,5,9.5,152,dyer,NA,read & write a little,NA,NA,NA,HH21 39/7,dyer,read,read & write a little,NA,"(19,50]",68.945984,176.53
+911,24464,august,1880,NA,NA,male,37,kilbirnie,scotland,barrhead,5,5,133,printfield,NA,read & write a little,NA,NA,NA,HH21 39/7,printfield,read,read & write a little,NA,"(19,50]",60.327736,165.1
+912,24475,august,1880,NA,NA,male,17,glasgow,scotland,glasgow,5,0.5,101,engineer,NA,read & write a little,NA,NA,NA,HH21 39/7,engineer,read,read & write a little,NA,"(14,19]",45.812792,153.67000000000002
+913,24480,august,1880,NA,NA,male,36,ireland,ireland,glasgow,5,3,121,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",54.884631999999996,160.02
+914,24576,september,1880,NA,NA,male,22,glasgow,scotland,glasgow,5,5,128,hawker,NA,read & write a little,NA,NA,NA,HH21 39/7,hawker,read,read & write a little,NA,"(19,50]",58.059776,165.1
+915,24585,september,1880,NA,NA,male,35,ireland,ireland,glasgow,6,0,168,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",76.203456,182.88
+916,24592,september,1880,NA,NA,male,45,paisley,scotland,paisley,5,6,126,weaver,NA,illiterate,NA,NA,NA,HH21 39/7,weaver,illiterate,illiterate,NA,"(19,50]",57.152592,167.64000000000001
+917,24594,september,1880,NA,NA,male,18,ayr,scotland,johnstone,5,6,151,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(14,19]",68.492392,167.64000000000001
+918,10685,october,1880,NA,NA,female,30,lesmahagow,scotland,glasgow,4,9.5,124,bleacher,NA,read a little,NA,NA,NA,HH21 39/7,bleacher,read,read a little,NA,"(19,50]",56.245408,146.05
+919,24711,october,1880,NA,NA,male,20,england,england,renfrew,5,5.5,128,seaman,NA,read & write a little,NA,NA,NA,HH21 39/7,seaman,read,read & write a little,NA,"(19,50]",58.059776,166.37
+920,24830,october,1880,NA,NA,male,24,glasgow,scotland,glasgow,5,2,128,baker,NA,read & write a little,NA,NA,NA,HH21 39/7,baker,read,read & write a little,NA,"(19,50]",58.059776,157.48000000000002
+921,24846,october,1880,NA,NA,male,22,england,england,hercules,5,9,165,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",74.84268,175.26
+922,24848,october,1880,NA,NA,male,22,liverpool,england,hercules,5,7,147,sailor,NA,read & write a little,NA,NA,NA,HH21 39/7,sailor,read,read & write a little,NA,"(19,50]",66.678024,170.18
+923,24942,november,1880,NA,NA,male,17,ardrishaig,scotland,glasgow,5,5.5,130,moulder,NA,read a little,NA,NA,NA,HH21 39/7,moulder,read,read a little,NA,"(14,19]",58.96696,166.37
+924,24951,november,1880,NA,NA,male,35,glasgow,scotland,cathcart,5,4,138,hawker,NA,read & write a little,NA,NA,NA,HH21 39/7,hawker,read,read & write a little,NA,"(19,50]",62.595696,162.56
+925,10722,november,1880,NA,NA,female,20,wishaw,scotland,neilston,5,1,126,out door,NA,illiterate,NA,NA,NA,HH21 39/7,out door,illiterate,illiterate,NA,"(19,50]",57.152592,154.94
+926,24955,november,1880,NA,NA,male,21,paisley,scotland,paisley,5,6,135,carter,NA,illiterate,NA,NA,NA,HH21 39/7,carter,illiterate,illiterate,NA,"(19,50]",61.23492,167.64000000000001
+927,24957,november,1880,NA,NA,male,24,rutherglen,scotland,rutherglen,5,4,134,joiner,NA,read & write a little,NA,NA,NA,HH21 39/7,joiner,read,read & write a little,NA,"(19,50]",60.781328,162.56
+928,24958,november,1880,NA,NA,male,23,busby,scotland,busby,5,6,165,printfield,NA,read & write a little,NA,NA,NA,HH21 39/7,printfield,read,read & write a little,NA,"(19,50]",74.84268,167.64000000000001
+929,10728,november,1880,NA,NA,female,22,coatbridge,scotland,glasgow,5,0.5,119,mill,NA,read a little,NA,NA,NA,HH21 39/7,mill,read,read a little,NA,"(19,50]",53.977448,153.67000000000002
+930,25053,december,1880,NA,NA,male,17,paisley,scotland,paisley,5,4.5,135,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(14,19]",61.23492,163.83
+931,25058,december,1880,NA,NA,male,45,edinburgh,scotland,paisley,5,4.5,128,baker,NA,read & write a little,NA,NA,NA,HH21 39/7,baker,read,read & write a little,NA,"(19,50]",58.059776,163.83
+932,25061,december,1880,NA,NA,male,30,derry,ireland,pollockshaws,5,6.5,161,labourer,NA,read a little,NA,NA,NA,HH21 39/7,labourer,read,read a little,NA,"(19,50]",73.028312,168.91
+933,25074,december,1880,NA,NA,male,25,ireland,ireland,glasgow,5,5,131,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",59.420552,165.1
+934,25185,january,1881,NA,NA,male,29,belfast,ireland,paisley,5,10.5,138,shoemaker,NA,read & write a little,NA,NA,NA,HH21 39/7,shoemaker,read,read & write a little,NA,"(19,50]",62.595696,179.07
+935,25186,january,1881,NA,NA,male,26,newyork,overseas,glasgow,5,1,119,tailor thief,NA,read & write a little,NA,NA,NA,HH21 39/7,tailor thief,read,read & write a little,NA,"(19,50]",53.977448,154.94
+936,25193,january,1881,NA,NA,male,20,dundee,scotland,glasgow,5,1.5,123,grocer,NA,read & write a little,NA,NA,NA,HH21 39/7,grocer,read,read & write a little,NA,"(19,50]",55.791816,156.21
+937,25197,january,1881,NA,NA,male,42,glasgow,scotland,glasgow,5,6,140,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",63.50288,167.64000000000001
+938,25206,january,1881,NA,NA,male,50,paisley,scotland,paisley,5,6.5,145,carter,NA,illiterate,NA,NA,NA,HH21 39/7,carter,illiterate,illiterate,NA,"(19,50]",65.77083999999999,168.91
+939,25288,february,1881,NA,NA,male,31,glasgow,scotland,glasgow,5,8,151,slater,NA,read & write a little,NA,NA,NA,HH21 39/7,slater,read,read & write a little,NA,"(19,50]",68.492392,172.72
+940,25308,february,1881,NA,NA,male,22,glasgow,scotland,pollockshaws,5,4.5,128,bricklayer,NA,read & write a little,NA,NA,NA,HH21 39/7,bricklayer,read,read & write a little,NA,"(19,50]",58.059776,163.83
+941,25414,march,1881,NA,NA,male,18,glasgow,scotland,glasgow,5,6.5,133,black smith,NA,read & write a little,NA,NA,NA,HH21 39/7,black smith,read,read & write a little,NA,"(14,19]",60.327736,168.91
+942,25430,march,1881,NA,NA,male,32,ireland,ireland,glasgow,5,5.5,128,packer,NA,read & write a little,NA,NA,NA,HH21 39/7,packer,read,read & write a little,NA,"(19,50]",58.059776,166.37
+943,25432,march,1881,NA,NA,male,26,glasgow,scotland,glasgow,5,3,132,labourer,NA,read & write a little,NA,NA,NA,HH21 39/7,labourer,read,read & write a little,NA,"(19,50]",59.874144,160.02
+944,25433,march,1881,NA,NA,male,19,glasgow,scotland,glasgow,5,5.5,144,van driver,NA,read & write a little,NA,NA,NA,HH21 39/7,van driver,read,read & write a little,NA,"(14,19]",65.317248,166.37
+945,25536,april,1881,NA,NA,male,19,bishopton,scotland,langbank,5,7.5,135,gardener,NA,read & write a little,NA,NA,NA,HH21 39/7,gardener,read,read & write a little,NA,"(14,19]",61.23492,171.45000000000002
+946,25537,april,1881,NA,NA,male,30,barrhead,scotland,barrhead,6,1,194,mason,NA,read a little,NA,NA,NA,HH21 39/7,mason,read,read a little,NA,"(19,50]",87.996848,185.42
+947,10833,april,1881,NA,NA,female,21,edinburgh,scotland,kingspark,5,4,128,water proof coat make,NA,read & write a little,NA,NA,NA,HH21 39/7,water proof coat make,read,read & write a little,NA,"(19,50]",58.059776,162.56
+948,25544,april,1881,NA,NA,male,32,glasgow,scotland,renfrew,5,2,140,riveter,NA,illiterate,NA,NA,NA,HH21 39/7,riveter,illiterate,illiterate,NA,"(19,50]",63.50288,157.48000000000002
+949,25551,may,1881,NA,NA,male,20,glasgow,scotland,kingspark,5,4.5,130,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",58.96696,163.83
+950,25666,may,1881,NA,NA,male,17,glasgow,scotland,glasgow,4,9.5,94,van boy,NA,read & write a little,NA,NA,NA,HH21 39/7,van boy,read,read & write a little,NA,"(14,19]",42.637648,146.05
+951,25667,may,1881,NA,NA,male,30,renfrew,scotland,renfrew,5,9.5,151,joiner,NA,read & write a little,NA,NA,NA,HH21 39/7,joiner,read,read & write a little,NA,"(19,50]",68.492392,176.53
+952,25679,may,1881,NA,NA,male,21,hamilton,scotland,pollockshaws,5,9.5,166,labourer,NA,read a little,NA,NA,NA,HH21 39/7,labourer,read,read a little,NA,"(19,50]",75.296272,176.53
+953,25768,june,1881,NA,NA,male,52,aden,scotland,glasgow,5,4,148,seaman,NA,illiterate,NA,NA,NA,HH21 39/7,seaman,illiterate,illiterate,NA,"(50,Inf]",67.131616,162.56
+954,25777,june,1881,NA,NA,male,39,edinburgh,scotland,glasgow,5,3,154,carter,NA,read & write a little,NA,NA,NA,HH21 39/7,carter,read,read & write a little,NA,"(19,50]",69.853168,160.02
+955,25783,june,1881,NA,NA,male,59,ireland,ireland,barrhead,5,3,118,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(50,Inf]",53.523856,160.02
+956,25784,june,1881,NA,NA,male,29,belfast,ireland,pollockshaws,5,8.5,152,labourer,NA,illiterate,NA,NA,NA,HH21 39/7,labourer,illiterate,illiterate,NA,"(19,50]",68.945984,173.99
+957,25787,june,1881,NA,NA,male,27,pollockshaws,scotland,pollockshaws,5,3.5,138,slater,NA,read a little,NA,NA,NA,HH21 39/7,slater,read,read a little,NA,"(19,50]",62.595696,161.29000000000002
+958,25791,june,1881,NA,NA,male,19,paisley,scotland,paisley,5,9,127,carter,NA,read & write a little,NA,NA,NA,HH21 39/7,carter,read,read & write a little,NA,"(14,19]",57.606184,175.26
+959,25883,july,1881,NA,NA,male,41,ireland,ireland,paisley,5,8.5,165,miner,NA,read & write a little,NA,NA,NA,HH21 39/7,miner,read,read & write a little,NA,"(19,50]",74.84268,173.99
+960,25896,july,1881,NA,NA,male,25,rutherglen,scotland,rutherglen,5,9.5,158,miner,NA,read a little,NA,NA,NA,HH21 39/7,miner,read,read a little,NA,"(19,50]",71.667536,176.53
+961,26008,august,1881,NA,NA,male,23,ireland,ireland,pollockshaws,5,11,179,miner,NA,illiterate,NA,NA,NA,HH21 39/8,miner,illiterate,illiterate,NA,"(19,50]",81.192968,180.34
+962,26009,august,1881,NA,NA,male,27,partick,scotland,partick,5,6,146,groom,NA,read & write a little,NA,NA,NA,HH21 39/8,groom,read,read & write a little,NA,"(19,50]",66.224432,167.64000000000001
+963,26012,august,1881,NA,NA,male,22,johnstone,scotland,scotstoun,5,5,133,riveter,NA,illiterate,NA,NA,NA,HH21 39/8,riveter,illiterate,illiterate,NA,"(19,50]",60.327736,165.1
+964,26114,september,1881,NA,NA,male,40,ireland,ireland,paisley,5,2,120,labourer,NA,read & write a little,NA,NA,NA,HH21 39/8,labourer,read,read & write a little,NA,"(19,50]",54.431039999999996,157.48000000000002
+965,26116,september,1881,NA,NA,male,23,stirlingshire,scotland,glasgow,5,9.25,146,carter,NA,read & write a little,NA,NA,NA,HH21 39/8,carter,read,read & write a little,NA,"(19,50]",66.224432,175.895
+966,26126,september,1881,NA,NA,male,32,port glasgow,scotland,glasgow,5,9,142,hammerman,NA,read & write a little,NA,NA,NA,HH21 39/8,hammerman,read,read & write a little,NA,"(19,50]",64.410064,175.26
+967,26134,september,1881,NA,NA,male,30,glasgow,scotland,glasgow,5,8,152,moulder,NA,illiterate,NA,NA,NA,HH21 39/8,moulder,illiterate,illiterate,NA,"(19,50]",68.945984,172.72
+968,26230,september,1881,NA,NA,male,46,langbank,scotland,roseneath,5,4.5,140,carter,NA,read a little,NA,NA,NA,HH21 39/8,carter,read,read a little,NA,"(19,50]",63.50288,163.83
+969,26244,october,1881,NA,NA,male,34,paisley,scotland,paisley,5,7,133,labourer,NA,read a little,NA,NA,NA,HH21 39/8,labourer,read,read a little,NA,"(19,50]",60.327736,170.18
+970,26248,october,1881,NA,NA,male,23,ireland,ireland,paisley,6,0,168,labourer,NA,read & write a little,NA,NA,NA,HH21 39/8,labourer,read,read & write a little,NA,"(19,50]",76.203456,182.88
+971,10979,october,1881,NA,NA,female,30,paisley,scotland,poor house,5,1.5,130,pauper,NA,read a little,NA,NA,NA,HH21 39/8,pauper,read,read a little,NA,"(19,50]",58.96696,156.21
+972,26348,october,1881,NA,NA,male,17,glasgow,scotland,glasgow,5,4,120,printer,NA,read & write a little,NA,NA,NA,HH21 39/8,printer,read,read & write a little,NA,"(14,19]",54.431039999999996,162.56
+973,26352,october,1881,NA,NA,male,17,crosshead,scotland,glasgow,5,6.5,130,labourer,NA,illiterate,NA,NA,NA,HH21 39/8,labourer,illiterate,illiterate,NA,"(14,19]",58.96696,168.91
+974,26356,october,1881,NA,NA,male,40,ireland,ireland,glasgow,5,4.5,110,shoemaker,NA,illiterate,NA,NA,NA,HH21 39/8,shoemaker,illiterate,illiterate,NA,"(19,50]",49.89512,163.83
+975,26358,october,1881,NA,NA,male,40,gourock,scotland,glasgow,5,6,138,boot closer,NA,read & write a little,NA,NA,NA,HH21 39/8,boot closer,read,read & write a little,NA,"(19,50]",62.595696,167.64000000000001
+976,26359,october,1881,NA,NA,male,31,glasgow,scotland,glasgow,5,8.25,160,bricklayer,NA,read & write a little,NA,NA,NA,HH21 39/8,bricklayer,read,read & write a little,NA,"(19,50]",72.57472,173.35500000000002
+977,26448,november,1881,NA,NA,male,30,glasgow,scotland,glasgow,5,4,152,labourer,NA,read & write a little,NA,NA,NA,HH21 39/8,labourer,read,read & write a little,NA,"(19,50]",68.945984,162.56
+978,26457,november,1881,NA,NA,male,30,stirling,scotland,paisley,5,1.5,128,labourer,NA,illiterate,NA,NA,NA,HH21 39/8,labourer,illiterate,illiterate,NA,"(19,50]",58.059776,156.21
+979,11031,november,1881,NA,NA,female,18,england,england,bowfield,4,10.5,100,bleacher,NA,illiterate,NA,NA,NA,HH21 39/8,bleacher,illiterate,illiterate,NA,"(14,19]",45.3592,148.59
+980,26466,november,1881,NA,NA,male,14,paisley,scotland,paisley,4,8,84,telegraph boy,NA,read & write a little,NA,NA,NA,HH21 39/8,telegraph boy,read,read & write a little,NA,"(0,14]",38.101728,142.24
+981,26467,november,1881,NA,NA,male,14,liverpool,england,paisley,4,8,89,telegraph boy,NA,read & write a little,NA,NA,NA,HH21 39/8,telegraph boy,read,read & write a little,NA,"(0,14]",40.369688,142.24
+982,11055,december,1881,NA,NA,female,32,paisley,scotland,paisley,5,1,103,house keeper,NA,illiterate,NA,NA,NA,HH21 39/8,house keeper,illiterate,illiterate,NA,"(19,50]",46.719976,154.94
+983,26571,december,1881,NA,NA,male,41,glasgow,scotland,glasgow,5,8.5,154,groom,NA,read & write a little,NA,NA,NA,HH21 39/8,groom,read,read & write a little,NA,"(19,50]",69.853168,173.99
+984,26592,december,1881,NA,NA,male,11,glasgow,scotland,glasgow,4,4,67,millworker,NA,read & write a little,NA,NA,NA,HH21 39/8,millworker,read,read & write a little,NA,"(0,14]",30.390664,132.08
+985,26695,january,1882,NA,NA,male,23,glasgow,scotland,glasgow,4,8.25,117,moulder,NA,read & write a little,NA,NA,NA,HH21 39/8,moulder,read,read & write a little,NA,"(19,50]",53.070264,142.875
+986,26700,january,1882,NA,NA,male,50,ireland,ireland,paisley,5,5,138,labourer,NA,illiterate,NA,NA,NA,HH21 39/8,labourer,illiterate,illiterate,NA,"(19,50]",62.595696,165.1
+987,26785,february,1882,NA,NA,male,23,ireland,ireland,kingspark,5,2.5,121,labourer,NA,read & write a little,NA,NA,NA,HH21 39/8,labourer,read,read & write a little,NA,"(19,50]",54.884631999999996,158.75
+988,26808,february,1882,NA,NA,male,25,ireland,ireland,glasgow,5,5,142,labourer,NA,illiterate,NA,NA,NA,HH21 39/8,labourer,illiterate,illiterate,NA,"(19,50]",64.410064,165.1
+989,26815,february,1882,NA,NA,male,46,ireland,ireland,paisley,5,2,126,dealer,NA,illiterate,NA,NA,NA,HH21 39/8,dealer,illiterate,illiterate,NA,"(19,50]",57.152592,157.48000000000002
+990,26894,march,1882,NA,NA,male,25,greenock,scotland,paisley,5,8.5,154,labourer,NA,read & write a little,NA,NA,NA,HH21 39/8,labourer,read,read & write a little,NA,"(19,50]",69.853168,173.99
+991,11171,april,1882,NA,NA,female,38,paisley,scotland,paisley,4,11,112,sewing,NA,read & write a little,NA,NA,NA,HH21 39/8,sewing,read,read & write a little,NA,"(19,50]",50.802304,149.86
+992,27022,april,1882,NA,NA,male,22,polmadie,scotland,polmadie,5,5.5,141,miner,NA,read & write a little,NA,NA,NA,HH21 39/8,miner,read,read & write a little,NA,"(19,50]",63.956472,166.37
+993,27186,may,1882,NA,NA,male,51,belfast,ireland,glasgow,5,5,131,labourer,NA,read & write a little,NA,NA,NA,HH21 39/8,labourer,read,read & write a little,NA,"(50,Inf]",59.420552,165.1
+994,27189,may,1882,NA,NA,male,40,belfast,ireland,glasgow,5,10,140,boot closer,NA,read & write a little,NA,NA,NA,HH21 39/8,boot closer,read,read & write a little,NA,"(19,50]",63.50288,177.8
+995,27192,may,1882,NA,NA,male,29,ireland,ireland,glasgow,5,4.5,146,butcher,NA,illiterate,NA,NA,NA,HH21 39/8,butcher,illiterate,illiterate,NA,"(19,50]",66.224432,163.83
+996,11230,may,1882,NA,NA,female,26,ireland,ireland,paisley,5,0,124,washing,NA,read & write a little,NA,NA,NA,HH21 39/8,washing,read,read & write a little,NA,"(19,50]",56.245408,152.4
+997,11259,june,1882,NA,NA,female,29,mull,scotland,glasgow,5,1,103,house keeper,NA,read & write a little,NA,NA,NA,HH21 39/8,house keeper,read,read & write a little,NA,"(19,50]",46.719976,154.94
+998,27289,june,1882,NA,NA,male,19,glasgow,scotland,glasgow,5,3,129,riveter,NA,read & write a little,NA,NA,NA,HH21 39/8,riveter,read,read & write a little,NA,"(14,19]",58.513368,160.02
+999,27290,june,1882,NA,NA,male,49,ireland,ireland,govan,5,9,152,riveter,NA,read & write a little,NA,NA,NA,HH21 39/8,riveter,read,read & write a little,NA,"(19,50]",68.945984,175.26
+1000,11261,june,1882,NA,NA,female,19,ireland,ireland,kingspark,5,0,100,house keeper,NA,illiterate,NA,NA,NA,HH21 39/8,house keeper,illiterate,illiterate,NA,"(14,19]",45.3592,152.4
