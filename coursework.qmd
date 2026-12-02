@@ -45,7 +45,7 @@ Use the methods learned during this course. The material you are working with (q
 
 Remember that you must include both (1) the R code and the results obtained from the different analyses, and (2) the interpretation of those results. Please detail all the steps behind your research process. Start from the very beginning (needed packages, importing the dataset, describing the material, making the research question explicit, etc.). 
 
-The take-home assignment will be open in [Inspera](https://i.ntnu.no/wiki/-/wiki/norsk/digital+hjemmeeksamen+-+for+studenter) from early April until May 12^th^. Remember to upload your text before the deadline (May 12). You will need to upload a PDF file created in Quarto, so you integrate code and the subsequent results with your own writing.
+The take-home assignment will be open in [Inspera](https://i.ntnu.no/wiki/-/wiki/norsk/digital+hjemmeeksamen+-+for+studenter) from early-mid April until May 14^th^. Remember to upload your text before the deadline (May 14). You will need to upload a PDF file created in Quarto, so you integrate code and the subsequent results with your own writing.
 
 The best texts will be converted into posts and published in the course website.
 

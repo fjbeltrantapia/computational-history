@@ -59,6 +59,9 @@ between the late Middle Ages and the 19th century. More details [here](https://w
 
 - [The London Bills of Mortality dataset](https://deathbynumbers.org/data/) consists of mortality bills in early Modern London, originated from burial data collected by London's parishes [@otis]. This includes weekly mortality bills from 1636 to 1752 and annual bills of mortality for the city of London and the greater London metropolitan area from 1656 to 1750. Data in .csv format can be downloaded [here](https://github.com/chnm/bom/tree/main/bom-data/) and it also includes GIS files with the parishes boundaries
 
+- The [UNESCO World Heritage List](https://data.unesco.org/explore/assets/whc001/export/) which includes the sites listed as a World Heritage site. As well as their names and locations, the data set includes a short description of each site and other interesting information such as date of inscription, category (cultural, natural or mixed), among other features.
+
+
 ## Norwegian data
 
 The [National Biblioteket](https://www.nb.no/search) has million of digitised resources (books, manuscripts, newspapers, letters, etc.). As well as hosting an online [norsk n-gram](https://www.nb.no/ngram/#1_1_1__1_1_3_1810%2C2022_2_2_2_12_2) for quering the corpus, the [DH-LAB](https://www.nb.no/dh-lab/digital-tekstanalyse/) is also creating its own tools for accessing and analysing their collections, including [dhlabR](https://github.com/NationalLibraryOfNorway/dhlabR) an R package to directly interact with the corpus (still in development but some features work; see here for a basic [intro](dhlabr.qmd) to its functions). In any case, if you are interested in a particular period, you can directly contact them and request a particular set of texts. 
@@ -67,7 +70,7 @@ Statistics Norway has a collection of [historical statistics](https://www.ssb.no
 
 The [Kommunedatabasen](https://kommunedatabasen.sikt.no) also has digitised a huge amount of historical information on municipalities (kommuner). 
 
-The [HistLab](https://rhd.uit.no/indexeng.html), hosted at the University of Tromsø, stores individual-level information extracted from population censuses (1801-1920), parish registers (baptisms, marriages and deaths) or land registers (1838, 1886). Contact them directly to request the digitised records.
+The [HistLab](https://rhd.uit.no/indexeng.html), hosted at the University of Tromsø, stores individual-level information extracted from population censuses (1801-1920), parish registers (baptisms, marriages and deaths; 1623-1930) or land registers (1838, 1886). Many of these records have been linked, so you can follow individuals (and families) over different sources and therefore study how many different topics evolved across regions and over time (e.g. infant and child mortality, age at marriage, etc.). Contact them directly to request the digitised records.
 
 [The Norwegian Folklore Archives](https://www.hf.uio.no/ikos/english/services/knowledge/norwegian-folklore/) consists of texts, photos and other source materials, including folktales and legends, witchcraft trial records, life stories, and collections of beliefs and customs, among others.
 
